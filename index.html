@@ -1451,24 +1451,29 @@
     return (hits / targetWords.length) >= 0.75;
   }
 
+  function normalizeContractions(str) {
+    return (str || '')
+      .replace(/\b(i'?m\s*not|im\s*not|i\s*m\s*not)\b/g, 'i am not')
+      .replace(/\b(isn'?t|isnt|is\s*n\s*t)\b/g, 'is not')
+      .replace(/\b(aren'?t|arent|are\s*n\s*t)\b/g, 'are not')
+      .replace(/\b(don'?t|dont|do\s*n\s*t)\b/g, 'do not')
+      .replace(/\b(doesn'?t|doesnt|does\s*n\s*t)\b/g, 'does not')
+      .replace(/\b(can'?t|cant|can\s*not)\b/g, 'cannot')
+      .replace(/\b(i'?m|im)\b/g, 'i am')
+      .replace(/\b(he'?s|hes)\b/g, 'he is')
+      .replace(/\b(she'?s|shes)\b/g, 'she is')
+      .replace(/\b(it'?s|its)\b/g, 'it is')
+      .replace(/\b(we'?re|were)\b/g, 'we are')
+      .replace(/\b(you'?re|youre)\b/g, 'you are')
+      .replace(/\b(they'?re|theyre)\b/g, 'they are')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
   function checkSentenceMatch(userSent, targetSent, isRu) {
     if (isRu) return checkRussianMatch(userSent, targetSent);
-    let cleanU = cleanText(userSent)
-      .replace(/\bdon't\b/g, 'do not')
-      .replace(/\bdoesn't\b/g, 'does not')
-      .replace(/\bcan't\b/g, 'cannot')
-      .replace(/\bi'm\b/g, 'i am')
-      .replace(/\bhe's\b/g, 'he is')
-      .replace(/\bshe's\b/g, 'she is')
-      .replace(/\bit's\b/g, 'it is');
-    let cleanT = cleanText(targetSent)
-      .replace(/\bdon't\b/g, 'do not')
-      .replace(/\bdoesn't\b/g, 'does not')
-      .replace(/\bcan't\b/g, 'cannot')
-      .replace(/\bi'm\b/g, 'i am')
-      .replace(/\bhe's\b/g, 'he is')
-      .replace(/\bshe's\b/g, 'she is')
-      .replace(/\bit's\b/g, 'it is');
+    const cleanU = normalizeContractions(cleanText(userSent));
+    const cleanT = normalizeContractions(cleanText(targetSent));
 
     if (cleanU === cleanT) return true;
 
@@ -1485,11 +1490,12 @@
 
     return (exactMatches / tWords.length) >= 0.85;
   }
+
   function isEnglishMatch(userText, targetText) {
-    let cleanUser = cleanText(userText);
+    let cleanUser = normalizeContractions(cleanText(userText));
     cleanUser = cleanUser.replace(/\b10\b/g, 'ten').replace(/\b15\b/g, 'fifteen').replace(/\b20\b/g, 'twenty');
     const variants = targetText.split('/').map(v => {
-      let cv = cleanText(v);
+      let cv = normalizeContractions(cleanText(v));
       return cv.replace(/\b10\b/g, 'ten').replace(/\b15\b/g, 'fifteen').replace(/\b20\b/g, 'twenty');
     });
     return variants.includes(cleanUser);
