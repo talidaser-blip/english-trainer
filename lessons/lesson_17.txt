@@ -1,0 +1,152 @@
+# УРОК: 17
+# НАЗВАНИЕ: Плавное усложнение: связки because / so / or, уточнения места и времени на знакомой базе
+
+# БЛОК 1: RU_TO_EN
+Я не занят сейчас. | I'm not busy now. | Айм нот би́зи нау
+Она работает из дома? | Does she work from home? | Даз ши уёок фром хоум
+Мы часто говорим об этом. | We often talk about it. | Уи о́фн тоок эба́ут ит
+Он не устал сегодня. | He isn't tired today. | Хи и́знт та́йэд тудэ́й
+Ты хочешь пойти туда? | Do you want to go there? | Ду ю уо́нт ту гоу зээ
+Я не уверен насчёт этого. | I'm not sure about it. | Айм нот шу́э эба́ут ит
+Это нелегко для меня сейчас. | It isn't easy for me now. | Ит и́знт и́зи фоо ми нау
+Они не дома сегодня вечером. | They aren't at home tonight. | Зэй а́ант эт хоум туна́йт
+Ты действительно хочешь учить английский онлайн? | Do you really want to learn English online? | Ду ю ри́эли уо́нт ту лёон и́нглиш онла́йн
+Это не проблема для нашей команды сегодня. | It isn't a problem for our team today. | Ит и́знт э про́блем фоо ауэ тиим тудэ́й
+Он не пьёт кофе утром. | He doesn't drink coffee in the morning. | Хи да́знт дринк ко́фи ин зэ мо́онин
+У меня есть немного свободного времени. | I have some free time. | Ай хэв сам фрии тайм
+Мы видим этот красивый отель. | We see this beautiful hotel. | Уи сии зис бью́тифул хоутэ́л
+Она не боится ошибок. | She isn't afraid of mistakes. | Ши и́знт эфрэ́йд ов мистэ́йкс
+Сколько стоит этот билет? | How much does this ticket cost? | Хау матч даз зис ти́кит кост
+Я не хочу тратить деньги на это. | I don't want to spend money on it. | Ай доунт уо́нт ту спэнд ма́ни он ит
+Он не работает сегодня, потому что он дома. | He doesn't work today because he is at home. | Хи да́знт уёок тудэ́й бико́з хи из эт хоум
+Это легко или трудно для тебя? | Is it easy or difficult for you? | Из ит и́зи оо ди́фикалт фоо ю
+Она сейчас на кухне или в комнате? | Is she in the kitchen now or in the room? | Из ши ин зэ ки́чин нау оор ин зэ руум
+Мы не можем пойти туда сегодня, потому что у нас мало времени. | We can't go there today because we have little time. | Уи каант гоу зээ тудэ́й бико́з уи хэв литл тайм
+Я знаю, как добраться туда. | I know how to get there. | Ай ноу хау ту гэт зээ
+У неё нет каких-либо вопросов. | She doesn't have any questions. | Ши да́знт хэв э́ни куэ́счэнз
+Ты обычно приходишь домой рано? | Do you usually come home early? | Ду ю ю́жуали кам хоум ёоли
+Это неверно, потому что здесь есть ошибка. | It's incorrect because there is a mistake here. | Итс инкэрэ́кт бико́з зээ из э мистэ́йк хи́э
+Мне нужна твоя помощь с этим. | I need your help with this. | Ай ниид ёо хэлп уиз зис
+Ты свободен сегодня вечером? | Are you free tonight? | Аа ю фрии туна́йт
+Ты знаешь, почему это происходит? | Do you know why it happens? | Ду ю ноу уай ит хэ́пэнз
+Он не хочет говорить об этом сейчас, потому что он занят. | He doesn't want to talk about it now because he is busy. | Хи да́знт уо́нт ту тоок эба́ут ит нау бико́з хи из би́зи
+У нас нет времени сегодня, поэтому мы работаем дома. | We don't have time today, so we work at home. | Уи доунт хэв тайм тудэ́й соу уи уёок эт хоум
+Это действительно важно для нас, потому что мы учим английский каждый день. | It's really important for us because we learn English every day. | Итс ри́эли импо́отэнт фоорас бико́з уи лёон и́нглиш э́ври дэй
+Она часто звонит мне. | She often calls me. | Ши о́фн коолз ми
+Мы пользуемся интернетом каждый день. | We use the Internet every day. | Уи юуз зи и́нтэрнэт э́ври дэй
+Он не делает таких ошибок. | He doesn't make such mistakes. | Хи да́знт мэйк сач мистэ́йкс
+Это не так интересно для нас. | It isn't so interesting for us. | Ит и́знт соу и́нтристин фоорас
+Ты согласен с моим мнением? | Do you agree with my opinion? | Ду ю эгри́ уиз май опи́ньэн
+Ты готов или нет? | Are you ready or not? | Аа ю рэ́ди оо нот
+Ей нужно больше практики в английском. | She needs more practice in English. | Ши нийдз моо прэ́ктис ин и́нглиш
+Я думаю, что это не лучшее решение для нас. | I think that it isn't the best decision for us. | Ай синк зэт ит и́знт зэ бэст диси́жн фоорас
+Он хочет жить в другом городе, потому что здесь слишком шумно. | He wants to live in another city because it's too noisy here. | Хи уо́нтс ту лив ин эна́зэ си́ти бико́з итс туу но́йзи хи́э
+Ты действительно уверен, что это правильно? | Are you really sure that it's right? | Аа ю ри́эли шу́э зэт итс райт
+Я живу в этом городе. | I live in this city. | Ай лив ин зис си́ти
+Она не пьёт чай по вечерам. | She doesn't drink tea in the evening. | Ши да́знт дринк тии ин зи и́внин
+Где ты обычно покупаешь книги? | Where do you usually buy books? | Уээ ду ю ю́жуали бай букс
+Мы не устали после работы. | We aren't tired after work. | Уи а́ант та́йэд а́афтэ уёок
+Это возможно сделать сегодня. | It's possible to do it today. | Итс по́сэбл ту ду ит тудэ́й
+Он работает дома, но не хочет работать вечером. | He works at home, but he doesn't want to work in the evening. | Хи уёокс эт хоум бат хи да́знт уо́нт ту уёок ин зи и́внин
+Ты знаешь, где купить это? | Do you know where to buy it? | Ду ю ноу уээ ту бай ит
+Она не боится говорить по-английски, потому что у неё есть практика. | She isn't afraid to speak English because she has practice. | Ши и́знт эфрэ́йд ту спиик и́нглиш бико́з ши хэз прэ́ктис
+Я думаю, что это не так сложно для нас, если мы занимаемся регулярно. | I think that it isn't so difficult for us if we practice regularly. | Ай синк зэт ит и́знт соу ди́фикалт фоорас иф уи прэ́ктис рэ́гьюлэли
+Мы хотим поехать в другое место в выходные, но у нас пока нет денег. | We want to go to another place at the weekend, but we don't have money yet. | Уи уо́нт ту гоу ту эна́зэ плэйс эт зэ уиикэ́нд бат уи доунт хэв ма́ни йэт
+
+# БЛОК 2: EN_TO_RU
+I'm not tired now. | Я сейчас не устал. | Айм нот та́йэд нау
+Does he live in this city? | Он живёт в этом городе? | Даз хи лив ин зис си́ти
+We often study English online. | Мы часто учим английский онлайн. | Уи о́фн ста́ди и́нглиш онла́йн
+She isn't at home today. | Её сегодня нет дома. | Ши и́знт эт хоум тудэ́й
+Do they want to visit us? | Они хотят навестить нас? | Ду зэй уо́нт ту ви́зит ас
+We aren't sure about this plan. | Мы не уверены насчёт этого плана. | Уи а́ант шу́э эба́ут зис плэн
+It isn't difficult for me today. | Для меня это сегодня несложно. | Ит и́знт ди́фикалт фоо ми тудэ́й
+He isn't busy this evening. | Он не занят этим вечером. | Хи и́знт би́зи зис и́внин
+Does she really like this music? | Ей действительно нравится эта музыка? | Даз ши ри́эли лайк зис мью́зик
+It isn't a mistake for beginners. | Это не ошибка для начинающих. | Ит и́знт э мистэ́йк фоо биги́нэз
+They don't drink coffee in the evening. | Они не пьют кофе по вечерам. | Зэй доунт дринк ко́фи ин зи и́внин
+She has some free time today. | У неё сегодня есть немного свободного времени. | Ши хэз сам фрии тайм тудэ́й
+He sees that modern hotel. | Он видит тот современный отель. | Хи сииз зэт мо́дэн хоутэ́л
+We aren't afraid of difficult tasks. | Мы не боимся сложных заданий. | Уи а́ант эфрэ́йд ов ди́фикалт тааскс
+How much does this course cost? | Сколько стоит этот курс? | Хау матч даз зис коос кост
+She doesn't want to spend money on it. | Она не хочет тратить деньги на это. | Ши да́знт уо́нт ту спэнд ма́ни он ит
+I don't work today because I'm at home. | Я сегодня не работаю, потому что я дома. | Ай доунт уёок тудэ́й бико́з айм эт хоум
+Is it cheap or expensive for you? | Это дёшево или дорого для тебя? | Из ит чиип оор экспэ́нсив фоо ю
+Are they in the city now or at home? | Они сейчас в городе или дома? | Аа зэй ин зэ си́ти нау оор эт хоум
+He can't come today because he is busy. | Он не может прийти сегодня, потому что занят. | Хи каант кам тудэ́й бико́з хи из би́зи
+She knows how to get there. | Она знает, как добраться туда. | Ши ноуз хау ту гэт зээ
+He doesn't have any questions today. | У него сегодня нет каких-либо вопросов. | Хи да́знт хэв э́ни куэ́счэнз тудэ́й
+Does she usually come home early? | Она обычно приходит домой рано? | Даз ши ю́жуали кам хоум ёоли
+It's wrong because there is a mistake here. | Это неправильно, потому что здесь есть ошибка. | Итс рон бико́з зээ из э мистэ́йк хи́э
+We need your help with this task. | Нам нужна твоя помощь с этим заданием. | Уи ниид ёо хэлп уиз зис тааск
+Are you free this evening? | Ты свободен этим вечером? | Аа ю фрии зис и́внин
+Does she know why it happens? | Она знает, почему это происходит? | Даз ши ноу уай ит хэ́пэнз
+We don't want to talk about it now because we are busy. | Мы не хотим говорить об этом сейчас, потому что мы заняты. | Уи доунт уо́нт ту тоок эба́ут ит нау бико́з уи аа би́зи
+She doesn't have time today, so she works from home. | У неё сегодня нет времени, поэтому она работает из дома. | Ши да́знт хэв тайм тудэ́й соу ши уёокс фром хоум
+It's really important for us because we speak English every day. | Это действительно важно для нас, потому что мы говорим по-английски каждый день. | Итс ри́эли импо́отэнт фоорас бико́з уи спиик и́нглиш э́ври дэй
+He often calls his friends. | Он часто звонит своим друзьям. | Хи о́фн коолз хиз фрэндз
+They use the Internet every day. | Они пользуются интернетом каждый день. | Зэй юуз зи и́нтэрнэт э́ври дэй
+She doesn't make such mistakes. | Она не делает таких ошибок. | Ши да́знт мэйк сач мистэ́йкс
+It isn't so interesting for me. | Для меня это не так интересно. | Ит и́знт соу и́нтристин фоо ми
+Do they agree with your opinion? | Они согласны с твоим мнением? | Ду зэй эгри́ уиз ёо опи́ньэн
+Is she ready or not? | Она готова или нет? | Из ши рэ́ди оо нот
+He needs more practice in English. | Ему нужно больше практики в английском. | Хи нийдз моо прэ́ктис ин и́нглиш
+I think that it isn't the best choice for us. | Я думаю, что это не лучший выбор для нас. | Ай синк зэт ит и́знт зэ бэст чойс фоорас
+She wants to live in another place because it's too noisy here. | Она хочет жить в другом месте, потому что здесь слишком шумно. | Ши уо́нтс ту лив ин эна́зэ плэйс бико́з итс туу но́йзи хи́э
+Are you really sure that it's correct? | Ты действительно уверен, что это верно? | Аа ю ри́эли шу́э зэт итс кэрэ́кт
+We live in this town. | Мы живём в этом городке. | Уи лив ин зис таун
+He doesn't drink tea in the evening. | Он не пьёт чай по вечерам. | Хи да́знт дринк тии ин зи и́внин
+Where do you usually read books? | Где ты обычно читаешь книги? | Уээ ду ю ю́жуали риид букс
+They aren't tired after work. | Они не устали после работы. | Зэй а́ант та́йэд а́афтэ уёок
+It's possible to do it now. | Это возможно сделать сейчас. | Итс по́сэбл ту ду ит нау
+She works from home, but she doesn't want to work tonight. | Она работает из дома, но не хочет работать сегодня вечером. | Ши уёокс фром хоум бат ши да́знт уо́нт ту уёок туна́йт
+Does he know where to buy it? | Он знает, где купить это? | Даз хи ноу уээ ту бай ит
+He isn't afraid to speak English because he has practice. | Он не боится говорить по-английски, потому что у него есть практика. | Хи и́знт эфрэ́йд ту спиик и́нглиш бико́з хи хэз прэ́ктис
+I think that it isn't so difficult for you if you study regularly. | Я думаю, что это не так сложно для тебя, если ты занимаешься регулярно. | Ай синк зэт ит и́знт соу ди́фикалт фоо ю иф ю ста́ди рэ́гьюлэли
+They want to go to another city at the weekend, but they don't have money yet. | Они хотят поехать в другой город на выходных, но у них пока нет денег. | Зэй уо́нт ту гоу ту эна́зэ си́ти эт зэ уиикэ́нд бат зэй доунт хэв ма́ни йэт
+
+# БЛОК 3: ОШИБКИ
+He doesn't work today because he at home. | He doesn't work today because he is at home. | Хи да́знт уёок тудэ́й бико́з хи из эт хоум | В придаточном предложении после because нет действия, поэтому нужна форма глагола to be (is).
+Is it easy or difficult to you? | Is it easy or difficult for you? | Из ит и́зи оо ди́фикалт фоо ю | При субъективной оценке («легко/трудно для тебя») используется предлог for, а не to.
+Are she in the kitchen now? | Is she in the kitchen now? | Из ши ин зэ ки́чин нау | Для местоимения she в вопросе с to be используется форма Is, а не Are.
+It isn't problem for our team. | It isn't a problem for our team. | Ит и́знт э про́блем фоо ауэ тиим | Перед исчисляемым существительным в единственном числе (problem) нужен неопределённый артикль a.
+Does she has any questions today? | Does she have any questions today? | Даз ши хэв э́ни куэ́счэнз тудэ́й | После does смысловой глагол ставится в начальной форме: have, а не has.
+He isn't afraid to mistakes. | He isn't afraid of mistakes. | Хи и́знт эфрэ́йд ов мистэ́йкс | Прилагательное afraid в значении «бояться чего-то» употребляется с предлогом of.
+Are you ready or no? | Are you ready or not? | Аа ю рэ́ди оо нот | В конструкции уточнения в конце вопроса используется связка or not, а не or no.
+She doesn't wants to work tonight. | She doesn't want to work tonight. | Ши да́знт уо́нт ту уёок туна́йт | После вспомогательного doesn't смысловой глагол want ставится в начальной форме без -s.
+It is too noisy to here. | It is too noisy here. | Ит из туу но́йзи хи́э | Перед наречием места here предлог to не используется.
+I work from home because I'm not tired after work. | I work from home, so I'm not tired after work. | Ай уёок фром хоум соу айм нот та́йэд а́афтэ уёок | Следствие («поэтому») вводится словом so, а because вводит причину («потому что»).
+
+# БЛОК 4: АУДИРОВАНИЕ
+I'm not busy now. | Айм нот би́зи нау
+Does she work from home? | Даз ши уёок фром хоум
+He isn't tired today. | Хи и́знт та́йэд тудэ́й
+Do you want to go there? | Ду ю уо́нт ту гоу зээ
+He doesn't drink coffee in the morning. | Хи да́знт дринк ко́фи ин зэ мо́онин
+She isn't afraid of mistakes. | Ши и́знт эфрэ́йд ов мистэ́йкс
+Is it easy or difficult for you? | Из ит и́зи оо ди́фикалт фоо ю
+Are you ready or not? | Аа ю рэ́ди оо нот
+We don't have time today. | Уи доунт хэв тайм тудэ́й
+She needs more practice in English. | Ши нийдз моо прэ́ктис ин и́нглиш
+Do you know where to buy it? | Ду ю ноу уээ ту бай ит
+It isn't the best decision. | Ит и́знт зэ бэст диси́жн
+
+# БЛОК 5: СЛОЖНЫЕ ПРЕДЛОЖЕНИЯ
+## СТУПЕНЬ 1: EN_TO_RU
+I'm not tired today because I work from home and don't spend time on the road. | Я сегодня не устал, потому что работаю из дома и не трачу время на дорогу. | Айм нот та́йэд тудэ́й бико́з ай уёок фром хоум энд доунт спэнд тайм он зэ роуд
+Is she in the kitchen now or is she in another room because she wants to study? | Она сейчас на кухне или в другой комнате, потому что хочет позаниматься? | Из ши ин зэ ки́чин нау оор из ши ин эна́зэ руум бико́з ши уо́нтс ту ста́ди
+We aren't sure that it's the best price, so we want to check it online. | Мы не уверены, что это лучшая цена, поэтому хотим проверить её онлайн. | Уи а́ант шу́э зэт итс зэ бэст прайс соу уи уо́нт ту чэк ит онла́йн
+Does he know how to get there tonight or does he prefer to stay at home? | Он знает, как добраться туда сегодня вечером, или предпочитает остаться дома? | Даз хи ноу хау ту гэт зээ туна́йт оор даз хи прифёо ту стэй эт хоум
+
+## СТУПЕНЬ 2: RU_TO_EN
+Это не проблема для нашей команды сегодня, потому что у нас есть время и мы готовы. | It isn't a problem for our team today because we have time and we are ready. | Ит и́знт э про́блем фоо ауэ тиим тудэ́й бико́з уи хэв тайм энд уи аа рэ́ди
+Ты действительно уверен, что это правильно, или нам нужно проверить это? | Are you really sure that it's right, or do we need to check it? | Аа ю ри́эли шу́э зэт итс райт оо ду уи ниид ту чэк ит
+Она не боится говорить по-английски, поэтому она часто общается с друзьями на английском. | She isn't afraid to speak English, so she often talks to friends in English. | Ши и́знт эфрэ́йд ту спиик и́нглиш соу ши о́фн тоокс ту фрэндз ин и́нглиш
+Я думаю, что это не так сложно для нас, но нам нужно заниматься каждый день. | I think that it isn't so difficult for us, but we need to practice every day. | Ай синк зэт ит и́знт соу ди́фикалт фоорас бат уи ниид ту прэ́ктис э́ври дэй
+
+# БЛОК 6: СВЯЗНЫЙ ТЕКСТ
+## EN_TEXT
+Today I work from home, so I'm not tired after work. I have some free time this evening and want to speak English. Is it easy or difficult to learn a language every day? I think that it isn't so difficult for us if we practice regularly. My friend isn't at home tonight because he wants to go to another place. Do you know where to buy good books or is it better to order them online? | Сегодня я работаю из дома, поэтому не устал после работы. Сегодня вечером у меня есть немного свободного времени, и я хочу поговорить по-английски. Легко или трудно учить язык каждый день? Я думаю, что для нас это не так сложно, если мы занимаемся регулярно. Моего друга нет дома сегодня вечером, потому что он хочет пойти в другое место. Ты знаешь, где купить хорошие книги или лучше заказать их онлайн?
+
+## RU_TEXT
+Она не занята сейчас, поэтому мы можем обсудить наш проект вместе. Это не ошибка — задавать вопросы, когда ты чего-то не понимаешь. Ты готов начать урок сегодня или нет? Я не уверен насчёт этой идеи, но это интересно для нашей команды. Она часто приходит домой рано и отдыхает после работы. Мы не боимся ошибок, потому что учимся шаг за шагом. | She isn't busy now, so we can discuss our project together. It isn't a mistake to ask questions when you don't understand something. Are you ready to start the lesson today or not? I'm not sure about this idea, but it's interesting for our team. She often comes home early and relaxes after work. We aren't afraid of mistakes because we learn step by step.
