@@ -1,0 +1,150 @@
+# УРОК: 20
+# НАЗВАНИЕ: Вопросы в Present Simple: форма to be vs обычный глагол (do / does / am / is / are)
+
+# БЛОК 1: RU_TO_EN
+Ты на работе? | Are you at work? | Аа ю эт уо́рк
+Ты работаешь? | Do you work? | Ду ю уо́рк
+Ты учишься? | Do you study? | Ду ю ста́ди
+Ты студент? | Are you a student? | Аа ю э стью́дэнт
+Это дорого? | Is it expensive? | Из ит экспэ́нсив
+Это стоит больше? | Does it cost more? | Даз ит кост мо́о
+Сколько это сейчас стоит? | How much is it now? | Ха́у ма́тч из ит нау
+Сколько это стоит? | How much does it cost? | Ха́у ма́тч даз ит кост
+Это дешевле? | Is it cheaper? | Из ит чи́пэ
+Это стоит меньше? | Does it cost less? | Даз ит кост лэс
+Это интересно? | Is it interesting? | Из ит и́нтристин
+Это кажется интересным? | Does it seem interesting? | Даз ит сиим и́нтристин
+Это хорошо? | Is it good? | Из ит гуд
+Это работает хорошо? | Does it work well? | Даз ит уо́рк уэл
+Она преподаёт английский? | Does she teach English? | Даз ши тиич и́нглиш
+Она учитель или нет? | Is she a teacher or not? | Из ши э ти́чэ оо нот
+Они счастливы? | Are they happy? | Аа зэй хэ́пи
+Они живут счастливо? | Do they live happily? | Ду зэй лив хэ́пили
+Как у тебя дела? | How are you? | Ха́у аа ю
+Как ты себя чувствуешь? | How do you feel? | Ха́у ду ю фиил
+Как у неё дела? | How is she? | Ха́у из ши
+Как она себя чувствует? | How does she feel? | Хау даз ши фиил
+Как у него дела? | How is he? | Хау из хи
+Как он себя чувствует? | How does he feel? | Ха́у даз хи фиил
+Где ты живёшь? | Where do you live? | Уэ́э ду ю лив
+Где ты? | Where are you? | Уэ́э аа ю
+Ты в парке сейчас? | Are you in the park now? | Аа ю ин зэ паак нау
+Ты часто ходишь в парк? | Do you often go to the park? | Ду ю о́фн го́у ту зэ паак
+Он там? | Is he there? | Из хи зээ
+Он работает там? | Does he work there? | Даз хи уо́рк зээ
+Почему это кажется таким странным? | Why does it seem so strange? | Уа́й даз ит сиим соу стрэйндж
+Почему это так странно? | Why is it so strange? | Уа́й из ит соу стрэйндж
+Ты обеспокоен насчёт этого? | Are you worried about it? | Аа ю уо́рид эба́ут ит
+Ты беспокоишься насчёт этого? | Do you worry about it? | Ду ю уо́ри эба́ут ит
+Ты согласен? | Do you agree? | Ду ю эгри́
+Это хорошо для неё? | Is it good for her? | Из ит гуд фоо хёо
+Она согласна? | Does she agree? | Даз ши эгри́
+Ты готов или нет? | Are you ready or not? | Аа ю рэ́ди оо нот
+Она работает из дома? | Does she work from home? | Даз ши уо́рк фром хо́ум
+Ты устал сегодня? | Are you tired today? | Аа ю та́йэд тудэ́й
+Ты на работе сейчас или дома? | Are you at work now or at home? | Аа ю эт уо́рк нау оор эт хо́ум
+Она преподаёт английский или учится? | Does she teach English or study? | Даз ши тиич и́нглиш оо ста́ди
+Это стоит больше или меньше? | Does it cost more or less? | Даз ит кост мо́о оо лэс
+Как она себя чувствует сегодня? | How does she feel today? | Хау даз ши фиил тудэ́й
+Ты часто ходишь в парк вечером? | Do you often go to the park in the evening? | Ду ю о́фн го́у ту зэ паак ин зи и́внин
+Он работает там каждый день? | Does he work there every day? | Даз хи уо́рк зээ э́ври дэй
+Ты беспокоишься об этом сейчас? | Do you worry about it now? | Ду ю уо́ри эба́ут ит нау
+Это хорошо для неё или для нас? | Is it good for her or for us? | Из ит гуд фоо хёо оо фоо ас
+Она согласна с этим решением? | Does she agree with this decision? | Даз ши эгри́ уиз зис диси́жн
+Почему это кажется таким странным для тебя? | Why does it seem so strange for you? | Уа́й даз ит сиим соу стрэйндж фоо ю
+
+# БЛОК 2: EN_TO_RU
+Are you at work? | Ты на работе? | Аа ю эт уо́рк
+Do you work? | Ты работаешь? | Ду ю уо́рк
+Do you study? | Ты учишься? | Ду ю ста́ди
+Are you a student? | Ты студент? | Аа ю э стью́дэнт
+Is it expensive? | Это дорого? | Из ит экспэ́нсив
+Does it cost more? | Это стоит больше? | Даз ит кост мо́о
+How much is it now? | Сколько это сейчас стоит? | Ха́у ма́тч из ит нау
+How much does it cost? | Сколько это стоит? | Ха́у ма́тч даз ит кост
+Is it cheaper? | Это дешевле? | Из ит чи́пэ
+Does it cost less? | Это стоит меньше? | Даз ит кост лэс
+Is it interesting? | Это интересно? | Из ит и́нтристин
+Does it seem interesting? | Это кажется интересным? | Даз ит сиим и́нтристин
+Is it good? | Это хорошо? | Из ит гуд
+Does it work well? | Это работает хорошо? | Даз ит уо́рк уэл
+Does she teach English? | Она преподаёт английский? | Даз ши тиич и́нглиш
+Is she a teacher or not? | Она учитель или нет? | Из ши э ти́чэ оо нот
+Are they happy? | Они счастливы? | Аа зэй хэ́пи
+Do they live happily? | Они живут счастливо? | Ду зэй лив хэ́пили
+How are you? | Как у тебя дела? | Ха́у аа ю
+How do you feel? | Как ты себя чувствуешь? | Хау ду ю фиил
+How is she? | Как у неё дела? | Хау из ши
+How does she feel? | Как она себя чувствует? | Хау даз ши фиил
+How is he? | Как у него дела? | Хау из хи
+How does he feel? | Как он себя чувствует? | Хау даз хи фиил
+Where do you live? | Где ты живёшь? | Уэ́э ду ю лив
+Where are you? | Где ты? | Уэ́э аа ю
+Are you in the park now? | Ты в парке сейчас? | Аа ю ин зэ паак нау
+Do you often go to the park? | Ты часто ходишь в парк? | Ду ю о́фн го́у ту зэ паак
+Is he there? | Он там? | Из хи зээ
+Does he work there? | Он работает там? | Даз хи уо́рк зээ
+Why does it seem so strange? | Почему это кажется таким странным? | Уа́й даз ит сиим соу стрэйндж
+Why is it so strange? | Почему это так странно? | Уа́й из ит соу стрэйндж
+Are you worried about it? | Ты обеспокоен насчёт этого? | Аа ю уо́рид эба́ут ит
+Do you worry about it? | Ты беспокоишься насчёт этого? | Ду ю уо́ри эба́ут ит
+Do you agree? | Ты согласен? | Ду ю эгри́
+Is it good for her? | Это хорошо для неё? | Из ит гуд фоо хёо
+Does she agree? | Она согласна? | Даз ши эгри́
+Are you ready or not? | Ты готов или нет? | Аа ю рэ́ди оо нот
+Does she work from home? | Она работает из дома? | Даз ши уо́рк фром хо́ум
+Are you tired today? | Ты устал сегодня? | Аа ю та́йэд тудэ́й
+Are you at work now or at home? | Ты сейчас на работе или дома? | Аа ю эт уо́рк нау оор эт хо́ум
+Does she teach English or study? | Она преподаёт английский или учится? | Даз ши тиич и́нглиш оо ста́ди
+Does it cost more or less? | Это стоит больше или меньше? | Даз ит кост мо́о оо лэс
+How does she feel today? | Как она себя чувствует сегодня? | Хау даз ши фиил тудэ́й
+Do you often go to the park in the evening? | Ты часто ходишь в парк вечером? | Ду ю о́фн го́у ту зэ паак ин зи и́внин
+Does he work there every day? | Он работает там каждый день? | Даз хи уо́рк зээ э́ври дэй
+Do you worry about it now? | Ты беспокоишься об этом сейчас? | Ду ю уо́ри эба́ут ит нау
+Is it good for her or for us? | Это хорошо для неё или для нас? | Из ит гуд фоо хёо оо фоо ас
+Does she agree with this decision? | Она согласна с этим решением? | Даз ши эгри́ уиз зис диси́жн
+Why does it seem so strange for you? | Почему это кажется таким странным для тебя? | Уа́й даз ит сиим соу стрэйндж фоо ю
+
+# БЛОК 3: ОШИБКИ
+Do you at work? | Are you at work? | Аа ю эт уо́рк | В вопросе без глагола действия перед местом ставится форма глагола to be (Are you), а не Do you.
+Are you work? | Do you work? | Ду ю уо́рк | При наличии глагола действия work общий вопрос в Present Simple строится с помощью Do you, а не Are you.
+Are you student? | Are you a student? | Аа ю э стью́дэнт | Перед профессией или статусом в единственном числе обязателен неопределённый артикль a.
+Does it cost more expensive? | Does it cost more? | Даз ит кост мо́о | Глагол cost («стоить») сам выражает цену, поэтому после него ставится more, без слова expensive.
+Does it work good? | Does it work well? | Даз ит уо́рк уэл | С глаголом действия work используется наречие образа действия well, а не прилагательное good.
+Are she a teacher or not? | Is she a teacher or not? | Из ши э ти́чэ оо нот | Для местоимения she в вопросе с to be используется форма Is she, а не Are she.
+Do they live happy? | Do they live happily? | Ду зэй лив хэ́пили | С глаголом live в значении «как» используется наречие happily, а не прилагательное happy.
+How do you are? | How are you? | Ха́у аа ю | В вопросе без глагола действия не нужно смешивать do и are: правильная форма How are you?
+Where do you are? | Where are you? | Уэ́э аа ю | Когда нет глагола действия, вопрос строится через форму to be (Where are you?), а не через do.
+Are you worry about it? | Do you worry about it? | Ду ю уо́ри эба́ут ит | Worry здесь глагол действия, поэтому вопрос задаётся с помощью Do you, а не Are you.
+
+# БЛОК 4: АУДИРОВАНИЕ
+Are you at work? | Аа ю эт уо́рк
+Do you work? | Ду ю уо́рк
+Are you a student? | Аа ю э стью́дэнт
+Is it expensive? | Из ит экспэ́нсив
+Does it cost more? | Даз ит кост мо́о
+Does it work well? | Даз ит уо́рк уэл
+How are you? | Ха́у аа ю
+How do you feel? | Хау ду ю фиил
+Are you worried about it? | Аа ю уо́рид эба́ут ит
+Do you agree? | Ду ю эгри́
+
+# БЛОК 5: СЛОЖНЫЕ ПРЕДЛОЖЕНИЯ
+## СТУПЕНЬ 1: EN_TO_RU
+Are you at work now or do you usually work from home on Friday? | Ты сейчас на работе или обычно работаешь из дома в пятницу? | Аа ю эт уо́рк нау оо ду ю ю́жуали уо́рк фром хо́ум он фра́йдэй
+Does she teach English or is she a student at this university? | Она преподаёт английский или она студентка в этом университете? | Даз ши тиич и́нглиш оо из ши э стью́дэнт эт зис юнивёосити
+Why does it seem so strange to you when he says that it is good for her? | Почему это кажется таким странным тебе, когда он говорит, что это хорошо для неё? | Уа́й даз ит сиим соу стрэйндж ту ю уэн хи сэз зэт ит из гуд фоо хёо
+Are you worried about it now, or do you agree with our decision? | Ты обеспокоен насчёт этого сейчас или согласен с нашим решением? | Аа ю уо́рид эба́утит нау оо ду ю эгри́ уиз ау́э диси́жн
+
+## СТУПЕНЬ 2: RU_TO_EN
+Ты в парке сейчас или ты часто ходишь в парк после работы? | Are you in the park now or do you often go to the park after work? | Аа ю ин зэ паак нау оо ду ю о́фн го́у ту зэ паак а́афтэ уо́рк
+Сколько это стоит и это дешевле или дороже, чем в том магазине? | How much does it cost and is it cheaper or more expensive than in that shop? | Ха́у ма́тч даз ит кост энд из ит чи́пэ оо мо́о экспэ́нсив зэн ин зэт шоп
+Как она себя чувствует сегодня и она согласна пойти туда с нами? | How does she feel today and does she agree to go there with us? | Хау даз ши фиил тудэ́й энд даз ши эгри́ ту го́у зээ уиз ас
+Он работает там каждый день или он только учится в этой группе? | Does he work there every day or does he only study in this group? | Даз хи уо́рк зээ э́ври дэй оо даз хи о́унли ста́ди ин зис грууп
+
+# БЛОК 6: СВЯЗНЫЙ ТЕКСТ
+## EN_TEXT
+Are you at work now or are you at home? I see you are busy today, so how do you feel? Does she teach English or is she a teacher at another school? It is not expensive, and it seems very interesting for our team. Why does it seem so strange for you? Are you worried about it or not? I think it is good for her, and she agrees with us. | Ты сейчас на работе или дома? Я вижу, ты сегодня занят, так как ты себя чувствуешь? Она преподаёт английский или она учитель в другой школе? Это недорого и кажется очень интересным для нашей команды. Почему это кажется таким странным для тебя? Ты обеспокоен насчёт этого или нет? Я думаю, это хорошо для неё, и она согласна с нами.
+
+## RU_TEXT
+Ты в парке сейчас или ты часто ходишь в парк вечером? Сколько это стоит и это дешевле или нет? Он работает там каждый день или он живёт в другом городе? Как у неё дела и она готова начать урок сейчас? Это работает хорошо, но это не кажется срочным для нас. Ты беспокоишься об этом или ты согласен с моим мнением? | Are you in the park now or do you often go to the park in the evening? How much does it cost and is it cheaper or not? Does he work there every day or does he live in another city? How is she and is she ready to start the lesson now? It works well, but it doesn't seem urgent for us. Do you worry about it or do you agree with my opinion?
