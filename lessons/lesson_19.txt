@@ -1,0 +1,152 @@
+# УРОК: 19
+# НАЗВАНИЕ: Отрицания в Present Simple: глагол действия (don't/doesn't) vs глагол to be (am not/isn't/aren't). Глаголы состояния: feel, seem, look, interest, agree, cost, afraid of.
+
+# БЛОК 1: RU_TO_EN
+Я не на работе сейчас. | I'm not at work now. | Айм нот эт уёок нау
+Я не работаю каждый день. | I don't work every day. | Ай доунт уёок э́ври дэй
+Он не счастлив. | He isn't happy. | Хи и́знт хэ́пи
+Он не чувствует себя счастливым. | He doesn't feel happy. | Хи да́знт фиил хэ́пи
+Она не здесь. | She isn't here. | Ши и́знт хи́э
+Она не живёт здесь. | She doesn't live here. | Ши да́знт лив хи́э
+Это нетрудно. | It isn't difficult. | Ит и́знт ди́фикалт
+Это не кажется трудным. | It doesn't seem difficult. | Ит да́знт сиим ди́фикалт
+Это не одно и то же. | It isn't the same. | Ит и́знт зэ сэйм
+Это не выглядит одинаково. | It doesn't look the same. | Ит да́знт лук зэ сэйм
+Это неинтересно. | It isn't interesting. | Ит и́знт и́нтристин
+Это не интересует меня. | It doesn't interest me. | Ит да́знт и́нтрист ми
+Он не выглядит старым. | He doesn't look old. | Хи да́знт лук оулд
+Он не старый. | He isn't old. | Хи и́знт оулд
+Он не учится. | He doesn't study. | Хи да́знт ста́ди
+Он не студент. | He isn't a student. | Хи и́знт э стью́дэнт
+Я не устал. | I'm not tired. | Айм нот та́йэд
+Я не очень устал. | I'm not very tired. | Айм нот вэ́ри та́йэд
+Я не занят. | I'm not busy. | Айм нот би́зи
+У меня нет времени сейчас. | I don't have time now. | Ай доунт хэв тайм нау
+Я не боюсь этого. | I'm not afraid of it. | Айм нот эфрэ́йд овит
+Я не согласен. | I don't agree. | Ай доунт эгри́
+Я не согласен с ним. | I don't agree with him. | Ай доунт эгри́ уиз хим
+Это не бесплатно. | It isn't free. | Ит и́знт фрии
+Это не стоит так много денег. | It doesn't cost so much money. | Ит да́знт кост соу матч ма́ни
+Это не так много денег. | It isn't much money. | Ит и́знт матч ма́ни
+Это не ошибка. | It isn't a mistake. | Ит и́знт э мистэ́йк
+Это не кажется ошибкой. | It doesn't seem a mistake. | Ит да́знт сиим э мистэ́йк
+Это не срочно. | It isn't urgent. | Ит и́знт ё́рджэнт
+Это не кажется срочным. | It doesn't seem urgent. | Ит да́знт сиим ё́рджэнт
+Я вижу, что это не так легко. | I see that it isn't so easy. | Ай сии зэт ит и́знт соу и́зи
+Я вижу, что это не кажется таким лёгким. | I see that it doesn't seem so easy. | Ай сии зэт ит да́знт сиим соу и́зи
+Он говорит, что он не боится. | He says that he isn't afraid. | Хи сэз зэт хи и́знт эфрэ́йд
+Она говорит мне, что она не боится. | She tells me that she isn't afraid. | Ши тэлз ми зэт ши и́знт эфрэ́йд
+Он говорит, что это недорого. | He says that it isn't expensive. | Хи сэз зэт ит и́знт экспэ́нсив
+Она говорит, что она не платит за это. | She says that she doesn't pay for it. | Ши сэз зэт ши да́знт пэй фоо ит
+Я не думаю, что это лучше. | I don't think that it's better. | Ай доунт синк зэт итс бэ́тэ
+Это не кажется лучше. | It doesn't seem better. | Ит да́знт сиим бэ́тэ
+Он не на работе сегодня, но он работает дома. | He isn't at work today, but he works at home. | Хи и́знт эт уёок тудэ́й бат хи уёокс эт хоум
+Я не согласен с этим, потому что это не кажется срочным. | I don't agree with it because it doesn't seem urgent. | Ай доунт эгри́ уиз ит бико́з ит да́знт сиим ё́рджэнт
+Это не одно и то же, поэтому нам нужно проверить это. | It isn't the same, so we need to check it. | Ит и́знт зэ сэйм соу уи ниид ту чэк ит
+Она не живёт здесь, но она часто приходит сюда. | She doesn't live here, but she often comes here. | Ши да́знт лив хи́э бат ши о́фн камз хи́э
+Я не устал сегодня, поэтому я могу помочь тебе. | I'm not tired today, so I can help you. | Айм нот та́йэд тудэ́й соу ай кэн хэлп ю
+Он не студент, но он учит английский каждый день. | He isn't a student, but he learns English every day. | Хи и́знт э стью́дэнт бат хи лёонз и́нглиш э́ври дэй
+Это не интересует меня, потому что у меня нет времени. | It doesn't interest me because I don't have time. | Ит да́знт и́нтрист ми бико́з ай доунт хэв тайм
+Она не согласна со мной, но она не боится этого. | She doesn't agree with me, but she isn't afraid of it. | Ши да́знт эгри́ уиз ми бат ши и́знт эфрэ́йд овит
+Я думаю, что это не стоит так много денег. | I think that it doesn't cost so much money. | Ай синк зэт ит да́знт кост соу матч ма́ни
+Он говорит, что это не кажется таким трудным. | He says that it doesn't seem so difficult. | Хи сэз зэт ит да́знт сиим соу ди́фикалт
+Я вижу, что она не занята в данный момент. | I see that she isn't busy at the moment. | Ай сии зэт ши и́знт би́зи эт зэ мо́умэнт
+Мы не думаем, что это не так сложно. | We don't think that it isn't so difficult. | Уи доунт синк зэт ит и́знт соу ди́фикалт
+
+# БЛОК 2: EN_TO_RU
+I'm not at work today. | Я сегодня не на работе. | Айм нот эт уёок тудэ́й
+I don't work every day. | Я не работаю каждый день. | Ай доунт уёок э́ври дэй
+He isn't happy. | Он не счастлив. | Хи и́знт хэ́пи
+He doesn't feel happy. | Он не чувствует себя счастливым. | Хи да́знт фиил хэ́пи
+She isn't here. | Она не здесь. | Ши и́знт хи́э
+She doesn't live here. | Она не живёт здесь. | Ши да́знт лив хи́э
+It isn't difficult. | Это нетрудно. | Ит и́знт ди́фикалт
+It doesn't seem difficult. | Это не кажется трудным. | Ит да́знт сиим ди́фикалт
+It isn't the same. | Это не одно и то же. | Ит и́знт зэ сэйм
+It doesn't look the same. | Это не выглядит одинаково. | Ит да́знт лук зэ сэйм
+It isn't interesting. | Это неинтересно. | Ит и́знт и́нтристин
+It doesn't interest me. | Это не интересует меня. | Ит да́знт и́нтрист ми
+He doesn't look old. | Он не выглядит старым. | Хи да́знт лук оулд
+He isn't old. | Он не старый. | Хи и́знт оулд
+He doesn't study. | Он не учится. | Хи да́знт ста́ди
+He isn't a student. | Он не студент. | Хи и́знт э стью́дэнт
+I'm not tired. | Я не устал. | Айм нот та́йэд
+I'm not very tired. | Я не очень устал. | Айм нот вэ́ри та́йэд
+I'm not busy. | Я не занят. | Айм нот би́зи
+I don't have time now. | У меня сейчас нет времени. | Ай доунт хэв тайм нау
+I'm not afraid of it. | Я не боюсь этого. | Айм нот эфрэ́йд овит
+I don't agree. | Я не согласен. | Ай доунт эгри́
+I don't agree with her. | Я не согласен с ней. | Ай доунт эгри́ уиз хёо
+It isn't free. | Это не бесплатно. | Ит и́знт фрии
+It doesn't cost so much money. | Это не стоит так много денег. | Ит да́знт кост соу матч ма́ни
+It isn't much money. | Это не так много денег. | Ит и́знт матч ма́ни
+It isn't a mistake. | Это не ошибка. | Ит и́знт э мистэ́йк
+It doesn't seem a mistake. | Это не кажется ошибкой. | Ит да́знт сиим э мистэ́йк
+It isn't urgent. | Это не срочно. | Ит и́знт ё́рджэнт
+It doesn't seem urgent. | Это не кажется срочным. | Ит да́знт сиим ё́рджэнт
+I see that it isn't so easy. | Я вижу, что это не так легко. | Ай сии зэт ит и́знт соу и́зи
+I see that it doesn't seem so easy. | Я вижу, что это не кажется таким лёгким. | Ай сии зэт ит да́знт сиим соу и́зи
+He says that he isn't afraid. | Он говорит, что он не боится. | Хи сэз зэт хи и́знт эфрэ́йд
+She tells me that she isn't afraid. | Она говорит мне, что она не боится. | Ши тэлз ми зэт ши и́знт эфрэ́йд
+He says that it isn't expensive. | Он говорит, что это недорого. | Хи сэз зэт ит и́знт экспэ́нсив
+She says that she doesn't pay for it. | Она говорит, что она не платит за это. | Ши сэз зэт ши да́знт пэй фоо ит
+I don't think that it's better. | Я не думаю, что это лучше. | Ай доунт синк зэт итс бэ́тэ
+It doesn't seem better. | Это не кажется лучше. | Ит да́знт сиим бэ́тэ
+She isn't at work today, but she works from home. | Она сегодня не на работе, но работает из дома. | Ши и́знт эт уёок тудэ́й бат ши уёокс фром хоум
+I don't agree with him because it doesn't seem urgent. | Я не согласен с ним, потому что это не кажется срочным. | Ай доунт эгри́ уиз хим бико́з ит да́знт сиим ё́рджэнт
+It isn't the same, so we need more time. | Это не одно и то же, поэтому нам нужно больше времени. | Ит и́знт зэ сэйм соу уи ниид моо тайм
+He doesn't live here, but he often comes here. | Он не живёт здесь, но часто приходит сюда. | Хи да́знт лив хи́э бат хи о́фн камз хи́э
+We aren't tired today, so we want to walk. | Мы сегодня не устали, поэтому хотим погулять. | Уи а́ант та́йэд тудэ́й соу уи уо́нт ту уоок
+She isn't a student, but she studies online. | Она не студентка, но учится онлайн. | Ши и́знт э стью́дэнт бат ши ста́диз онла́йн
+It doesn't interest them because they don't have free time. | Это не интересует их, потому что у них нет свободного времени. | Ит да́знт и́нтрист зэм бико́з зэй доунт хэв фрии тайм
+He doesn't agree with me, but he isn't afraid of it. | Он не согласен со мной, но он этого не боится. | Хи да́знт эгри́ уиз ми бат хи и́знт эфрэ́йд овит
+I think that it doesn't cost much money. | Я думаю, что это не стоит много денег. | Ай синк зэт ит да́знт кост матч ма́ни
+She says that it doesn't seem so easy. | Она говорит, что это не кажется таким лёгким. | Ши сэз зэт ит да́знт сиим соу и́зи
+I see that he isn't busy now. | Я вижу, что он сейчас не занят. | Ай сии зэт хи и́знт би́зи нау
+They don't think that it's urgent. | Они не думают, что это срочно. | Зэй доунт синк зэт итс ё́рджэнт
+
+# БЛОК 3: ОШИБКИ
+I don't at work now. | I'm not at work now. | Айм нот эт уёок нау | Если нет глагола действия, отрицание строится через to be (I'm not), а не don't.
+He doesn't happy. | He isn't happy. | Хи и́знт хэ́пи | Happy — это прилагательное, поэтому используется форма to be (isn't), а не doesn't.
+She doesn't here. | She isn't here. | Ши и́знт хи́э | Здесь нет глагола действия, поэтому ставится связка isn't, а не doesn't.
+It isn't seem difficult. | It doesn't seem difficult. | Ит да́знт сиим ди́фикалт | Seem — это глагол действия, поэтому отрицание строится через doesn't.
+It isn't same. | It isn't the same. | Ит и́знт зэ сэйм | Устойчивая фраза «одно и то же» всегда требует определённого артикля the.
+It doesn't interest to me. | It doesn't interest me. | Ит да́знт и́нтрист ми | Глагол interest требует прямого дополнения без предлога to.
+He isn't student. | He isn't a student. | Хи и́знт э стью́дэнт | Перед исчисляемым существительным в единственном числе (статус) обязателен артикль a.
+I'm not afraid it. | I'm not afraid of it. | Айм нот эфрэ́йд овит | Конструкция «бояться чего-то» требует предлога of: afraid of.
+I'm not agree with you. | I don't agree with you. | Ай доунт эгри́ уиз ю | Agree — это глагол действия, поэтому отрицание строится с don't, а не с to be.
+It doesn't cost so many money. | It doesn't cost so much money. | Ит да́знт кост соу матч ма́ни | Money — неисчисляемое существительное, поэтому используется much, а не many.
+
+# БЛОК 4: АУДИРОВАНИЕ
+I'm not at work now. | Айм нот эт уёок нау
+I don't work every day. | Ай доунт уёок э́ври дэй
+He isn't happy. | Хи и́знт хэ́пи
+He doesn't feel happy. | Хи да́знт фиил хэ́пи
+She isn't here. | Ши и́знт хи́э
+It isn't the same. | Ит и́знт зэ сэйм
+It doesn't interest me. | Ит да́знт и́нтрист ми
+He isn't a student. | Хи и́знт э стью́дэнт
+I'm not afraid of it. | Айм нот эфрэ́йд овит
+I don't agree. | Ай доунт эгри́
+It isn't much money. | Ит и́знт матч ма́ни
+I don't think it's better. | Ай доунт синк итс бэ́тэ
+
+# БЛОК 5: СЛОЖНЫЕ ПРЕДЛОЖЕНИЯ
+## СТУПЕНЬ 1: EN_TO_RU
+I see that it doesn't seem so easy, but he isn't afraid of it. | Я вижу, что это не кажется таким лёгким, но он этого не боится. | Ай сии зэт ит да́знт сиим соу и́зи бат хи и́знт эфрэ́йд овит
+He says that it isn't expensive, and it doesn't cost so much money. | Он говорит, что это недорого, и это не стоит так много денег. | Хи сэз зэт ит и́знт экспэ́нсив энд ит да́знт кост соу матч ма́ни
+She tells me that she isn't a student and doesn't study at university now. | Она говорит мне, что она не студентка и сейчас не учится в университете. | Ши тэлз ми зэт ши и́знт э стью́дэнт энд да́знт ста́ди эт юнивёосити нау
+I don't think that it's better, so I don't agree with him today. | Я не думаю, что это лучше, поэтому сегодня я не согласен с ним. | Ай доунт синк зэт итс бэ́тэ соу ай доунт эгри́ уиз хим тудэ́й
+
+## СТУПЕНЬ 2: RU_TO_EN
+Я не на работе сегодня, но у меня нет много времени, поэтому я не очень устал. | I'm not at work today, but I don't have much time, so I'm not very tired. | Айм нот эт уёок тудэ́й бат ай доунт хэв матч тайм соу айм нот вэ́ри та́йэд
+Она говорит, что её здесь нет, но она не живёт в том городе. | She says that she isn't here, but she doesn't live in that city. | Ши сэз зэт ши и́знт хи́э бат ши да́знт лив ин зэт си́ти
+Это не одно и то же, и это не интересует нас. | It isn't the same, and it doesn't interest us. | Ит и́знт зэ сэйм энд ит да́знт и́нтрист ас
+Это не кажется срочным, но это не ошибка. | It doesn't seem urgent, but it isn't a mistake. | Ит да́знт сиим ё́рджэнт бат ит и́знт э мистэ́йк
+
+# БЛОК 6: СВЯЗНЫЙ ТЕКСТ
+## EN_TEXT
+I'm not at work today, so I'm not very tired. I don't work every day because I study online. My friend isn't a student, and he doesn't study at university. He says that he isn't afraid of difficulties, and it doesn't seem difficult for him. It isn't the same for us, and I don't agree with him. This course doesn't cost much money, and it isn't a mistake. | Я сегодня не на работе, поэтому не очень устал. Я не работаю каждый день, потому что учусь онлайн. Мой друг не студент, и он не учится в университете. Он говорит, что не боится трудностей, и для него это не кажется трудным. Для нас это не одно и то же, и я с ним не согласен. Этот курс не стоит много денег, и это не ошибка.
+
+## RU_TEXT
+Она не здесь сейчас, но она часто приходит сюда. Она говорит мне, что не чувствует себя счастливой сегодня. Я вижу, что это не так легко для неё. Он не выглядит старым, но он говорит, что это не срочно. Это не так много денег, но я не думаю, что это лучше. | She isn't here now, but she often comes here. She tells me that she doesn't feel happy today. I see that it isn't so easy for her. He doesn't look old, but he says that it isn't urgent. It isn't much money, but I don't think that it's better.
