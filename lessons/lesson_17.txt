@@ -1,152 +1,178 @@
 # УРОК: 17
-# НАЗВАНИЕ: Плавное усложнение: связки because / so / or, уточнения места и времени на знакомой базе
+# НАЗВАНИЕ: Специальные вопросы с to be (в связке с уроками 10, 12, 13, 14, 15)
 
 # БЛОК 1: RU_TO_EN
-Я не занят сейчас. | I'm not busy now. | Айм нот би́зи нау
-Она работает из дома? | Does she work from home? | Даз ши уёок фром хоум
-Мы часто говорим об этом. | We often talk about it. | Уи о́фн тоок эба́ут ит
-Он не устал сегодня. | He isn't tired today. | Хи и́знт та́йэд тудэ́й
-Ты хочешь пойти туда? | Do you want to go there? | Ду ю уо́нт ту гоу зээ
-Я не уверен насчёт этого. | I'm not sure about it. | Айм нот шу́э эба́ут ит
-Это нелегко для меня сейчас. | It isn't easy for me now. | Ит и́знт и́зи фоо ми нау
-Они не дома сегодня вечером. | They aren't at home tonight. | Зэй а́ант эт хоум туна́йт
-Ты действительно хочешь учить английский онлайн? | Do you really want to learn English online? | Ду ю ри́эли уо́нт ту лёон и́нглиш онла́йн
-Это не проблема для нашей команды сегодня. | It isn't a problem for our team today. | Ит и́знт э про́блем фоо ауэ тиим тудэ́й
-Он не пьёт кофе утром. | He doesn't drink coffee in the morning. | Хи да́знт дринк ко́фи ин зэ мо́онин
-У меня есть немного свободного времени. | I have some free time. | Ай хэв сам фрии тайм
-Мы видим этот красивый отель. | We see this beautiful hotel. | Уи сии зис бью́тифул хоутэ́л
-Она не боится ошибок. | She isn't afraid of mistakes. | Ши и́знт эфрэ́йд ов мистэ́йкс
-Сколько стоит этот билет? | How much does this ticket cost? | Хау матч даз зис ти́кит кост
-Я не хочу тратить деньги на это. | I don't want to spend money on it. | Ай доунт уо́нт ту спэнд ма́ни он ит
-Он не работает сегодня, потому что он дома. | He doesn't work today because he is at home. | Хи да́знт уёок тудэ́й бико́з хи из эт хоум
-Это легко или трудно для тебя? | Is it easy or difficult for you? | Из ит и́зи оо ди́фикалт фоо ю
-Она сейчас на кухне или в комнате? | Is she in the kitchen now or in the room? | Из ши ин зэ ки́чин нау оор ин зэ руум
-Мы не можем пойти туда сегодня, потому что у нас мало времени. | We can't go there today because we have little time. | Уи каант гоу зээ тудэ́й бико́з уи хэв литл тайм
-Я знаю, как добраться туда. | I know how to get there. | Ай ноу хау ту гэт зээ
-У неё нет каких-либо вопросов. | She doesn't have any questions. | Ши да́знт хэв э́ни куэ́счэнз
-Ты обычно приходишь домой рано? | Do you usually come home early? | Ду ю ю́жуали кам хоум ёоли
-Это неверно, потому что здесь есть ошибка. | It's incorrect because there is a mistake here. | Итс инкэрэ́кт бико́з зээ из э мистэ́йк хи́э
-Мне нужна твоя помощь с этим. | I need your help with this. | Ай ниид ёо хэлп уиз зис
-Ты свободен сегодня вечером? | Are you free tonight? | Аа ю фрии туна́йт
-Ты знаешь, почему это происходит? | Do you know why it happens? | Ду ю ноу уай ит хэ́пэнз
-Он не хочет говорить об этом сейчас, потому что он занят. | He doesn't want to talk about it now because he is busy. | Хи да́знт уо́нт ту тоок эба́ут ит нау бико́з хи из би́зи
-У нас нет времени сегодня, поэтому мы работаем дома. | We don't have time today, so we work at home. | Уи доунт хэв тайм тудэ́й соу уи уёок эт хоум
-Это действительно важно для нас, потому что мы учим английский каждый день. | It's really important for us because we learn English every day. | Итс ри́эли импо́отэнт фоорас бико́з уи лёон и́нглиш э́ври дэй
-Она часто звонит мне. | She often calls me. | Ши о́фн коолз ми
-Мы пользуемся интернетом каждый день. | We use the Internet every day. | Уи юуз зи и́нтэрнэт э́ври дэй
-Он не делает таких ошибок. | He doesn't make such mistakes. | Хи да́знт мэйк сач мистэ́йкс
-Это не так интересно для нас. | It isn't so interesting for us. | Ит и́знт соу и́нтристин фоорас
-Ты согласен с моим мнением? | Do you agree with my opinion? | Ду ю эгри́ уиз май опи́ньэн
-Ты готов или нет? | Are you ready or not? | Аа ю рэ́ди оо нот
-Ей нужно больше практики в английском. | She needs more practice in English. | Ши нийдз моо прэ́ктис ин и́нглиш
-Я думаю, что это не лучшее решение для нас. | I think that it isn't the best decision for us. | Ай синк зэт ит и́знт зэ бэст диси́жн фоорас
-Он хочет жить в другом городе, потому что здесь слишком шумно. | He wants to live in another city because it's too noisy here. | Хи уо́нтс ту лив ин эна́зэ си́ти бико́з итс туу но́йзи хи́э
-Ты действительно уверен, что это правильно? | Are you really sure that it's right? | Аа ю ри́эли шу́э зэт итс райт
-Я живу в этом городе. | I live in this city. | Ай лив ин зис си́ти
-Она не пьёт чай по вечерам. | She doesn't drink tea in the evening. | Ши да́знт дринк тии ин зи и́внин
-Где ты обычно покупаешь книги? | Where do you usually buy books? | Уээ ду ю ю́жуали бай букс
-Мы не устали после работы. | We aren't tired after work. | Уи а́ант та́йэд а́афтэ уёок
-Это возможно сделать сегодня. | It's possible to do it today. | Итс по́сэбл ту ду ит тудэ́й
-Он работает дома, но не хочет работать вечером. | He works at home, but he doesn't want to work in the evening. | Хи уёокс эт хоум бат хи да́знт уо́нт ту уёок ин зи и́внин
-Ты знаешь, где купить это? | Do you know where to buy it? | Ду ю ноу уээ ту бай ит
-Она не боится говорить по-английски, потому что у неё есть практика. | She isn't afraid to speak English because she has practice. | Ши и́знт эфрэ́йд ту спиик и́нглиш бико́з ши хэз прэ́ктис
-Я думаю, что это не так сложно для нас, если мы занимаемся регулярно. | I think that it isn't so difficult for us if we practice regularly. | Ай синк зэт ит и́знт соу ди́фикалт фоорас иф уи прэ́ктис рэ́гьюлэли
-Мы хотим поехать в другое место в выходные, но у нас пока нет денег. | We want to go to another place at the weekend, but we don't have money yet. | Уи уо́нт ту гоу ту эна́зэ плэйс эт зэ уиикэ́нд бат уи доунт хэв ма́ни йэт
+## ПОДБЛОК 1: НОВЫЕ (WHY, WHO, WHERE, HOW, WHAT)
+Почему ты так занят? | Why are you so busy? | Уай аа ю соу би́зи
+Почему он прав? | Why is he right? | Уай из хи райт
+Кто прав? | Who is right? | Ху из райт
+Кто они? | Who are they? | Ху аа зэй
+Где ты? | Where are you? | Уээ аа ю
+Откуда она? | Where is she from? | Уээ из ши фром
+Как у тебя дела? | How are you? | Хау аа ю
+Сколько им лет? | How old are they? | Хау оулд аа зэй
+Что в этой коробке? | What's in this box? | Уотс ин зис бокс
+Как тебя зовут? | What's your name? | Уотс ёё нэйм
+
+## ПОДБЛОК 2: НОВЫЕ (ВАРИАЦИИ И HOW MUCH)
+Почему это так дорого? | Why is it so expensive? | Уай из ит соу экспэ́нсив
+Почему она так расстроена? | Why is she so upset? | Уай из ши соу апсэ́т
+Кто здесь? | Who is here? | Ху из хи́э
+Кто она? | Who is she? | Ху из ши
+Где это место? | Where is this place? | Уээ из зис плэйс
+Откуда ты? | Where are you from? | Уээ аа ю фром
+Сколько ей лет? | How old is she? | Хау оулд из ши
+Что неправильно? | What's wrong? | Уотс ронг
+Какая у него работа? | What's his job? | Уотс хиз джоб
+Сколько стоит эта книга? | How much is this book? | Хау мач из зис бук
+
+## ПОДБЛОК 3: НОВЫЕ (HOW MUCH: TO BE VS COST И СРАВНЕНИЕ)
+Сколько стоит это платье? | How much is this dress? | Хау мач из зис дрэс
+Сколько стоят эти брюки? | How much are these trousers? | Хау мач аа зииз тра́узэз
+Сколько стоит эта пара джинсов? | How much is this pair of jeans? | Хау мач из зис пээ ов джинз
+Сколько это стоит? | How much does it cost? | Хау мач даз ит кост
+Сколько стоит этот дом? | How much is this house? | Хау мач из зис хаус
+Сколько стоит эта квартира? | How much does this apartment cost? | Хау мач даз зис эпа́атмэнт кост
+Что лучше? | What's better? | Уотс бэ́тэ
+Что хуже? | What's worse? | Уотс уёос
+Что дороже? | What's more expensive? | Уотс моо экспэ́нсив
+Что важнее? | What's more important? | Уотс моо импо́отнт
+
+## ПОДБЛОК 4: МИКС С УРОКАМИ 13–15 (TO BE)
+Я не дома. | I'm not at home. | Айм нот эт хоум
+Она не занята сейчас. | She isn't busy now. | Ши и́знт би́зи нау
+Она моя сестра. | She's my sister. | Шииз май си́стэ
+Я не боюсь этого. | I'm not afraid of it. | Айм нот эфрэ́йд ов ит
+Это очень важно. | It's very important. | Итс вэ́ри импо́отнт
+Я думаю, это возможно. | I think it's possible. | Ай синк итс по́сибл
+Она из Соединённых Штатов. | She is from the United States. | Ши из фром зэ юна́йтид стэйтс
+Это не лучшее решение. | It isn't the best decision. | Ит и́знт зэ бэст диси́жн
+Он очень счастлив. | He is very happy. | Хи из вэ́ри хэ́пи
+Он сейчас на работе. | He is at work now. | Хи из эт уёок нау
+
+## ПОДБЛОК 5: МИКС С УРОКАМИ 10 И 12 (ВОПРОСЫ И ГЛАГОЛЫ)
+Где ты живёшь? | Where do you live? | Уээ ду ю лив
+Как ты себя чувствуешь? | How do you feel? | Хау ду ю фиил
+Ты часто ходишь в парк? | Do you often go to the park? | Ду ю о́фн гоу ту зэ паак
+Она преподаёт английский? | Does she teach English? | Даз ши тиич и́нглиш
+Ты обеспокоен насчёт этого? | Are you worried about it? | Аа ю уа́рид эба́ут ит
+Ты беспокоишься об этом сейчас? | Do you worry about it now? | Ду ю уа́ри эба́ут ит нау
+Какие страны ты хочешь посетить? | What countries do you want to visit? | Уот ка́нтриз ду ю уонт ту ви́зит
+Когда у тебя есть время на это? | When do you have time for it? | Уэн ду ю хэв тайм фоо ит
+Сколько у тебя вопросов? | How many questions do you have? | Хау мэ́ни куэ́счнз ду ю хэв
+Она согласна с этим решением? | Does she agree with this decision? | Даз ши эгри́ уиз зис диси́жн
 
 # БЛОК 2: EN_TO_RU
-I'm not tired now. | Я сейчас не устал. | Айм нот та́йэд нау
-Does he live in this city? | Он живёт в этом городе? | Даз хи лив ин зис си́ти
-We often study English online. | Мы часто учим английский онлайн. | Уи о́фн ста́ди и́нглиш онла́йн
-She isn't at home today. | Её сегодня нет дома. | Ши и́знт эт хоум тудэ́й
-Do they want to visit us? | Они хотят навестить нас? | Ду зэй уо́нт ту ви́зит ас
-We aren't sure about this plan. | Мы не уверены насчёт этого плана. | Уи а́ант шу́э эба́ут зис плэн
-It isn't difficult for me today. | Для меня это сегодня несложно. | Ит и́знт ди́фикалт фоо ми тудэ́й
-He isn't busy this evening. | Он не занят этим вечером. | Хи и́знт би́зи зис и́внин
-Does she really like this music? | Ей действительно нравится эта музыка? | Даз ши ри́эли лайк зис мью́зик
-It isn't a mistake for beginners. | Это не ошибка для начинающих. | Ит и́знт э мистэ́йк фоо биги́нэз
-They don't drink coffee in the evening. | Они не пьют кофе по вечерам. | Зэй доунт дринк ко́фи ин зи и́внин
-She has some free time today. | У неё сегодня есть немного свободного времени. | Ши хэз сам фрии тайм тудэ́й
-He sees that modern hotel. | Он видит тот современный отель. | Хи сииз зэт мо́дэн хоутэ́л
-We aren't afraid of difficult tasks. | Мы не боимся сложных заданий. | Уи а́ант эфрэ́йд ов ди́фикалт тааскс
-How much does this course cost? | Сколько стоит этот курс? | Хау матч даз зис коос кост
-She doesn't want to spend money on it. | Она не хочет тратить деньги на это. | Ши да́знт уо́нт ту спэнд ма́ни он ит
-I don't work today because I'm at home. | Я сегодня не работаю, потому что я дома. | Ай доунт уёок тудэ́й бико́з айм эт хоум
-Is it cheap or expensive for you? | Это дёшево или дорого для тебя? | Из ит чиип оор экспэ́нсив фоо ю
-Are they in the city now or at home? | Они сейчас в городе или дома? | Аа зэй ин зэ си́ти нау оор эт хоум
-He can't come today because he is busy. | Он не может прийти сегодня, потому что занят. | Хи каант кам тудэ́й бико́з хи из би́зи
-She knows how to get there. | Она знает, как добраться туда. | Ши ноуз хау ту гэт зээ
-He doesn't have any questions today. | У него сегодня нет каких-либо вопросов. | Хи да́знт хэв э́ни куэ́счэнз тудэ́й
-Does she usually come home early? | Она обычно приходит домой рано? | Даз ши ю́жуали кам хоум ёоли
-It's wrong because there is a mistake here. | Это неправильно, потому что здесь есть ошибка. | Итс рон бико́з зээ из э мистэ́йк хи́э
-We need your help with this task. | Нам нужна твоя помощь с этим заданием. | Уи ниид ёо хэлп уиз зис тааск
-Are you free this evening? | Ты свободен этим вечером? | Аа ю фрии зис и́внин
-Does she know why it happens? | Она знает, почему это происходит? | Даз ши ноу уай ит хэ́пэнз
-We don't want to talk about it now because we are busy. | Мы не хотим говорить об этом сейчас, потому что мы заняты. | Уи доунт уо́нт ту тоок эба́ут ит нау бико́з уи аа би́зи
-She doesn't have time today, so she works from home. | У неё сегодня нет времени, поэтому она работает из дома. | Ши да́знт хэв тайм тудэ́й соу ши уёокс фром хоум
-It's really important for us because we speak English every day. | Это действительно важно для нас, потому что мы говорим по-английски каждый день. | Итс ри́эли импо́отэнт фоорас бико́з уи спиик и́нглиш э́ври дэй
-He often calls his friends. | Он часто звонит своим друзьям. | Хи о́фн коолз хиз фрэндз
-They use the Internet every day. | Они пользуются интернетом каждый день. | Зэй юуз зи и́нтэрнэт э́ври дэй
-She doesn't make such mistakes. | Она не делает таких ошибок. | Ши да́знт мэйк сач мистэ́йкс
-It isn't so interesting for me. | Для меня это не так интересно. | Ит и́знт соу и́нтристин фоо ми
-Do they agree with your opinion? | Они согласны с твоим мнением? | Ду зэй эгри́ уиз ёо опи́ньэн
-Is she ready or not? | Она готова или нет? | Из ши рэ́ди оо нот
-He needs more practice in English. | Ему нужно больше практики в английском. | Хи нийдз моо прэ́ктис ин и́нглиш
-I think that it isn't the best choice for us. | Я думаю, что это не лучший выбор для нас. | Ай синк зэт ит и́знт зэ бэст чойс фоорас
-She wants to live in another place because it's too noisy here. | Она хочет жить в другом месте, потому что здесь слишком шумно. | Ши уо́нтс ту лив ин эна́зэ плэйс бико́з итс туу но́йзи хи́э
-Are you really sure that it's correct? | Ты действительно уверен, что это верно? | Аа ю ри́эли шу́э зэт итс кэрэ́кт
-We live in this town. | Мы живём в этом городке. | Уи лив ин зис таун
-He doesn't drink tea in the evening. | Он не пьёт чай по вечерам. | Хи да́знт дринк тии ин зи и́внин
-Where do you usually read books? | Где ты обычно читаешь книги? | Уээ ду ю ю́жуали риид букс
-They aren't tired after work. | Они не устали после работы. | Зэй а́ант та́йэд а́афтэ уёок
-It's possible to do it now. | Это возможно сделать сейчас. | Итс по́сэбл ту ду ит нау
-She works from home, but she doesn't want to work tonight. | Она работает из дома, но не хочет работать сегодня вечером. | Ши уёокс фром хоум бат ши да́знт уо́нт ту уёок туна́йт
-Does he know where to buy it? | Он знает, где купить это? | Даз хи ноу уээ ту бай ит
-He isn't afraid to speak English because he has practice. | Он не боится говорить по-английски, потому что у него есть практика. | Хи и́знт эфрэ́йд ту спиик и́нглиш бико́з хи хэз прэ́ктис
-I think that it isn't so difficult for you if you study regularly. | Я думаю, что это не так сложно для тебя, если ты занимаешься регулярно. | Ай синк зэт ит и́знт соу ди́фикалт фоо ю иф ю ста́ди рэ́гьюлэли
-They want to go to another city at the weekend, but they don't have money yet. | Они хотят поехать в другой город на выходных, но у них пока нет денег. | Зэй уо́нт ту гоу ту эна́зэ си́ти эт зэ уиикэ́нд бат зэй доунт хэв ма́ни йэт
+## ПОДБЛОК 1: НОВЫЕ (WHY, WHO, WHERE, HOW, WHAT)
+Why are you so busy? | Почему ты так занят? | [Уай аа ю соу би́зи]
+Why is he right? | Почему он прав? | [Уай из хи райт]
+Who is right? | Кто прав? | [Ху из райт]
+Who are they? | Кто они? | [Ху аа зэй]
+Where are you? | Где ты? | [Уээ аа ю]
+Where is she from? | Откуда она? | [Уээ из ши фром]
+How are you? | Как у тебя дела? | [Хау аа ю]
+How old are they? | Сколько им лет? | [Хау оулд аа зэй]
+What's in this box? | Что в этой коробке? | [Уотс ин зис бокс]
+What's your name? | Как тебя зовут? | [Уотс ёё нэйм]
+
+## ПОДБЛОК 2: НОВЫЕ (ВАРИАЦИИ И HOW MUCH)
+Why is it so expensive? | Почему это так дорого? | [Уай из ит соу экспэ́нсив]
+Why is she so upset? | Почему она так расстроена? | [Уай из ши соу апсэ́т]
+Who is here? | Кто здесь? | [Ху из хи́э]
+Who is she? | Кто она? | [Ху из ши]
+Where is this place? | Где это место? | [Уээ из зис плэйс]
+Where are you from? | Откуда ты? | [Уээ аа ю фром]
+How old is she? | Сколько ей лет? | [Хау оулд из ши]
+What's wrong? | Что неправильно? | [Уотс ронг]
+What's his job? | Какая у него работа? | [Уотс хиз джоб]
+How much is this book? | Сколько стоит эта книга? | [Хау мач из зис бук]
+
+## ПОДБЛОК 3: НОВЫЕ (HOW MUCH: TO BE VS COST И СРАВНЕНИЕ)
+How much is this dress? | Сколько стоит это платье? | [Хау мач из зис дрэс]
+How much are these trousers? | Сколько стоят эти брюки? | [Хау мач аа зииз тра́узэз]
+How much is this pair of jeans? | Сколько стоит эта пара джинсов? | [Хау мач из зис пээ ов джинз]
+How much does it cost? | Сколько это стоит? | [Хау мач даз ит кост]
+How much is this house? | Сколько стоит этот дом? | [Хау мач из зис хаус]
+How much does this apartment cost? | Сколько стоит эта квартира? | [Хау мач даз зис эпа́атмэнт кост]
+What's better? | Что лучше? | [Уотс бэ́тэ]
+What's worse? | Что хуже? | [Уотс уёос]
+What's more expensive? | Что дороже? | [Уотс моо экспэ́нсив]
+What's more important? | Что важнее? | [Уотс моо импо́отнт]
+
+## ПОДБЛОК 4: МИКС С УРОКАМИ 13–15 (TO BE)
+I'm not at home. | Я не дома. | [Айм нот эт хоум]
+She isn't busy now. | Она сейчас не занята. | [Ши и́знт би́зи нау]
+She's my sister. | Она моя сестра. | [Шииз май си́стэ]
+I'm not afraid of it. | Я не боюсь этого. | [Айм нот эфрэ́йд ов ит]
+It's very important. | Это очень важно. | [Итс вэ́ри импо́отнт]
+I think it's possible. | Я думаю, это возможно. | [Ай синк итс по́сибл]
+She is from the United States. | Она из Соединённых Штатов. | [Ши из фром зэ юна́йтид стэйтс]
+It isn't the best decision. | Это не лучшее решение. | [Ит и́знт зэ бэст диси́жн]
+He is very happy. | Он очень счастлив. | [Хи из вэ́ри хэ́пи]
+He is at work now. | Он сейчас на работе. | [Хи из эт уёок нау]
+
+## ПОДБЛОК 5: МИКС С УРОКАМИ 10 И 12 (ВОПРОСЫ И ГЛАГОЛЫ)
+Where do you live? | Где ты живёшь? | [Уээ ду ю лив]
+How do you feel? | Как ты себя чувствуешь? | [Хау ду ю фиил]
+Do you often go to the park? | Ты часто ходишь в парк? | [Ду ю о́фн гоу ту зэ паак]
+Does she teach English? | Она преподаёт английский? | [Даз ши тиич и́нглиш]
+Are you worried about it? | Ты обеспокоен насчёт этого? | [Аа ю уа́рид эба́ут ит]
+Do you worry about it now? | Ты беспокоишься об этом сейчас? | [Ду ю уа́ри эба́ут ит нау]
+What countries do you want to visit? | Какие страны ты хочешь посетить? | [Уот ка́нтриз ду ю уонт ту ви́зит]
+When do you have time for it? | Когда у тебя есть время на это? | [Уэн ду ю хэв тайм фоо ит]
+How many questions do you have? | Сколько у тебя вопросов? | [Хау мэ́ни куэ́счнз ду ю хэв]
+Does she agree with this decision? | Она согласна с этим решением? | [Даз ши эгри́ уиз зис диси́жн]
 
 # БЛОК 3: ОШИБКИ
-He doesn't work today because he at home. | He doesn't work today because he is at home. | Хи да́знт уёок тудэ́й бико́з хи из эт хоум | В придаточном предложении после because нет действия, поэтому нужна форма глагола to be (is).
-Is it easy or difficult to you? | Is it easy or difficult for you? | Из ит и́зи оо ди́фикалт фоо ю | При субъективной оценке («легко/трудно для тебя») используется предлог for, а не to.
-Are she in the kitchen now? | Is she in the kitchen now? | Из ши ин зэ ки́чин нау | Для местоимения she в вопросе с to be используется форма Is, а не Are.
-It isn't problem for our team. | It isn't a problem for our team. | Ит и́знт э про́блем фоо ауэ тиим | Перед исчисляемым существительным в единственном числе (problem) нужен неопределённый артикль a.
-Does she has any questions today? | Does she have any questions today? | Даз ши хэв э́ни куэ́счэнз тудэ́й | После does смысловой глагол ставится в начальной форме: have, а не has.
-He isn't afraid to mistakes. | He isn't afraid of mistakes. | Хи и́знт эфрэ́йд ов мистэ́йкс | Прилагательное afraid в значении «бояться чего-то» употребляется с предлогом of.
-Are you ready or no? | Are you ready or not? | Аа ю рэ́ди оо нот | В конструкции уточнения в конце вопроса используется связка or not, а не or no.
-She doesn't wants to work tonight. | She doesn't want to work tonight. | Ши да́знт уо́нт ту уёок туна́йт | После вспомогательного doesn't смысловой глагол want ставится в начальной форме без -s.
-It is too noisy to here. | It is too noisy here. | Ит из туу но́йзи хи́э | Перед наречием места here предлог to не используется.
-I work from home because I'm not tired after work. | I work from home, so I'm not tired after work. | Ай уёок фром хоум соу айм нот та́йэд а́афтэ уёок | Следствие («поэтому») вводится словом so, а because вводит причину («потому что»).
+Where she is from? | Where is she from? | Уээ из ши фром | В специальном вопросе с to be глагол is ставится перед подлежащим she, а предлог from — в конце.
+How old is they? | How old are they? | Хау оулд аа зэй | Для подлежащего they используется форма are, а не is.
+Who are right? | Who is right? | Ху из райт | Когда в вопросе с who нет другого подлежащего, по умолчанию ставится форма is.
+How much does this house costs? | How much does this house cost? | Хау мач даз зис хаус кост | После вспомогательного does глагол cost стоит в начальной форме без -s.
+How much are these pair of jeans? | How much is this pair of jeans? | Хау мач из зис пээ ов джинз | Слово pair в единственном числе (this pair), поэтому используется форма is.
+What is in the box are? | What's in the box? | Уотс ин зэ бокс | Без отдельного подлежащего вопрос строится с What's / What is без лишнего are в конце.
+Why you are so busy? | Why are you so busy? | Уай аа ю соу би́зи | В вопросе с to be порядок слов обратный: сначала are, затем подлежащее you.
+How do you are? | How are you? | Хау аа ю | При отсутствии глагола действия do не ставится; вопрос строится через to be: How are you?
+I am not afraid it. | I'm not afraid of it. | Айм нот эфрэ́йд ов ит | С прилагательным afraid в значении «бояться кого-то/чего-то» обязателен предлог of.
+It is a money. | It's money. | Итс ма́ни | С неисчисляемым существительным money неопределённый артикль a не ставится.
 
 # БЛОК 4: АУДИРОВАНИЕ
-I'm not busy now. | Айм нот би́зи нау
-Does she work from home? | Даз ши уёок фром хоум
-He isn't tired today. | Хи и́знт та́йэд тудэ́й
-Do you want to go there? | Ду ю уо́нт ту гоу зээ
-He doesn't drink coffee in the morning. | Хи да́знт дринк ко́фи ин зэ мо́онин
-She isn't afraid of mistakes. | Ши и́знт эфрэ́йд ов мистэ́йкс
-Is it easy or difficult for you? | Из ит и́зи оо ди́фикалт фоо ю
-Are you ready or not? | Аа ю рэ́ди оо нот
-We don't have time today. | Уи доунт хэв тайм тудэ́й
-She needs more practice in English. | Ши нийдз моо прэ́ктис ин и́нглиш
-Do you know where to buy it? | Ду ю ноу уээ ту бай ит
-It isn't the best decision. | Ит и́знт зэ бэст диси́жн
+## ПОДБЛОК 1
+Why are you so busy? | Уай аа ю соу би́зи
+Why is he right? | Уай из хи райт
+Who is right? | Ху из райт
+Who are they? | Ху аа зэй
+
+## ПОДБЛОК 2
+Where are you? | Уээ аа ю
+Where is she from? | Уээ из ши фром
+How are you? | Хау аа ю
+How old are they? | Хау оулд аа зэй
+
+## ПОДБЛОК 3
+What's in this box? | Уотс ин зис бокс
+What's your name? | Уотс ёё нэйм
+How much is this book? | Хау мач из зис бук
+How much does it cost? | Хау мач даз ит кост
 
 # БЛОК 5: СЛОЖНЫЕ ПРЕДЛОЖЕНИЯ
 ## СТУПЕНЬ 1: EN_TO_RU
-I'm not tired today because I work from home and don't spend time on the road. | Я сегодня не устал, потому что работаю из дома и не трачу время на дорогу. | Айм нот та́йэд тудэ́й бико́з ай уёок фром хоум энд доунт спэнд тайм он зэ роуд
-Is she in the kitchen now or is she in another room because she wants to study? | Она сейчас на кухне или в другой комнате, потому что хочет позаниматься? | Из ши ин зэ ки́чин нау оор из ши ин эна́зэ руум бико́з ши уо́нтс ту ста́ди
-We aren't sure that it's the best price, so we want to check it online. | Мы не уверены, что это лучшая цена, поэтому хотим проверить её онлайн. | Уи а́ант шу́э зэт итс зэ бэст прайс соу уи уо́нт ту чэк ит онла́йн
-Does he know how to get there tonight or does he prefer to stay at home? | Он знает, как добраться туда сегодня вечером, или предпочитает остаться дома? | Даз хи ноу хау ту гэт зээ туна́йт оор даз хи прифёо ту стэй эт хоум
+Why is it so expensive and how much does this computer cost? | Почему это так дорого и сколько стоит этот компьютер? | [Уай из ит соу экспэ́нсив энд хау мач даз зис компью́тэ кост]
+Where is she from and how old is she now? | Откуда она и сколько ей лет сейчас? | [Уээ из ши фром энд хау оулд из ши нау]
+I see you aren't at home now, so where are you and what's in that box? | Я вижу, ты сейчас не дома, так где ты и что в той коробке? | [Ай сии ю аант эт хоум нау, соу уээ аа ю энд уотс ин зэт бокс]
+I think it isn't the best decision, and it isn't so effective for us. | Я думаю, это не лучшее решение и это не так эффективно для нас. | [Ай синк ит и́знт зэ бэст диси́жн, энд ит и́знт соу ифэ́ктив фоо ас]
 
 ## СТУПЕНЬ 2: RU_TO_EN
-Это не проблема для нашей команды сегодня, потому что у нас есть время и мы готовы. | It isn't a problem for our team today because we have time and we are ready. | Ит и́знт э про́блем фоо ауэ тиим тудэ́й бико́з уи хэв тайм энд уи аа рэ́ди
-Ты действительно уверен, что это правильно, или нам нужно проверить это? | Are you really sure that it's right, or do we need to check it? | Аа ю ри́эли шу́э зэт итс райт оо ду уи ниид ту чэк ит
-Она не боится говорить по-английски, поэтому она часто общается с друзьями на английском. | She isn't afraid to speak English, so she often talks to friends in English. | Ши и́знт эфрэ́йд ту спиик и́нглиш соу ши о́фн тоокс ту фрэндз ин и́нглиш
-Я думаю, что это не так сложно для нас, но нам нужно заниматься каждый день. | I think that it isn't so difficult for us, but we need to practice every day. | Ай синк зэт ит и́знт соу ди́фикалт фоорас бат уи ниид ту прэ́ктис э́ври дэй
+Почему она так расстроена и как у неё дела сегодня? | Why is she so upset and how is she today? | [Уай из ши соу апсэ́т энд хау из ши тудэ́й]
+Сколько стоят эти сумки и что дороже: эта сумка или то платье? | How much are these bags and what's more expensive: this bag or that dress? | [Хау мач аа зииз бэгз энд уотс моо экспэ́нсив: зис бэг оо зэт дрэс]
+Я знаю, она не учитель, но откуда она и какая у неё работа? | I know she isn't a teacher, but where is she from and what's her job? | [Ай ноу ши и́знт э ти́чэ, бат уээ из ши фром энд уотс хёо джоб]
+Ты часто ходишь в парк и откуда ты? | Do you often go to the park and where are you from? | [Ду ю о́фн гоу ту зэ паак энд уээ аа ю фром]
 
 # БЛОК 6: СВЯЗНЫЙ ТЕКСТ
 ## EN_TEXT
-Today I work from home, so I'm not tired after work. I have some free time this evening and want to speak English. Is it easy or difficult to learn a language every day? I think that it isn't so difficult for us if we practice regularly. My friend isn't at home tonight because he wants to go to another place. Do you know where to buy good books or is it better to order them online? | Сегодня я работаю из дома, поэтому не устал после работы. Сегодня вечером у меня есть немного свободного времени, и я хочу поговорить по-английски. Легко или трудно учить язык каждый день? Я думаю, что для нас это не так сложно, если мы занимаемся регулярно. Моего друга нет дома сегодня вечером, потому что он хочет пойти в другое место. Ты знаешь, где купить хорошие книги или лучше заказать их онлайн?
+How are you? Why are you so busy today? I'm not at work now, and I'm not at home. I see you're in another country. Where is this shop? How much does this bag cost? It isn't cheap, and it isn't free. What's in this box? I think it is a good book, and it isn't difficult. Who is there? She is my friend, and she is from England. She isn't old, and she isn't afraid of these questions. I know it isn't a mistake. | Как дела? Почему ты сегодня так занят? Я сейчас не на работе и не дома. Я вижу, ты в другой стране. Где этот магазин? Сколько стоит эта сумка? Это не дёшево и не бесплатно. Что в этой коробке? Я думаю, это хорошая книга, и она несложная. Кто там? Она моя подруга, и она из Англии. Она не старая и не боится этих вопросов. Я знаю, это не ошибка.
 
 ## RU_TEXT
-Она не занята сейчас, поэтому мы можем обсудить наш проект вместе. Это не ошибка — задавать вопросы, когда ты чего-то не понимаешь. Ты готов начать урок сегодня или нет? Я не уверен насчёт этой идеи, но это интересно для нашей команды. Она часто приходит домой рано и отдыхает после работы. Мы не боимся ошибок, потому что учимся шаг за шагом. | She isn't busy now, so we can discuss our project together. It isn't a mistake to ask questions when you don't understand something. Are you ready to start the lesson today or not? I'm not sure about this idea, but it's interesting for our team. She often comes home early and relaxes after work. We aren't afraid of mistakes because we learn step by step.
+Как у тебя дела? Почему ты такой грустный сегодня? Я знаю, ты не на работе сейчас. Где ты? Сколько стоит этот компьютер и сколько стоит эта квартира? Что лучше и что важнее для нас? Я думаю, это не так плохо, но это не лучший ответ. Они не дома сейчас, они в парке. Она согласна с этим решением, и это очень важно. | How are you? Why are you so sad today? I know you aren't at work now. Where are you? How much does this computer cost and how much does this apartment cost? What's better and what's more important for us? I think it isn't so bad, but it isn't the best answer. They aren't at home now, they are in the park. She agrees with this decision, and it is very important.
+```[cite: 2, 3]
+
+Теперь файл полностью готов. Начинаем отрабатывать урок по цепочке — с какого блока начнём?
