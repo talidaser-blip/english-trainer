@@ -1,180 +1,181 @@
 # УРОК: 10
-# НАЗВАНИЕ: Общие вопросы в Present Simple для 3-го лица (Does he / she / it), альтернативные вопросы, want to, listen to music и связки с another
+# НАЗВАНИЕ: To be vs глаголы действия (do / does) в вопросах и утверждениях
 
 # БЛОК 1: RU_TO_EN
-## ПОДБЛОК 1: БАЗОВЫЕ ВОПРОСЫ С DOES (5 ИЗ УР.1-9 + 5 ИЗ УР.10)
-Я живу в Нью-Йорке. | I live in New York. | Ай лив ин нью йоок
-Он работает очень много. | He works very much. | Хи уёокс вэри матч
-Она не понимает это правило. | She doesn't understand this rule. | Ши да́знт андэстэ́нд зис руул
-У нас нет каких-либо вопросов. | We don't have any questions. | Уи доунт хэв э́ни куэ́счэнз
-Ты часто пользуешься интернетом? | Do you often use the Internet? | Ду ю о́фн юуз зи и́нтэрнэт
-Он работает? | Does he work? | Даз хи уёок
-Она учится? | Does she study? | Даз ши ста́ди
-Он понимает это? | Does he understand it? | Даз хи андэстэ́нд ит
-Это помогает тебе? | Does it help you? | Даз ит хэлп ю
+## ПОДБЛОК 1: СОСТОЯНИЕ И МЕСТОНАХОЖДЕНИЕ (TO BE VS ОБЫЧНЫЙ ГЛАГОЛ)
+Ты на работе? | Are you at work? | Аа ю эт уёок
+Ты в парке сейчас? | Are you in the park now? | Аа ю ин зэ паак нау
+Он там? | Is he there? | Из хи зээ
+Ты сейчас на работе или дома? | Are you at work now or at home? | Аа ю эт уёок нау оо эт хоум
+Где ты? | Where are you? | Уээ аа ю
+Ты работаешь? | Do you work? | Ду ю уёок
+Ты часто ходишь в парк? | Do you often go to the park? | Ду ю о́фн гоу ту зэ паак
+Он работает там? | Does he work there? | Даз хи уёок зээ
+Она работает из дома? | Does she work from home? | Даз ши уёок фром хоум
+Где ты живёшь? | Where do you live? | Уээ ду ю лив
+
+## ПОДБЛОК 2: ПРОФЕССИЯ / СТАТУС (TO BE + A) И ВОПРОСЫ С DO / DOES
+Ты студент? | Are you a student? | Аа ю э стью́дэнт
+Она учитель или нет? | Is she a teacher or not? | Из ши э ти́чэ оо нот
+Ты учишься? | Do you study? | Ду ю ста́ди
+Она преподаёт английский? | Does she teach English? | Даз ши тиич и́нглиш
+Она преподаёт английский или учится? | Does she teach English or study? | Даз ши тиич и́нглиш оо ста́ди
 Она согласна? | Does she agree? | Даз ши эгри́
+Ты беспокоишься об этом? | Do you worry about it? | Ду ю уа́ри эба́ут ит
+Это хорошо для неё или для нас? | Is it good for her or for us? | Из ит гуд фоо хёо оо фоо ас
+Как она себя чувствует? | How does she feel? | Хау даз ши фиил
+Он работает там каждый день? | Does he work there every day? | Даз хи уёок зээ э́ври дэй
 
-## ПОДБЛОК 2: АЛЬТЕРНАТИВА, НАРЕЧИЯ И СТОИМОСТЬ (5 ИЗ УР.1-9 + 5 ИЗ УР.10)
-Ты говоришь по-английски очень хорошо. | You speak English very well. | Ю спиик и́нглиш вэри уэл
-Мы видим университет. | We see a university. | Уи сии э юнивёосити
-Ему не нравится эта музыка. | He doesn't like this music. | Хи да́знт лайк зис мью́зик
-Тебе нравится путешествовать? | Do you like traveling? | Ду ю лайк трэ́вэлин
-Мне нужна твоя помощь. | I need your help. | Ай ниид ёо хэлп
-Он работает или учится? | Does he work or study? | Даз хи уёок оо ста́ди
-Это действительно мотивирует тебя? | Does it really motivate you? | Даз ит ри́эли мо́утивэйт ю
-Она часто путешествует? | Does she often travel? | Даз ши о́фн трэ́вл
-Это часто происходит? | Does it often happen? | Даз ит о́фн хэ́пэн
+## ПОДБЛОК 3: ПРИЗНАК / ОЦЕНКА (TO BE) VS ДЕЙСТВИЕ / ВОСПРИЯТИЕ (DO / DOES)
+Это дорого? | Is it expensive? | Из ит экспэ́нсив
+Это дешевле? | Is it cheaper? | Из ит чи́ипэ
+Это интересно? | Is it interesting? | Из ит и́нтристин
+Это хорошо? | Is it good? | Из ит гуд
+Это хорошо для неё? | Is it good for her? | Из ит гуд фоо хёо
+Это хорошо для неё или для нас? | Is it good for her or for us? | Из ит гуд фоо хёо оо фоо ас
+Почему это так странно? | Why is it so strange? | Уай из ит соу стрэйндж
 Это стоит больше? | Does it cost more? | Даз ит кост моо
+Это стоит меньше? | Does it cost less? | Даз ит кост лэс
+Это стоит больше или меньше? | Does it cost more or less? | Даз ит кост моо оо лэс
 
-## ПОДБЛОК 3: ОБЛАДАНИЕ, МЕСТО И МУЗЫКА (5 ИЗ УР.1-9 + 5 ИЗ УР.10)
-Она часто звонит мне. | She often calls me. | Ши о́фн коолз ми
-Они не говорят эту странную вещь. | They don't say this strange thing. | Зэй доунт сэй зис стрэйндж син
-У него есть собака. | He has a dog. | Хи хэз э дог
-Ты чувствуешь прогресс? | Do you feel progress? | Ду ю фиил про́грэс
-Она не помнит его имя. | She doesn't remember his name. | Ши да́знт римэ́мбэ хиз нэйм
-У неё есть парень? | Does she have a boyfriend? | Даз ши хэв э бо́йфрэнд
-У него есть машина? | Does he have a car? | Даз хи хэв э каа
-Он живёт в доме? | Does he live in a house? | Даз хи лив ин э хаус
-Ты живёшь рядом с этим местом? | Do you live near this place? | Ду ю лив ни́э зис плэйс
-Ты часто слушаешь музыку? | Do you often listen to music? | Ду ю о́фн лисн ту мью́зик
+## ПОДБЛОК 4: ЦЕНА, СОСТОЯНИЕ, «КАК ДЕЛА?» И ОТНОШЕНИЕ
+Сколько это стоит? | How much is it? | Хау мач из ит
+Сколько это стоит? | How much does it cost? | Хау мач даз ит кост
+Они счастливы? | Are they happy? | Аа зэй хэ́пи
+Они живут счастливо? | Do they live happily? | Ду зэй лив хэ́пили
+Как у тебя дела? | How are you? | Хау аа ю
+Как ты себя чувствуешь? | How do you feel? | Хау ду ю фиил
+Как у неё дела? | How is she? | Хау из ши
+Как она себя чувствует сегодня? | How does she feel today? | Хау даз ши фиил тудэ́й
+Ты обеспокоен насчёт этого? | Are you worried about it? | Аа ю уа́рид эба́ут ит
+Ты согласен? | Do you agree? | Ду ю эгри́
 
-## ПОДБЛОК 4: ИНФИНИТИВ И ДРУГИЕ МЕСТА (5 ИЗ УР.1-9 + 5 ИЗ УР.10)
-Я не хочу обсуждать политику. | I don't want to discuss politics. | Ай доунт уо́нт ту диска́с по́литикс
-Они хотят посетить другие страны. | They want to visit other countries. | Зэй уо́нт ту ви́зит а́зэ ка́нтриз
-Я понимаю, как это работает. | I understand how it works. | Ай андэстэ́нд хау ит уёокс
-Ты хочешь поехать в Соединённые Штаты? | Do you want to go to the United States? | Ду ю уо́нт ту гоу ту зэ юна́йтид стэйтс
-Ему нужно больше практики. | He needs more practice. | Хи нийдз моо прэ́ктис
-Он хочет пойти в другое место? | Does he want to go to another place? | Даз хи уо́нт ту гоу ту эна́зэ плэйс
-Она хочет жить в другой стране? | Does she want to live in another country? | Даз ши уо́нт ту лив ин эна́зэ ка́нтри
-Он хочет пойти на ту вечеринку? | Does he want to go to that party? | Даз хи уо́нт ту гоу ту зэт па́ати
-Она действительно хочет поехать в Америку? | Does she really want to go to America? | Даз ши ри́эли уо́нт ту гоу ту эмэ́рикэ
-Она живёт одна? | Does she live alone? | Даз ши лив эло́ун
-
-## ПОДБЛОК 5: СЛОЖНЫЙ МИКС УРОКА 10 (5 ИЗ УР.1-9 + 5 ИЗ УР.10)
-Я не занимаюсь бизнесом. | I don't do business. | Ай доунт ду би́знис
-Она не делает ошибок. | She doesn't make mistakes. | Ши да́знт мэйк мистэ́йкс
-Это стоит тридцать долларов. | It costs thirty dollars. | Ит костс сёоти до́ларз
-Ты обычно делаешь это после работы? | Do you usually do it after work? | Ду ю ю́жуали ду ит а́афтэ уёок
-Я думаю, что это не работает. | I think that it doesn't work. | Ай синк зэт ит да́знт уёок
-Он понимает эту вещь? | Does he understand this thing? | Даз хи андэстэ́нд зис син
-Он часто говорит это? | Does he often say it? | Даз хи о́фн сэй ит
-У него есть девушка? | Does he have a girlfriend? | Даз хи хэв э гёолфрэнд
-Она хочет пойти на этот концерт? | Does she want to go to this concert? | Даз ши уо́нт ту гоу ту зис ко́нсэт
-Он знает, что она живёт там? | Does he know that she lives there? | Даз хи ноу зэт ши ливз зээ
+## ПОДБЛОК 5: СЛОЖНЫЙ МИКС
+Это кажется интересным? | Does it seem interesting? | Даз ит сиим и́нтристин
+Это работает хорошо? | Does it work well? | Даз ит уёок уэл
+Почему это кажется таким странным для тебя? | Why does it seem so strange for you? | Уай даз ит сиим соу стрэйндж фоо ю
+Как у него дела? | How is he? | Хау из хи
+Как он себя чувствует? | How does he feel? | Хау даз хи фиил
+Ты беспокоишься об этом сейчас? | Do you worry about it now? | Ду ю уа́ри эба́ут ит нау
+Ты готов или нет? | Are you ready or not? | Аа ю рэ́ди оо нот
+Она согласна с этим решением? | Does she agree with this decision? | Даз ши эгри́ уиз зис диси́жн
+Я не устал сегодня. | I'm not tired today. | Айм нот та́йэд тудэ́й
+Ты часто ходишь в парк вечером? | Do you often go to the park in the evening? | Ду ю о́фн гоу ту зэ паак ин зи и́внин
 
 
 # БЛОК 2: EN_TO_RU
-## ПОДБЛОК 1: БАЗОВЫЕ ВОПРОСЫ С DOES
-Does she work in an office? | Она работает в офисе? | Даз ши уёок ин эн о́фис
-Does he study at university? | Он учится в университете? | Даз хи ста́ди эт юнивёосити
-Does she understand that lesson? | Она понимает тот урок? | Даз ши андэстэ́нд зэт лэ́сн
-Does this method help them? | Этот метод помогает им? | Даз зис мэ́сод хэлп зэм
-Does he agree with our teacher? | Он согласен с нашим учителем? | Даз хи эгри́ уиз ауэ ти́чэ
-They don't have free time today. | У них сегодня нет свободного времени. | Зэй доунт хэв фрии тайм тудэ́й
-We live in this quiet town. | Мы живём в этом тихом городке. | Уи лив ин зис куа́йэт таун
-He eats fresh fruit every morning. | Он ест свежие фрукты каждое утро. | Хи иитс фрэш фруут э́ври мо́онин
-She doesn't drink black coffee. | Она не пьёт чёрный кофе. | Ши да́знт дринк блэк ко́фи
-Do you know their new address? | Ты знаешь их новый адрес? | Ду ю ноу зээ нью эдрэ́с
 
-## ПОДБЛОК 2: АЛЬТЕРНАТИВА, НАРЕЧИЯ И СТОИМОСТЬ
-Does she study or work there? | Она учится или работает там? | Даз ши ста́ди оо уёок зээ
-Does this project really interest him? | Этот проект действительно интересует его? | Даз зис про́джект ри́эли и́нтрист хим
-Does he often visit his parents? | Он часто навещает своих родителей? | Даз хи о́фн ви́зит хиз пэ́рэнтс
-Does this strange problem happen often? | Эта странная проблема часто происходит? | Даз зис стрэйндж про́блем хэ́пэн о́фн
-Does that ticket cost thirty dollars? | Тот билет стоит тридцать долларов? | Даз зэт ти́кит кост сёоти до́ларз
-She plays tennis very well. | Она играет в теннис очень хорошо. | Ши плэйз тэ́нис вэри уэл
-We don't need this expensive car. | Нам не нужна эта дорогая машина. | Уи доунт ниид зис экспэ́нсив каа
-Do they support this new rule? | Они поддерживают это новое правило? | Ду зэй сэпо́от зис нью руул
-He doesn't feel happy at work. | Он не чувствует себя счастливым на работе. | Хи да́знт фиил хэ́ппи эт уёок
-I like spending time with my family. | Мне нравится проводить время с семьёй. | Ай лайк спэ́ндин тайм уиз май фэ́мили
+## ПОДБЛОК 1: СОСТОЯНИЕ И МЕСТОНАХОЖДЕНИЕ (TO BE VS ОБЫЧНЫЙ ГЛАГОЛ)
+Are you at work? | Ты на работе? | [Аа ю эт уёок]
+Are you in the park now? | Ты в парке сейчас? | [Аа ю ин зэ паак нау]
+Is he there? | Он там? | [Из хи зээ]
+Are you at work now or at home? | Ты сейчас на работе или дома? | [Аа ю эт уёок нау оо эт хоум]
+Where are you? | Где ты? / Где ты находишься? | [Уээ аа ю]
+Do you work? | Ты работаешь? | [Ду ю уёок]
+Do you often go to the park? | Ты часто ходишь в парк? | [Ду ю о́фн гоу ту зэ паак]
+Does he work there? | Он работает там? | [Даз хи уёок зээ]
+Does she work from home? | Она работает из дома? | [Даз ши уёок фром хоум]
+Where do you live? | Где ты живёшь? | [Уээ ду ю лив]
 
-## ПОДБЛОК 3: ОБЛАДАНИЕ, МЕСТО И МУЗЫКА
-Does he have an apartment in Boston? | У него есть квартира в Бостоне? | Даз хи хэв эн эпа́атмэнт ин бо́стон
-Does she have any questions about this test? | У неё есть какие-либо вопросы по поводу этого теста? | Даз ши хэв э́ни куэ́счэнз эба́ут зис тэст
-Does your friend live near this park? | Твой друг живёт рядом с этим парком? | Даз ёо фрэнд лив ни́э зис паак
-Does he often listen to classical music? | Он часто слушает классическую музыку? | Даз хи о́фн лисн ту клэ́сикл мью́зик
-Does she live in a modern flat? | Она живёт в современной квартире? | Даз ши лив ин э мо́дэн флэт
-They don't pay for these extra lessons. | Они не платят за эти дополнительные уроки. | Зэй доунт пэй фоо зииз э́кстрэ лэ́снз
-He tells me this story every week. | Он рассказывает мне эту историю каждую неделю. | Хи тэлз ми зис сто́ри э́ври уиик
-We don't discuss politics at home. | Мы не обсуждаем политику дома. | Уи доунт диска́с по́литикс эт хоум
-Do you read English articles online? | Ты читаешь английские статьи онлайн? | Ду ю риид и́нглиш а́атиклз онла́йн
-She has some brilliant ideas. | У неё есть некоторые блестящие идеи. | Ши хэз сам бри́лиэнт айди́аз
+## ПОДБЛОК 2: ПРОФЕССИЯ / СТАТУС (TO BE + A) И ВОПРОСЫ С DO / DOES
+Are you a student? | Ты студент? | [Аа ю э стью́дэнт]
+Is she a teacher or not? | Она учитель или нет? | [Из ши э ти́чэ оо нот]
+Do you study? | Ты учишься? | [Ду ю ста́ди]
+Does she teach English? | Она преподаёт английский? | [Даз ши тиич и́нглиш]
+Does she teach English or study? | Она преподаёт английский или учится? | [Даз ши тиич и́нглиш оо ста́ди]
+Does she agree? | Она согласна? | [Даз ши эгри́]
+Do you worry about it? | Ты беспокоишься об этом? | [Ду ю уа́ри эба́ут ит]
+Do you agree? | Ты согласен? | [Ду ю эгри́]
+How does she feel? | Как она себя чувствует? | [Хау даз ши фиил]
+Does he work there every day? | Он работает там каждый день? | [Даз хи уёок зээ э́ври дэй]
 
-## ПОДБЛОК 4: ИНФИНИТИВ И ДРУГИЕ МЕСТА
-Does she want to move to another city? | Она хочет переехать в другой город? | Даз ши уо́нт ту муув ту эна́зэ си́ти
-Does he want to visit that famous museum? | Он хочет посетить тот известный музей? | Даз хи уо́нт ту ви́зит зэт фэ́ймэс мьюзи́эм
-Does she really want to study in America? | Она действительно хочет учиться в Америке? | Даз ши ри́эли уо́нт ту ста́ди ин эмэ́рикэ
-Does he live alone in that big house? | Он живёт один в том большом доме? | Даз хи лив эло́ун ин зэт биг хаус
-Does she want to go to our school concert? | Она хочет пойти на наш школьный концерт? | Даз ши уо́нт ту гоу ту ауэ скуул ко́нсэт
-I can speak English a little bit. | Я могу чуточку говорить по-английски. | Ай кэн спиик и́нглиш э литл бит
-He doesn't make mistakes in these exercises. | Он не делает ошибок в этих упражнениях. | Хи да́знт мэйк мистэ́йкс ин зииз э́ксэсайзиз
-They want to communicate with native speakers. | Они хотят общаться с носителями языка. | Зэй уо́нт ту комью́никэйт уиз нэ́йтив спи́икэз
-She doesn't think so about their plan. | Она так не думает об их плане. | Ши да́знт синк соу эба́ут зээ плэн
-Do you have any plans for tonight? | У тебя есть какие-либо планы на сегодняшний вечер? | Ду ю хэв э́ни плэнз фоо туна́йт
+## ПОДБЛОК 3: ПРИЗНАК / ОЦЕНКА (TO BE) VS ДЕЙСТВИЕ / ВОСПРИЯТИЕ (DO / DOES)
+Is it expensive? | Это дорого? | [Из ит экспэ́нсив]
+Is it cheaper? | Это дешевле? | [Из ит чи́ипэ]
+Is it interesting? | Это интересно? | [Из ит и́нтристин]
+Is it good? | Это хорошо? | [Из ит гуд]
+Is it good for her? | Это хорошо для неё? | [Из ит гуд фоо хёо]
+Is it good for her or for us? | Это хорошо для неё или для нас? | [Из ит гуд фоо хёо оо фоо ас]
+Why is it so strange? | Почему это так странно? | [Уай из ит соу стрэйндж]
+Does it cost more? | Это стоит больше? | [Даз ит кост моо]
+Does it cost less? | Это стоит меньше? | [Даз ит кост лэс]
+Does it cost more or less? | Это стоит больше или меньше? | [Даз ит кост моо оо лэс]
 
-## ПОДБЛОК 5: СЛОЖНЫЙ МИКС УРОКА 10
-Does he understand that this program doesn't work? | Он понимает, что эта программа не работает? | Даз хи андэстэ́нд зэт зис про́грэм да́знт уёок
-Does she feel that it really helps her team? | Она чувствует, что это действительно помогает её команде? | Даз ши фиил зэт ит ри́эли хэлпс хёо тиим
-Does he want to go to another party tonight? | Он хочет пойти на другую вечеринку сегодня вечером? | Даз хи уо́нт ту гоу ту эна́зэ па́ати туна́йт
-Does this ticket cost twenty or thirty dollars? | Этот билет стоит двадцать или тридцать долларов? | Даз зис ти́кит кост туэ́нти оо сёоти до́ларз
-Does she often say these strange words? | Она часто говорит эти странные слова? | Даз ши о́фн сэй зииз стрэйндж уёодз
-We use the Internet almost every day. | Мы пользуемся интернетом почти каждый день. | Уи юуз зи и́нтэрнэт о́лмоуст э́ври дэй
-He doesn't do business with that company. | Он не ведёт бизнес с той компанией. | Хи да́знт ду би́знис уиз зэт ка́мпэни
-She needs more time for her homework. | Ей нужно больше времени на домашнее задание. | Ши нийдз моо тайм фоо хёо хо́ум-уёок
-I know people who speak three languages. | Я знаю людей, которые говорят на трёх языках. | Ай ноу пиипл ху спиик срии лэ́нгвиджиз
-Do you usually go to the park after work? | Ты обычно ходишь в парк после работы? | Ду ю ю́жуали гоу ту зэ паак а́афтэ уёок
+## ПОДБЛОК 4: ЦЕНА, СОСТОЯНИЕ, «КАК ДЕЛА?» И ОТНОШЕНИЕ
+How much is it? | Сколько это стоит? | [Хау мач из ит]
+How much does it cost? | Сколько это стоит? | [Хау мач даз ит кост]
+Are they happy? | Они счастливы? | [Аа зэй хэ́пи]
+Do they live happily? | Они живут счастливо? | [Ду зэй лив хэ́пили]
+How are you? | Как у тебя дела? | [Хау аа ю]
+How do you feel? | Как ты себя чувствуешь? | [Хау ду ю фиил]
+How is she? | Как у неё дела? | [Хау из ши]
+How does she feel today? | Как она себя чувствует сегодня? | [Хау даз ши фиил тудэ́й]
+Are you worried about it? | Ты обеспокоен насчёт этого? | [Аа ю уа́рид эба́ут ит]
+Do you worry about it now? | Ты беспокоишься об этом сейчас? | [Ду ю уа́ри эба́ут ит нау]
+
+## ПОДБЛОК 5: СЛОЖНЫЙ МИКС
+Does it seem interesting? | Это кажется интересным? | [Даз ит сиим и́нтристин]
+Does it work well? | Это работает хорошо? | [Даз ит уёок уэл]
+Why does it seem so strange? | Почему это кажется таким странным? | [Уай даз ит сиим соу стрэйндж]
+Why does it seem so strange for you? | Почему это кажется таким странным для тебя? | [Уай даз ит сиим соу стрэйндж фоо ю]
+How is he? | Как у него дела? | [Хау из хи]
+How does he feel? | Как он себя чувствует? | [Хау даз хи фиил]
+Are you ready or not? | Ты готов или нет? | [Аа ю рэ́ди оо нот]
+Does she agree with this decision? | Она согласна с этим решением? | [Даз ши эгри́ уиз зис диси́жн]
+I'm not tired today. | Я не устал сегодня. | [Айм нот та́йэд тудэ́й]
+Do you often go to the park in the evening? | Ты часто ходишь в парк вечером? | [Ду ю о́фн гоу ту зэ паак ин зи и́внин]
 
 
 # БЛОК 3: ОШИБКИ
-Does he works here? | Does he work here? | Даз хи уёок хи́э | В вопросе вспомогательный глагол does забирает окончание -s, смысловой глагол используется в начальной форме.
-Is she agree? | Does she agree? | Даз ши эгри́ | В английском языке agree — это глагол, поэтому вопрос задаётся с помощью Does.
-Does it really helps you? | Does it really help you? | Даз ит ри́эли хэлп ю | После вспомогательного глагола does смысловой глагол help ставится без -s.
-Do you listen music? | Do you listen to music? | Ду ю лисн ту мью́зик | Глагол listen перед объектом обязательно требует предлога to: listen to music.
-Does he live near to this place? | Does he live near this place? | Даз хи лив ни́э зис плэйс | Предлог near переводится как «рядом с / около» и употребляется без предлога to.
-Does she want to go to another countries? | Does she want to go to other countries? | Даз ши уо́нт ту гоу ту а́зэ ка́нтриз | Перед существительным во множественном числе (countries) ставится other, а another — только перед единственным.
-Does he has a car? | Does he have a car? | Даз хи хэв э каа | В вопросе после does используется начальная форма глагола have, а не has.
-Does he understand that it don't work? | Does he understand that it doesn't work? | Даз хи андэстэ́нд зэт ит да́знт уёок | В придаточном предложении с подлежащим it отрицание образуется с помощью doesn't.
-Does she wants to go there? | Does she want to go there? | Даз ши уо́нт ту гоу зээ | При наличии вспомогательного does глагол want ставится в начальной форме без окончания -s.
-Does he know that she live there? | Does he know that she lives there? | Даз хи ноу зэт ши ливз зээ | В утвердительном придаточном предложении с подлежащим she к глаголу добавляется окончание -s (lives).
+Do you at work? | Are you at work? | Аа ю эт уёок | Перед местом без глагола действия используется форма to be (Are you), а не do.
+Are you work? | Do you work? | Ду ю уёок | С глаголом действия work в вопросе используется do, а не to be.
+Are you student? | Are you a student? | Аа ю э стью́дэнт | С исчисляемым существительным в единственном числе (обозначение статуса/профессии) нужен неопределённый артикль a.
+Does she teacher? | Is she a teacher? | Из ши э ти́чэ | Для статуса/профессии используется to be (Is she) и артикль a.
+Does she teaches English? | Does she teach English? | Даз ши тиич и́нглиш | После вспомогательного глагола does основной глагол ставится в начальную форму без окончания -s.
+Do he work there? | Does he work there? | Даз хи уёок зээ | Для местоимения he в вопросе используется вспомогательный глагол does.
+How much it costs? | How much does it cost? | Хау мач даз ит кост | В вопросе с глаголом cost требуется вспомогательный глагол does, а смысловой глагол идёт без -s.
+Do they live happy? | Do they live happily? | Ду зэй лив хэ́пили | Образ действия при глаголе live передаётся наречием happily, а не прилагательным happy.
+Are you agree? | Do you agree? | Ду ю эгри́ | Agree — глагол действия, поэтому вопрос строится через do, а не через to be.
+Does he work there every days? | Does he work there every day? | Даз хи уёок зээ э́ври дэй | Устойчивое выражение времени — every day (в единственном числе).
 
 
 # БЛОК 4: АУДИРОВАНИЕ
 ## ПОДБЛОК 1
-Does he work or study? | Даз хи уёок оо ста́ди
-Does she understand it? | Даз ши андэстэ́нд ит
-Does it really help you? | Даз ит ри́эли хэлп ю
-Does he have a car? | Даз хи хэв э каа
+Are you at work now or at home? | Аа ю эт уёок нау оо эт хоум
+Does she work from home? | Даз ши уёок фром хоум
+Are you a student? | Аа ю э стью́дэнт
+Does she teach English or study? | Даз ши тиич и́нглиш оо ста́ди
 
 ## ПОДБЛОК 2
-Does she often travel? | Даз ши о́фн трэ́вл
-Does it cost thirty dollars? | Даз ит кост сёоти до́ларз
-Do you live near this place? | Ду ю лив ни́э зис плэйс
-Do you listen to music? | Ду ю лисн ту мью́зик
+Is it good for her or for us? | Из ит гуд фоо хёо оо фоо ас
+Does it cost more or less? | Даз ит кост моо оо лэс
+Does it seem interesting? | Даз ит сиим и́нтристин
+Does it work well? | Даз ит уёок уэл
 
 ## ПОДБЛОК 3
-Does he want to go to that party? | Даз хи уо́нт ту гоу ту зэт па́ати
-Does she really want to go to America? | Даз ши ри́эли уо́нт ту гоу ту эмэ́рикэ
-Does he feel that it helps him? | Даз хи фиил зэт ит хэлпс хим
-Does she live alone? | Даз ши лив эло́ун
+How much does it cost? | Хау мач даз ит кост
+Do they live happily? | Ду зэй лив хэ́пили
+How does she feel today? | Хау даз ши фиил тудэ́й
+Do you often go to the park in the evening? | Ду ю о́фн гоу ту зэ паак ин зи и́внин
 
 
 # БЛОК 5: СЛОЖНЫЕ ПРЕДЛОЖЕНИЯ
 ## СТУПЕНЬ 1: EN_TO_RU
-Does he really want to go to another country because he has a good job there? | Он действительно хочет поехать в другую страну, потому что у него там хорошая работа? | Даз хи ри́эли уо́нт ту гоу ту эна́зэ ка́нтри бико́з хи хэз э гуд джоб зээ
-Does she understand that this old method doesn't work and they need more practice? | Она понимает, что этот старый метод не работает и им нужно больше практики? | Даз ши андэстэ́нд зэт зис оулд мэ́сод да́знт уёок энд зэй ниид моо прэ́ктис
-Does he know that she lives near this place and often listens to our music? | Он знает, что она живёт рядом с этим местом и часто слушает нашу музыку? | Даз хи ноу зэт ши ливз ни́э зис плэйс энд о́фн ли́снз ту ауэ мью́зик
-Does this ticket cost thirty dollars, or does it cost more for foreign students? | Этот билет стоит тридцать долларов, или он стоит дороже для иностранных студентов? | Даз зис ти́кит кост сёоти до́ларз оо даз ит кост моо фоо фо́рин стью́дэнтс
+Are you at work now or does she work from home? | Ты сейчас на работе или она работает из дома? | [Аа ю эт уёок нау оо даз ши уёок фром хоум]
+Is it expensive or does it cost less? | Это дорого или это стоит меньше? | [Из ит экспэ́нсив оо даз ит кост лэс]
+How are you and how does she feel today? | Как у тебя дела и как она себя чувствует сегодня? | [Хау аа ю энд хау даз ши фиил тудэ́й]
+Do you often go to the park in the evening and does he work there every day? | Ты часто ходишь в парк вечером и он работает там каждый день? | [Ду ю о́фн гоу ту зэ паак ин зи и́внин энд даз хи уёок зээ э́ври дэй]
 
 ## СТУПЕНЬ 2: RU_TO_EN
-Он чувствует, что это действительно помогает ему, когда он изучает английский онлайн? | Does he feel that it really helps him when he learns English online? | Даз хи фиил зэт ит ри́эли хэлпс хим уэн хи лёонз и́нглиш онла́йн
-Она хочет пойти на эту вечеринку, или она предпочитает остаться дома со своими друзьями? | Does she want to go to this party or does she prefer to stay at home with her friends? | Даз ши уо́нт ту гоу ту зис па́ати оо даз ши прифёо ту стэй эт хоум уиз хёо фрэндз
-Он понимает, что она не хочет говорить об этой проблеме прямо сейчас? | Does he understand that she doesn't want to talk about this problem right now? | Даз хи андэстэ́нд зэт ши да́знт уо́нт ту тоок эба́ут зис про́блем райт нау
-Она часто путешествует в другие страны, потому что она живёт одна и у неё есть деньги? | Does she often travel to other countries because she lives alone and has money? | Даз ши о́фн трэ́вл ту а́зэ ка́нтриз бико́з ши ливз эло́ун энд хэз ма́ни
+Ты студент или ты работаешь? | Are you a student or do you work? | [Аа ю э стью́дэнт оо ду ю уёок]
+Она учитель и она преподаёт английский? | Is she a teacher and does she teach English? | [Из ши э ти́чэ энд даз ши тиич и́нглиш]
+Я не устал сегодня, но ты готов или нет? | I'm not tired today, but are you ready or not? | [Айм нот та́йэд тудэ́й, бат аа ю рэ́ди оо нот]
+Почему это кажется таким странным для тебя и согласна ли она с этим решением? | Why does it seem so strange for you and does she agree with this decision? | [Уай даз ит сиим соу стрэйндж фоо ю энд даз ши эгри́ уиз зис диси́жн]
 
 
 # БЛОК 6: СВЯЗНЫЙ ТЕКСТ
 ## EN_TEXT
-Does your friend work or study now? Does he live in that house near this place? I know that he loves good music and often listens to it after work. Does he really want to go to this concert tonight? This ticket costs thirty dollars, but does it cost more for his girlfriend? I understand that they need some free time, and they want to go to another place together. | Твой друг сейчас работает или учится? Он живёт в том доме рядом с этим местом? Я знаю, что он любит хорошую музыку и часто слушает её после работы. Он действительно хочет пойти на этот концерт сегодня вечером? Этот билет стоит тридцать долларов, но стоит ли он дороже для его девушки? Я понимаю, что им нужно немного свободного времени и они хотят пойти в другое место вместе.
+Are you at work now or at home? Does she work from home? She is a teacher and she teaches English. Do you often go to the park in the evening? How is she? How does she feel today? I'm not tired today. | Ты сейчас на работе или дома? Она работает из дома? Она учитель и она преподаёт английский. Ты часто ходишь в парк вечером? Как у неё дела? Как она себя чувствует сегодня? Я не устал сегодня.
 
 ## RU_TEXT
-Она живёт одна в другом городе? Она учится в университете или работает в этой компании? Я знаю, что она часто путешествует и хочет поехать в Америку этим летом. Она понимает, что этот курс действительно помогает ей? Она часто слушает музыку на английском, когда отдыхает дома. Она хочет пойти на ту вечеринку со своими друзьями в субботу? | Does she live alone in another city? Does she study at university or work in this company? I know that she often travels and wants to go to America this summer. Does she understand that this course really helps her? She often listens to music in English when she relaxes at home. Does she want to go to that party with her friends on Saturday?
+Ты студент или ты учишься? Он работает там каждый день. Это кажется интересным, и это работает хорошо. Как у тебя дела? Ты готов или нет? Согласна ли она с этим решением? | Are you a student or do you study? He works there every day. It seems interesting, and it works well. How are you? Are you ready or not? Does she agree with this decision?
