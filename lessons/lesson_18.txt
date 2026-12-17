@@ -1,152 +1,182 @@
 # УРОК: 18
-# НАЗВАНИЕ: Смешанная практика в Present Simple: глагол действия vs связка to be (seem, look, lie, tired, afraid, agree)
+# НАЗВАНИЕ: Смешанная практика в Present Simple: обычный глагол vs связка to be (+ микс с уроками 10, 12, 13, 14, 15 и 17)
 
 # БЛОК 1: RU_TO_EN
-Я работаю. | I work. | Ай уёок
-Я на работе. | I am at work. | Ай эм эт уёок
-Это интересно. | It is interesting. | Ит из и́нтристин
-Это интересует меня. | It interests me. | Ит и́нтристс ми
-Я согласен с тобой. | I agree with you. | Ай эгри́ уиз ю
-Я очень устал. | I am very tired. | Ай эм вэ́ри та́йэд
-Он боится. | He is afraid. | Хи из эфрэ́йд
-Она выглядит очень молодо. | She looks very young. | Ши лукс вэ́ри ян
-Она очень молодая. | She is very young. | Ши из вэ́ри ян
-Это кажется очень эффективным. | It seems very effective. | Ит сиимз вэ́ри ифэ́ктив
-Это в коробке. | It is in the box. | Ит из ин зэ бокс
 Это лежит в коробке. | It lies in the box. | Ит лайз ин зэ бокс
-Это на диване. | It is on the sofa. | Ит из он зэ со́уфэ
+Это в коробке. | It is in the box. | Ит из ин зэ бокс
 Это лежит на диване. | It lies on the sofa. | Ит лайз он зэ со́уфэ
-Они вместе. | They are together. | Зэй аа тугэ́зэ
-Они живут вместе. | They live together. | Зэй лив тугэ́зэ
-Это ошибка. | It is a mistake. | Ит из э мистэ́йк
-Это кажется ошибкой. | It seems a mistake. | Ит сиимз э мистэ́йк
-Это достаточно. | It is enough. | Ит из ина́ф
-Это кажется достаточным. | It seems enough. | Ит сиимз ина́ф
-Она в университете. | She is at university. | Ши из эт юнивёосити
+Это на диване. | It is on the sofa. | Ит из он зэ со́уфэ
+Этого кажется достаточно. | It seems enough. | Ит сиимз ина́ф
+Этого достаточно. | It is enough. | Ит из ина́ф
+Это кажется необходимым. | It seems necessary. | Ит сиимз нэ́сэсэри
+Это необходимо. | It is necessary. | Ит из нэ́сэсэри
+Он выглядит очень богатым. | He looks very rich. | Хи лукс вэ́ри рич
+Он очень богатый. | He is very rich. | Хи из вэ́ри рич
+Она выглядит очень красивой. | She looks very beautiful. | Ши лукс вэ́ри бью́тифл
+Она очень красивая. | She is very beautiful. | Ши из вэ́ри бью́тифл
+Это выглядит очень просто. | It looks very simple. | Ит лукс вэ́ри си́мпл
+Это очень просто. | It is very simple. | Ит из вэ́ри си́мпл
+Ты выглядишь таким занятым. | You look so busy. | Ю лук соу би́зи
+Ты так занят. | You are so busy. | Ю аа соу би́зи
+Это стоит так дорого. | It costs so much. | Ит костс соу мач
+Это так дорого. | It is so expensive. | Ит из соу экспэ́нсив
+Это стоит так дёшево. | It costs so little. | Ит костс соу ли́тл
+Это так дёшево. | It is so cheap. | Ит из соу чиип
+Они контролируют это. | They control it. | Зэй контро́ул ит
+Это под контролем. | It is under control. | Ит из а́ндэ контро́ул
+Я учусь в университете. | I study at university. | Ай ста́ди эт юнивёосити
 Она учится в университете. | She studies at university. | Ши ста́диз эт юнивёосити
+Я в университете. | I am at university. | Ай эм эт юнивёосити
+Я учусь в школе. | I study at school. | Ай ста́ди эт скуул
 Он в школе. | He is at school. | Хи из эт скуул
-Он учится в школе. | He studies at school. | Хи ста́диз эт скуул
-Я на работе сейчас. | I am at work now. | Ай эм эт уёок нау
-Я работаю здесь. | I work here. | Ай уёок хи́э
-Она в этой комнате. | She is in this room. | Ши из ин зис руум
-Он живёт в этой комнате. | He lives in this room. | Хи ливз ин зис руум
-Они в одной группе. | They are in one group. | Зэй аар ин уан грууп
+Мы учимся в разных группах. | We study in different groups. | Уи ста́ди ин ди́фрэнт груупс
 Они учатся в одной группе. | They study in one group. | Зэй ста́ди ин уан грууп
-Я из России. | I am from Russia. | Ай эм фром ра́шэ
-Я живу в России. | I live in Russia. | Ай лив ин ра́шэ
-Он из Англии. | He is from England. | Хи из фром и́нглэнд
-Он живёт в Англии. | He lives in England. | Хи ливз ин и́нглэнд
+Мы в одной группе. | We are in one group. | Уи аар ин уан грууп
+Она живёт очень далеко отсюда. | She lives very far from here. | Ши ливз вэ́ри фаа фром хи́э
+Это так далеко отсюда. | It is so far from here. | Ит из соу фаа фром хи́э
+Они живут вместе. | They live together. | Зэй лив тугэ́зэ
+Они вместе. | They are together. | Зэй аа тугэ́зэ
+Мы живём в разных местах. | We live in different places. | Уи лив ин ди́фрэнт плэ́йсиз
+Мы в разных местах. | We are in different places. | Уи аар ин ди́фрэнт плэ́йсиз
+Мы живём в этом отеле. | We live in this hotel. | Уи лив ин зис хоутэ́л
+Она живёт в другом городе. | She lives in another city. | Ши ливз ин энэ́зэ си́ти
+Она из другого города. | She is from another city. | Ши из фром энэ́зэ си́ти
+Он из другой страны. | He is from another country. | Хи из фром энэ́зэ ка́нтри
+Я сейчас в другом месте. | I am in another place now. | Ай эм ин энэ́зэ плэ́йс нау
+Он пишет книги. | He writes books. | Хи райтс букс
+Он писатель. | He is a writer. | Хи из э ра́йтэ
+Он преподаёт английский. | He teaches English. | Хи ти́чиз и́нглиш
+Он наш учитель. | He is our teacher. | Хи из а́уэ ти́чэ
+Он тренирует моего друга. | He trains my friend. | Хи трэйнз май фрэнд
+Мы тренируемся вместе. | We train together. | Уи трэйн тугэ́зэ
+Он тренер моего друга. | He is my friend's trainer. | Хи из май фрэндз трэ́йнэ
+Он учитель моей сестры. | He is my sister's teacher. | Хи из май си́стэз ти́чэ
+Они любят друг друга. | They love each other. | Зэй лав иич а́зэ
+Ты сейчас на работе или дома? | Are you at work now or at home? | Аа ю эт уёок нау оо эт хоум
+Она преподаёт английский или учится? | Does she teach English or study? | Даз ши тиич и́нглиш оо ста́ди
+Сколько ты платишь за это? | How much do you pay for it? | Хау мач ду ю пэй фоо ит
+Какие страны ты хочешь посетить? | What countries do you want to visit? | Уот ка́нтриз ду ю уонт ту ви́зит
 Она из Соединённых Штатов. | She is from the United States. | Ши из фром зэ юна́йтид стэйтс
-Она живёт в Америке. | She lives in America. | Ши ливз ин эмэ́рикэ
-Она действительно боится. | She is really afraid. | Ши из ри́эли эфрэ́йд
-Ты действительно хочешь учить английский онлайн? | Do you really want to learn English online? | Ду ю ри́эли уо́нт ту лёон и́нглиш онла́йн
-Мы не идём туда сегодня, потому что мы устали. | We don't go there today because we are tired. | Уи доунт гоу зээ тудэ́й бико́з уи аа та́йэд
-Он не работает сегодня, потому что он дома. | He doesn't work today because he is at home. | Хи да́знт уёок тудэ́й бико́з хи из эт хоум
-Это кажется эффективным, потому что помогает нам. | It seems effective because it helps us. | Ит сиимз ифэ́ктив бико́з ит хэлпс ас
-Она учится в университете, но сейчас на работе. | She studies at university, but she is at work now. | Ши ста́диз эт юнивёосити бат ши из эт уёок нау
-Я согласен с тобой, потому что это важно. | I agree with you because it is important. | Ай эгри́ уиз ю бико́з ит из импо́отэнт
-Они живут вместе и учатся в одной группе. | They live together and study in one group. | Зэй лив тугэ́зэ энд ста́ди ин уан грууп
-Моя книга лежит на диване, а телефон в коробке. | My book lies on the sofa and my phone is in the box. | Май бук лайз он зэ со́уфэ энд май фоун из ин зэ бокс
-Он из Англии, но сейчас живёт в России. | He is from England, but he lives in Russia now. | Хи из фром и́нглэнд бат хи ливз ин ра́шэ нау
-Она выглядит очень молодо и действительно счастлива. | She looks very young and she is really happy. | Ши лукс вэ́ри ян энд ши из ри́эли хэ́пи
-Мы не боимся, потому что у нас достаточно практики. | We aren't afraid because we have enough practice. | Уи а́ант эфрэ́йд бико́з уи хэв ина́ф прэ́ктис
-Я думаю, что этого достаточно для нашей команды. | I think that it is enough for our team. | Ай синк зэт ит из ина́ф фоо ауэ тиим
-Ты согласен со мной или нет? | Do you agree with me or not? | Ду ю эгри́ уиз ми оо нот
+Мне 40 лет. | I am forty years old. | Ай эм фо́оти йи́эз оулд
+Он мой брат. | He's my brother. | Хииз май бра́зэ
+Я думаю, ты прав. | I think you're right. | Ай синк юэ райт
+Они не друзья. | They aren't friends. | Зэй аант фрэндз
+Это не лучшая идея. | It isn't the best idea. | Ит и́знт зэ бэст айди́а
+Откуда ты? | Where are you from? | Уээ аа ю фром
+Сколько стоит эта книга? | How much is this book? | Хау мач из зис бук
 
 # БЛОК 2: EN_TO_RU
-I work here. | Я работаю здесь. | Ай уёок хи́э
-I am at work now. | Я сейчас на работе. | Ай эм эт уёок нау
-It interests me. | Это интересует меня. | Ит и́нтристс ми
-It is interesting. | Это интересно. | Ит из и́нтристин
-I agree with you. | Я согласен с тобой. | Ай эгри́ уиз ю
-I am tired today. | Я сегодня устал. | Ай эм та́йэд тудэ́й
-He is afraid. | Он боится. | Хи из эфрэ́йд
-She looks very young. | Она выглядит очень молодо. | Ши лукс вэ́ри ян
-She is very young. | Она очень молодая. | Ши из вэ́ри ян
-It seems very effective. | Это кажется очень эффективным. | Ит сиимз вэ́ри ифэ́ктив
-It is on the sofa. | Это на диване. | Ит из он зэ со́уфэ
-It lies on the sofa. | Это лежит на диване. | Ит лайз он зэ со́уфэ
-It is in the box. | Это в коробке. | Ит из ин зэ бокс
-It lies in the box. | Это лежит в коробке. | Ит лайз ин зэ бокс
-They are together. | Они вместе. | Зэй аа тугэ́зэ
-They live together. | Они живут вместе. | Зэй лив тугэ́зэ
-It is a mistake. | Это ошибка. | Ит из э мистэ́йк
-It seems a mistake. | Это кажется ошибкой. | Ит сиимз э мистэ́йк
-It is enough. | Это достаточно. | Ит из ина́ф
-It seems enough. | Это кажется достаточным. | Ит сиимз ина́ф
-He is at university. | Он в университете. | Хи из эт юнивёосити
-He studies at university. | Он учится в университете. | Хи ста́диз эт юнивёосити
-She is at school. | Она в школе. | Ши из эт скуул
-She studies at school. | Она учится в школе. | Ши ста́диз эт скуул
-We are in this room. | Мы в этой комнате. | Уи аар ин зис руум
-We live in this room. | Мы живём в этой комнате. | Уи лив ин зис руум
-They are in one group. | Они в одной группе. | Зэй аар ин уан грууп
-They study in one group. | Они учатся в одной группе. | Зэй ста́ди ин уан грууп
-She is from Russia. | Она из России. | Ши из фром ра́шэ
-She lives in Russia. | Она живёт в России. | Ши ливз ин ра́шэ
-He is from England. | Он из Англии. | Хи из фром и́нглэнд
-He lives in England. | Он живёт в Англии. | Хи ливз ин и́нглэнд
-They are from the United States. | Они из Соединённых Штатов. | Зэй аа фром зэ юна́йтид стэйтс
-They live in America. | Они живут в Америке. | Зэй лив ин эмэ́рикэ
-She is really afraid. | Она действительно боится. | Ши из ри́эли эфрэ́йд
-Do you agree with him? | Ты согласен с ним? | Ду ю эгри́ уиз хим
-It is very effective. | Это очень эффективно. | Ит из вэ́ри ифэ́ктив
-This book lies on the sofa. | Эта книга лежит на диване. | Зис бук лайз он зэ со́уфэ
-That thing is in the box. | Та вещь в коробке. | Зэт син из ин зэ бокс
-We are very tired after work. | Мы очень устали после работы. | Уи аа вэ́ри та́йэд а́афтэ уёок
-He studies at school, but his sister is at university. | Он учится в школе, но его сестра в университете. | Хи ста́диз эт скуул бат хиз си́стэ из эт юнивёосити
-I agree with you because this method seems effective. | Я согласен с тобой, потому что этот метод кажется эффективным. | Ай эгри́ уиз ю бико́з зис мэ́сод сиимз ифэ́ктив
-They are in one group and often study together. | Они в одной группе и часто учатся вместе. | Зэй аар ин уан грууп энд о́фн ста́ди тугэ́зэ
-She is from the United States, but lives in England. | Она из Соединённых Штатов, но живёт в Англии. | Ши из фром зэ юна́йтид стэйтс бат ливз ин и́нглэнд
-It seems a mistake, so we need more time. | Это кажется ошибкой, поэтому нам нужно больше времени. | Ит сиимз э мистэ́йк соу уи ниид моо тайм
-He isn't afraid because he practices every day. | Он не боится, потому что занимается каждый день. | Хи и́знт эфрэ́йд бико́з хи прэ́ктисиз э́ври дэй
-She looks very young, but she is thirty years old. | Она выглядит очень молодо, но ей тридцать лет. | Ши лукс вэ́ри ян бат ши из сёоти йи́эз оулд
-I'm not tired now because I work from home. | Я сейчас не устал, потому что работаю из дома. | Айм нот та́йэд нау бико́з ай уёок фром хоум
-Is it enough for us or do we need more practice? | Этого достаточно для нас или нам нужно больше практики? | Из ит ина́ф фоорас оо ду уи ниид моо прэ́ктис
-She is in this room because she wants to study. | Она в этой комнате, потому что хочет позаниматься. | Ши из ин зис руум бико́з ши уо́нтс ту ста́ди
+It lies in the box. | Это лежит в коробке. | [Ит лайз ин зэ бокс]
+It is in the box. | Это в коробке. | [Ит из ин зэ бокс]
+It lies on the sofa. | Это лежит на диване. | [Ит лайз он зэ со́уфэ]
+It is on the sofa. | Это на диване. | [Ит из он зэ со́уфэ]
+It seems enough. | Этого кажется достаточно. | [Ит сиимз ина́ф]
+It is enough. | Этого достаточно. | [Ит из ина́ф]
+It seems necessary. | Это кажется необходимым. | [Ит сиимз нэ́сэсэри]
+It is necessary. | Это необходимо. | [Ит из нэ́сэсэри]
+He looks very rich. | Он выглядит очень богатым. | [Хи лукс вэ́ри рич]
+He is very rich. | Он очень богатый. | [Хи из вэ́ри рич]
+She looks very beautiful. | Она выглядит очень красивой. | [Ши лукс вэ́ри бью́тифл]
+She is very beautiful. | Она очень красивая. | [Ши из вэ́ри бью́тифл]
+It looks very simple. | Это выглядит очень просто. | [Ит лукс вэ́ри си́мпл]
+It is very simple. | Это очень просто. | [Ит из вэ́ри си́мпл]
+You look so busy. | Ты выглядишь таким занятым. | [Ю лук соу би́зи]
+You are so busy. | Ты так занят. | [Ю аа соу би́зи]
+It costs so much. | Это стоит так дорого. | [Ит костс соу мач]
+It is so expensive. | Это так дорого. | [Ит из соу экспэ́нсив]
+It costs so little. | Это стоит так дёшево. | [Ит костс соу ли́тл]
+It is so cheap. | Это так дёшево. | [Ит из соу чиип]
+They control it. | Они контролируют это. | [Зэй контро́ул ит]
+It is under control. | Это под контролем. | [Ит из а́ндэ контро́ул]
+I study at university. | Я учусь в университете. | [Ай ста́ди эт юнивёосити]
+She studies at university. | Она учится в университете. | [Ши ста́диз эт юнивёосити]
+I am at university. | Я в университете. | [Ай эм эт юнивёосити]
+I study at school. | Я учусь в школе. | [Ай ста́ди эт скуул]
+He is at school. | Он в школе. | [Хи из эт скуул]
+We study in different groups. | Мы учимся в разных группах. | [Уи ста́ди ин ди́фрэнт груупс]
+They study in one group. | Они учатся в одной группе. | [Зэй ста́ди ин уан грууп]
+They are in one group. | Они в одной группе. | [Зэй аар ин уан грууп]
+She lives very far from here. | Она живёт очень далеко отсюда. | [Ши ливз вэ́ри фаа фром хи́э]
+It is so far from here. | Это так далеко отсюда. | [Ит из соу фаа фром хи́э]
+They live together. | Они живут вместе. | [Зэй лив тугэ́зэ]
+They are together. | Они вместе. | [Зэй аа тугэ́зэ]
+We live in different places. | Мы живём в разных местах. | [Уи лив ин ди́фрэнт плэ́йсиз]
+We are in different places. | Мы в разных местах. | [Уи аар ин ди́фрэнт плэ́йсиз]
+We are together in this hotel. | Мы вместе в этом отеле. | [Уи аа тугэ́зэ ин зис хоутэ́л]
+She is from another city. | Она из другого города. | [Ши из фром энэ́зэ си́ти]
+She studies in another country. | Она учится в другой стране. | [Ши ста́диз ин энэ́зэ ка́нтри]
+She is in her room. | Она в своей комнате. | [Ши из ин хёо руум]
+He writes books. | Он пишет книги. | [Хи райтс букс]
+He is a writer. | Он писатель. | [Хи из э ра́йтэ]
+He is a student. | Он студент. | [Хи из э стью́дэнт]
+She is at work now. | Она сейчас на работе. | [Ши из эт уёок нау]
+She is with him at the moment. | Она с ним в данный момент. | [Ши из уиз хим эт зэ мо́умэнт]
+It is their tradition. | Это их традиция. | [Ит из зэ́э трэди́шн]
+I have so many questions. | У меня так много вопросов. | [Ай хэв соу мэ́ни куэ́счнз]
+I have too little free time. | У меня слишком мало свободного времени. | [Ай хэв туу ли́тл фрии тайм]
+They are together in this photo. | Они вместе на этой фотографии. | [Зэй аа тугэ́зэ ин зис фо́утоу]
+We relax in these photos. | Мы расслабляемся на этих фотографиях. | [Уи рилэ́кс ин зииз фо́утоуз]
+Are you a student? | Ты студент? | [Аа ю э стью́дэнт]
+Does it cost more or less? | Это стоит больше или меньше? | [Даз ит кост моо оо лэс]
+Where do you work? | Где ты работаешь? | [Уээ ду ю уёок]
+How many friends do you have? | Сколько у тебя друзей? | [Хау мэ́ни фрэндз ду ю хэв]
+He is in another country now. | Он сейчас в другой стране. | [Хи из ин энэ́зэ ка́нтри нау]
+I am very busy now. | Я очень занят сейчас. | [Ай эм вэ́ри би́зи нау]
+She's my sister. | Она моя сестра. | [Шииз май си́стэ]
+I know it's very expensive. | Я знаю, это очень дорого. | [Ай ноу итс вэ́ри экспэ́нсив]
+I'm not afraid of it. | Я не боюсь этого. | [Айм нот эфрэ́йд ов ит]
+He isn't a doctor. | Он не доктор. | [Хи и́знт э до́ктэ]
+Why are you so busy? | Почему ты так занят? | [Уай аа ю соу би́зи]
+What's your name? | Как тебя зовут? | [Уотс ёё нэйм]
 
 # БЛОК 3: ОШИБКИ
-I am work here. | I work here. | Ай уёок хи́э | В предложении есть смысловой глагол work, поэтому в Present Simple форма to be (am) не ставится.
-I at work now. | I am at work now. | Ай эм эт уёок нау | В предложении нет смыслового глагола, поэтому обязательна форма глагола to be (am).
-It is interests me. | It interests me. | Ит и́нтристс ми | Interest здесь — глагол действия с окончанием -s, связка is не нужна.
-It seems effectively. | It seems effective. | Ит сиимз ифэ́ктив | После глагола-связки seem используется прилагательное (effective), а не наречие.
-It is in box. | It is in the box. | Ит из ин зэ бокс | Исчисляемое существительное в единственном числе требует артикля: устойчивая фраза in the box.
-It lie on the sofa. | It lies on the sofa. | Ит лайз он зэ со́уфэ | Для 3-го лица единственного числа (it) к глаголу lie добавляется окончание -s (lies).
-It seems mistake. | It seems a mistake. | Ит сиимз э мистэ́йк | Исчисляемое существительное mistake в единственном числе требует неопределённого артикля a.
-I tired. | I am tired. | Ай эм та́йэд | В английском языке tired («уставший») — прилагательное, поэтому обязателен глагол to be (am).
-He afraid. | He is afraid. | Хи из эфрэ́йд | В английском языке afraid («боящийся») — прилагательное, поэтому используется связка is.
-I am agree with you. | I agree with you. | Ай эгри́ уиз ю | В английском языке agree («соглашаться») — это глагол, поэтому связка am не используется.
+It is lies in the box. | It lies in the box. | Ит лайз ин зэ бокс | Есть глагол действия lie, поэтому связка is не нужна.
+It in the box. | It is in the box. | Ит из ин зэ бокс | В предложении нет глагола, поэтому обязателен глагол to be (is).
+It seems effectively. | It seems effective. | Ит сиимз ифэ́ктив | После глагола seem используется прилагательное (effective), а не наречие.
+He is my friend trainer. | He is my friend's trainer. | Хи из май фрэндз трэ́йнэ | Принадлежность выражается с помощью 's: my friend's trainer — тренер моего друга.
+It is on sofa. | It is on the sofa. | Ит из он зэ со́уфэ | Устойчивое выражение с мебелью требует артикля the: on the sofa.
+She smiles on this photo. | She smiles in this photo. | Ши смайлз ин зис фо́утоу | Со словом photo (на фотографии) в английском языке строго используется предлог in.
+I am very busy in the moment. | I am very busy at the moment. | Ай эм вэ́ри би́зи эт зэ мо́умэнт | Устойчивая фраза «в данный момент» — at the moment.
+It is under the control. | It is under control. | Ит из а́ндэ контро́ул | Устойчивое выражение «под контролем» употребляется без артикля: under control.
+I have so much questions. | I have so many questions. | Ай хэв соу мэ́ни куэ́счнз | Слово questions исчисляемое во множественном числе, поэтому ставится many.
+It is a love. | It is love. | Ит из лав | Неисчисляемое существительное love употребляется без неопределённого артикля a.
 
 # БЛОК 4: АУДИРОВАНИЕ
-I work here. | Ай уёок хи́э
-I am at work now. | Ай эм эт уёок нау
-It interests me. | Ит и́нтристс ми
-She is very young. | Ши из вэ́ри ян
-She looks very young. | Ши лукс вэ́ри ян
-It seems very effective. | Ит сиимз вэ́ри ифэ́ктив
-It is in the box. | Ит из ин зэ бокс
-They live together. | Зэй лив тугэ́зэ
+It lies in the box. | Ит лайз ин зэ бокс
+It is on the sofa. | Ит из он зэ со́уфэ
+It seems necessary. | Ит сиимз нэ́сэсэри
+It looks very simple. | Ит лукс вэ́ри си́мпл
+It is under control. | Ит из а́ндэ контро́ул
 She studies at university. | Ши ста́диз эт юнивёосити
-I am very tired. | Ай эм вэ́ри та́йэд
-She is really afraid. | Ши из ри́эли эфрэ́йд
-I agree with you. | Ай эгри́ уиз ю
+They live together. | Зэй лив тугэ́зэ
+He is a writer. | Хи из э ра́йтэ
+He is my friend's trainer. | Хи из май фрэндз трэ́йнэ
+We love each other. | Уи лав иич а́зэ
+She smiles in this photo. | Ши смайлз ин зис фо́утоу
+I am very busy at the moment. | Ай эм вэ́ри би́зи эт зэ мо́умэнт
+Are you at work now or at home? | Аа ю эт уёок нау оо эт хоум
+How often do you speak English? | Хау о́фн ду ю спиик и́нглиш
+I am from Russia. | Ай эм фром ра́шэ
+She's my sister. | Шииз май си́стэ
+I'm not afraid of it. | Айм нот эфрэ́йд ов ит
+Where is she from? | Уээ из ши фром
 
 # БЛОК 5: СЛОЖНЫЕ ПРЕДЛОЖЕНИЯ
 ## СТУПЕНЬ 1: EN_TO_RU
-I agree with you because this method seems very effective and it really helps us. | Я согласен с тобой, потому что этот метод кажется очень эффективным и он действительно помогает нам. | Ай эгри́ уиз ю бико́з зис мэ́сод сиимз вэ́ри ифэ́ктив энд ит ри́эли хэлпс ас
-She studies at university and lives in this room, but she is at work now. | Она учится в университете и живёт в этой комнате, но сейчас она на работе. | Ши ста́диз эт юнивёосити энд ливз ин зис руум бат ши из эт уёок нау
-He is from the United States, but he lives in Russia and we study in one group. | Он из Соединённых Штатов, но живёт в России, и мы учимся в одной группе. | Хи из фром зэ юна́йтид стэйтс бат хи ливз ин ра́шэ энд уи ста́ди ин уан грууп
-I am very tired after work, so I want to stay at home today. | Я очень устал после работы, поэтому хочу остаться дома сегодня. | Ай эм вэ́ри та́йэд а́афтэ уёок соу ай уо́нт ту стэй эт хоум тудэ́й
+I know it is a mistake, but it looks very simple. | Я знаю, это ошибка, но это выглядит очень просто. | [Ай ноу ит из э мистэ́йк, бат ит лукс вэ́ри си́мпл]
+He is my brother's trainer, and they really love each other. | Он тренер моего брата, и они действительно любят друг друга. | [Хи из май бра́зэз трэ́йнэ, энд зэй ри́эли лав иич а́зэ]
+She lives in another city, but she is with him at the moment. | Она живёт в другом городе, но в данный момент она с ним. | [Ши ливз ин энэ́зэ си́ти бат ши из уиз хим эт зэ мо́умэнт]
+I want to read this text, and I have so many questions. | Я хочу прочитать этот текст, и у меня так много вопросов. | [Ай уонт ту риид зис тэкст, энд ай хэв соу мэ́ни куэ́счнз]
 
 ## СТУПЕНЬ 2: RU_TO_EN
-Это кажется ошибкой, поэтому я не согласен с тобой. | It seems a mistake, so I don't agree with you. | Ит сиимз э мистэ́йк соу ай доунт эгри́ уиз ю
-Она выглядит очень молодо, и она не боится работать здесь. | She looks very young and she isn't afraid to work here. | Ши лукс вэ́ри ян энд ши и́знт эфрэ́йд ту уёок хи́э
-Моя книга лежит на диване, а мой телефон лежит в коробке. | My book lies on the sofa and my phone lies in the box. | Май бук лайз он зэ со́уфэ энд май фоун лайз ин зэ бокс
-Они живут вместе, потому что они учатся в одной группе в университете. | They live together because they study in one group at university. | Зэй лив тугэ́зэ бико́з зэй ста́ди ин уан грууп эт юнивёосити
+Я вижу одну ошибку, но всё под контролем. | I see one mistake, but it is under control. | [Ай сии уан мистэ́йк бат ит из а́ндэ контро́ул]
+Мы действительно так думаем, и она выглядит очень красивой. | We really think so, and she looks very beautiful. | [Уи ри́эли синк соу, энд ши лукс вэ́ри бью́тифл]
+Он очень занят в данный момент, но у него есть план. | He is very busy at the moment, but he has a plan. | [Хи из вэ́ри би́зи эт зэ мо́умэнт бат хи хэз э плэн]
+Они вместе на этой фотографии и улыбаются. | They are together in this photo and smile. | [Зэй аа тугэ́зэ ин зис фо́утоу энд смайл]
 
 # БЛОК 6: СВЯЗНЫЙ ТЕКСТ
 ## EN_TEXT
-I am from Russia, but I live in England now. I study at university and we are in one group with my friend. We live together in this room. Sometimes it seems difficult, but we aren't afraid because this course is very effective. Now I am at work and I am very tired. My book lies on the sofa at home, and my phone is in the box. I agree with you that regular practice is enough for good results. | Я из России, но сейчас живу в Англии. Я учусь в университете, и мы в одной группе с моим другом. Мы живём вместе в этой комнате. Иногда это кажется трудным, но мы не боимся, потому что этот курс очень эффективен. Сейчас я на работе и очень устал. Моя книга лежит дома на диване, а мой телефон в коробке. Я согласен с тобой, что регулярной практики достаточно для хороших результатов.
+He is my friend's teacher. He teaches English and writes books. He is a writer. He lives in another city, but he is in this hotel at the moment. It lies on the sofa and it looks very simple. I want to read this text, and I see one mistake. I have too little free time. It seems necessary. They are together in this photo and relax. We love each other and we are real friends. How old is she? Where is she from? I'm not afraid of these questions. | Он учитель моего друга. Он преподаёт английский и пишет книги. Он писатель. Он живёт в другом городе, но в данный момент он в этом отеле. Это лежит на диване и выглядит очень просто. Я хочу прочитать этот текст, и я вижу одну ошибку. У меня слишком мало свободного времени. Это кажется необходимым. Они вместе на этой фотографии и расслабляются. Мы любим друг друга, и мы настоящие друзья. Сколько ей лет? Откуда она? Я не боюсь этих вопросов.
 
 ## RU_TEXT
-Она из Соединённых Штатов, но сейчас она живёт в России и учится в школе. Она выглядит очень молодо, и ей действительно нравится английский язык. Я согласен с ней в том, что этот метод кажется очень эффективным и помогает нам каждый день. Сейчас она в этой комнате, и её новая книга лежит на диване. Она не устала, потому что у неё достаточно свободного времени сегодня. | She is from the United States, but she lives in Russia and studies at school now. She looks very young and really likes English. I agree with her that this method seems very effective and helps us every day. Now she is in this room and her new book lies on the sofa. She isn't tired because she has enough free time today.
+Это моя мама, а это тренер моего брата. Они вместе на этой фотографии и улыбаются. У них есть эта традиция, и они очень счастливы. Я знаю, это слишком дорого, но это стоит так мало для нас. Моя сестра учится в университете в другой стране. Она выглядит очень красивой и она очень умная. В данный момент она на работе, но всё под контролем. Почему ты так занят? Ты сейчас на работе или дома? | This is my mother and this is my brother's trainer. They are together in this photo and smile. They have this tradition and they are very happy. I know it is too expensive, but it costs so little for us. My sister studies at university in another country. She looks very beautiful and she is very smart. At the moment she is at work, but it is under control. Why are you so busy? Are you at work now or at home?
