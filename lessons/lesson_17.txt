@@ -173,6 +173,3 @@ How are you? Why are you so busy today? I'm not at work now, and I'm not at home
 
 ## RU_TEXT
 Как у тебя дела? Почему ты такой грустный сегодня? Я знаю, ты не на работе сейчас. Где ты? Сколько стоит этот компьютер и сколько стоит эта квартира? Что лучше и что важнее для нас? Я думаю, это не так плохо, но это не лучший ответ. Они не дома сейчас, они в парке. Она согласна с этим решением, и это очень важно. | How are you? Why are you so sad today? I know you aren't at work now. Where are you? How much does this computer cost and how much does this apartment cost? What's better and what's more important for us? I think it isn't so bad, but it isn't the best answer. They aren't at home now, they are in the park. She agrees with this decision, and it is very important.
-```[cite: 2, 3]
-
-Теперь файл полностью готов. Начинаем отрабатывать урок по цепочке — с какого блока начнём?
