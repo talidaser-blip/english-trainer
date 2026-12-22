@@ -66,10 +66,12 @@ function accept(k,row,bad){
   if(seen.has(id))return;
   seen.add(id);got[k].push(row);
 }
-async function ask(prompt){
+async function ask(prompt,keys){
+  const list={type:'ARRAY',items:{type:'ARRAY',items:{type:'STRING'}}};
+  const schema={type:'OBJECT',properties:Object.fromEntries(keys.map(k=>[k,list])),required:keys};
   const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${$('model').value.trim()}:generateContent`,{method:'POST',
     headers:{'Content-Type':'application/json','x-goog-api-key':$('key').value.trim()},
-    body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json'}})});
+    body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json',responseSchema:schema}})});
   const d=await r.json();
   if(!r.ok)throw Error('Gemini: '+(d.error?.message||r.status));
   return JSON.parse(d.candidates[0].content.parts.map(p=>p.text||'').join(''));
@@ -84,20 +86,31 @@ $('go').onclick=async()=>{
     const fresh=[...new Set(words(cons))].filter(w=>!known(w,V));fresh.forEach(w=>V.add(w));
     got={};seen=new Set();for(const k in S)got[k]=[];
     const bad=new Set();
-    for(let round=1;round<=6;round++){
+    for(let round=1;round<=20;round++){
       const miss=Object.keys(S).filter(k=>got[k].length<S[k][1]);
       if(!miss.length)break;
       log(`Попытка ${round}: не хватает в разделах: ${miss.length}`);
-      const spec=miss.map(k=>{const left=S[k][1]-got[k].length;return `"${k}": ${k[0]=='t'?1:Math.ceil(left*1.4)} строк вида ${S[k][2]}`}).join('\n');
-      const data=await ask(`Ты составляешь урок ${n} английского «${$('name').value}» для русскоязычных.
+      const part=[],lines=[];let total=0; // не больше ~30 строк за один запрос
+      for(const k of miss){
+        const c=k[0]=='t'?1:Math.min(30,Math.ceil((S[k][1]-got[k].length)*1.4));
+        if(part.length&&total+c>30)break;
+        part.push(k);total+=c;lines.push(`"${k}": ${c} строк вида ${S[k][2]}`);
+      }
+      const spec=lines.join('\n');
+      let data;
+      try{data=await ask(`Ты составляешь урок ${n} английского «${$('name').value}» для русскоязычных.
 Новые конструкции (используй все):\n${cons}
 Разрешены ТОЛЬКО эти английские слова (можно краткие формы и окончание -s): ${[...V].join(' ')}
 Правила: смешивай новую тему и прошлые; разные лица, объекты, время и место; от простого к сложному; без повторов; в b1 и b2 не больше 8-9 слов; b3 с типичными ошибками; s1 и s2 из простых конструкций.
 Транскрипция только русскими буквами в [], без IPA, по одному русскому слову на каждое английское, с ударениями (уа́ри, эгри́, хёо, ра́шэ, со́уфэ, эмэ́рикэ). Придерживайся словаря: ${JSON.stringify(dict)}
 ${bad.size?'Эти слова запрещены: '+[...bad].join(', '):''}
 Уже есть, не повторяй: ${[...seen].join('; ')}
-Верни JSON-объект с ключами:\n${spec}`);
-      for(const k of miss)(Array.isArray(data[k])?data[k]:[]).forEach(row=>accept(k,row,bad));
+Верни JSON-объект с ключами:\n${spec}`,part)}
+      catch(e){
+        if(!(e instanceof SyntaxError)&&!/quota|rate|overload|high demand|unavailable/i.test(e.message))throw e;
+        log('Сбой ответа, повторяю через 20 секунд…');await new Promise(r=>setTimeout(r,20000));continue;
+      }
+      for(const k of part)(Array.isArray(data[k])?data[k]:[]).forEach(row=>accept(k,row,bad));
     }
     ['b1','b2'].forEach(k=>got[k].sort((a,b)=>words(a[S[k][3]]).length-words(b[S[k][3]]).length));
     let out=`# УРОК: ${n}\n# НАЗВАНИЕ: ${$('name').value.trim()}\n`;
