@@ -1,1 +1,119 @@
-
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Генератор уроков</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:24px auto;padding:0 14px}
+input,textarea,button{font:inherit;box-sizing:border-box;padding:8px}label{display:block;margin:12px 0}label input,textarea{width:100%}
+textarea{min-height:180px}button{margin:4px 8px 4px 0;cursor:pointer}#log{white-space:pre-wrap}</style>
+<h1>Генератор уроков</h1>
+<label>Ключ Gemini API (хранится только в этом браузере)<input id="key" type="password"></label>
+<label>Модель<input id="model" value="gemini-3.8-flash"></label>
+<label>Номер урока<input id="num" type="number" min="2" value="21"></label>
+<label>Название урока<input id="name"></label>
+<label>Конструкции с переводом (по одной на строку)<textarea id="cons"></textarea></label>
+<button id="go">Создать урок</button><button id="save" disabled>Скачать файл</button>
+<p id="log" role="status"></p><textarea id="out" aria-label="Готовый урок"></textarea>
+<script>
+const RAW='https://raw.githubusercontent.com/talidaser-blip/english-trainer/main/lessons/lesson_';
+const $=id=>document.getElementById(id), log=t=>$('log').textContent+=t+'\n';
+const FIX=[[/\bcan't\b/g,'can not'],[/\bwon't\b/g,'will not'],[/n't\b/g,' not'],[/\bcannot\b/g,'can not'],[/'m\b/g,' am'],[/'re\b/g,' are'],[/'ve\b/g,' have'],[/'ll\b/g,' will'],[/'d\b/g,' would'],[/\b(it|he|she|that|what|there|here|where|who)'s\b/g,'$1 is'],[/'s\b/g,'']];
+const words=s=>{s=String(s).toLowerCase().replace(/’/g,"'");FIX.forEach(([a,b])=>s=s.replace(a,b));return s.match(/[a-z]+/g)||[]};
+const known=(w,V)=>V.has(w)||[w.replace(/s$/,''),w.replace(/es$/,''),w.replace(/ies$/,'y'),w+'s'].some(x=>V.has(x));
+const TR=/^\[[а-яё\u0301 ,.'’?!\-]+\]$/i;
+// раздел: заголовок, сколько нужно, колонки, номер английской колонки, номер транскрипции
+const S={
+b1:['# БЛОК 1: RU_TO_EN',50,'[русский, english, [транскрипция]]',1,2],
+b2:['# БЛОК 2: EN_TO_RU',50,'[english, русский, [транскрипция]]',0,2],
+b3:['# БЛОК 3: ОШИБКИ',10,'[ошибочный english, исправленный english, [транскрипция исправленного], пояснение по-русски]',1,2],
+b4:['# БЛОК 4: АУДИРОВАНИЕ',12,'[короткая простая english фраза]',0,-1],
+s1:['## СТУПЕНЬ 1: EN_TO_RU',4,'[сложное english предложение, русский, [транскрипция]]',0,2],
+s2:['## СТУПЕНЬ 2: RU_TO_EN',4,'[сложное предложение по-русски, english, [транскрипция]]',1,2],
+t1:['## EN_TEXT',1,'[связный english текст 8-12 предложений, его русский перевод]',0,-1],
+t2:['## RU_TEXT',1,'[другой связный русский текст 5-8 предложений, его english перевод]',1,-1]};
+let V,dict,got,seen;
+async function load(n){
+  V=new Set();const count={};
+  for(let i=1;i<n;i++){
+    const r=await fetch(RAW+i+'.txt',{cache:'no-store'});
+    if(!r.ok)throw Error('Не удалось загрузить lesson_'+i+'.txt');
+    let block='';
+    for(const line of (await r.text()).split('\n')){
+      if(line.startsWith('#')){if(line.includes('БЛОК'))block=line;continue}
+      let p=line.split('|').map(x=>x.trim());
+      if(block.includes('ОШИБКИ'))p=p.slice(1);
+      p.filter(x=>!x.startsWith('[')).forEach(x=>words(x).forEach(w=>V.add(w)));
+      const t=p.find(x=>x.startsWith('[')), e=p.find(x=>/^[a-z]/i.test(x));
+      if(t&&e){const a=e.toLowerCase().match(/[a-z'’]+/g),b=t.slice(1,-1).split(/\s+/);
+        if(a.length==b.length)a.forEach((w,j)=>{const c=count[w]??={},v=b[j].replace(/[,.?!]/g,'');c[v]=(c[v]||0)+1})}
+    }
+  }
+  dict={};
+  for(const w in count){const [v,c]=Object.entries(count[w]).sort((a,b)=>b[1]-a[1])[0];if(c>1)dict[w]=v}
+}
+function fixTr(en,tr){ // одно слово всегда с одной транскрипцией
+  const a=en.toLowerCase().match(/[a-z'’]+/g)||[],b=tr.slice(1,-1).split(/\s+/);
+  return a.length==b.length?'['+b.map((x,i)=>dict[a[i]]||x).join(' ')+']':tr;
+}
+function accept(k,row,bad){
+  const [,need,,ei,ti]=S[k];
+  if(got[k].length>=need||!Array.isArray(row))return;
+  row=row.map(x=>String(x).replace(/[|\n]+/g,' ').trim());
+  const en=row[ei];if(!en)return;
+  const extra=words(en).filter(w=>!known(w,V));
+  if(extra.length){bad.add(extra.join(', '));return}
+  if((k=='b1'||k=='b2')&&en.split(/\s+/).length>9)return;
+  if(ti>=0){if(!TR.test(row[ti]||''))return;row[ti]=fixTr(en,row[ti])}
+  if((ti>=0&&k!='b3'&&row.length!=3)||(k=='b3'&&(row.length!=4||row[0]==row[1]))||(k[0]=='t'&&row.length!=2))return;
+  const id=words(en).join(' ');
+  if(seen.has(id))return;
+  seen.add(id);got[k].push(row);
+}
+async function ask(prompt){
+  const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${$('model').value.trim()}:generateContent`,{method:'POST',
+    headers:{'Content-Type':'application/json','x-goog-api-key':$('key').value.trim()},
+    body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json'}})});
+  const d=await r.json();
+  if(!r.ok)throw Error('Gemini: '+(d.error?.message||r.status));
+  return JSON.parse(d.candidates[0].content.parts.map(p=>p.text||'').join(''));
+}
+$('go').onclick=async()=>{
+  $('go').disabled=true;$('save').disabled=true;$('log').textContent='';$('out').value='';
+  try{
+    const n=+$('num').value,cons=$('cons').value.trim();
+    if(!$('key').value||!cons||!$('name').value.trim()||n<2)throw Error('Заполните ключ, номер, название и конструкции.');
+    try{localStorage.setItem('gkey',$('key').value)}catch(e){}
+    log('Читаю уроки 1–'+(n-1)+'…');await load(n);
+    const fresh=[...new Set(words(cons))].filter(w=>!known(w,V));fresh.forEach(w=>V.add(w));
+    got={};seen=new Set();for(const k in S)got[k]=[];
+    const bad=new Set();
+    for(let round=1;round<=6;round++){
+      const miss=Object.keys(S).filter(k=>got[k].length<S[k][1]);
+      if(!miss.length)break;
+      log(`Попытка ${round}: не хватает в разделах: ${miss.length}`);
+      const spec=miss.map(k=>{const left=S[k][1]-got[k].length;return `"${k}": ${k[0]=='t'?1:Math.ceil(left*1.4)} строк вида ${S[k][2]}`}).join('\n');
+      const data=await ask(`Ты составляешь урок ${n} английского «${$('name').value}» для русскоязычных.
+Новые конструкции (используй все):\n${cons}
+Разрешены ТОЛЬКО эти английские слова (можно краткие формы и окончание -s): ${[...V].join(' ')}
+Правила: смешивай новую тему и прошлые; разные лица, объекты, время и место; от простого к сложному; без повторов; в b1 и b2 не больше 8-9 слов; b3 с типичными ошибками; s1 и s2 из простых конструкций.
+Транскрипция только русскими буквами в [], без IPA, по одному русскому слову на каждое английское, с ударениями (уа́ри, эгри́, хёо, ра́шэ, со́уфэ, эмэ́рикэ). Придерживайся словаря: ${JSON.stringify(dict)}
+${bad.size?'Эти слова запрещены: '+[...bad].join(', '):''}
+Уже есть, не повторяй: ${[...seen].join('; ')}
+Верни JSON-объект с ключами:\n${spec}`);
+      for(const k of miss)(Array.isArray(data[k])?data[k]:[]).forEach(row=>accept(k,row,bad));
+    }
+    ['b1','b2'].forEach(k=>got[k].sort((a,b)=>words(a[S[k][3]]).length-words(b[S[k][3]]).length));
+    let out=`# УРОК: ${n}\n# НАЗВАНИЕ: ${$('name').value.trim()}\n`;
+    for(const k in S){
+      if(k=='s1')out+='\n# БЛОК 5: СЛОЖНЫЕ ПРЕДЛОЖЕНИЯ';
+      if(k=='t1')out+='\n# БЛОК 6: СВЯЗНЫЙ ТЕКСТ';
+      out+=`\n${S[k][0]}\n`+got[k].map(r=>r.join(' | ')).join('\n')+'\n';
+    }
+    $('out').value=out;$('save').disabled=false;
+    for(const k in S)log(`${S[k][0].replace(/#+ /,'')}: ${got[k].length} из ${S[k][1]}`);
+    const used=new Set(words(out)),unused=fresh.filter(w=>!used.has(w));
+    if(unused.length)log('Новые слова не попали в урок: '+unused.join(', '));
+    log(Object.keys(S).every(k=>got[k].length==S[k][1])?'Готово. Все количества совпадают.':'ВНИМАНИЕ: урок неполный, нажмите «Создать урок» ещё раз.');
+  }catch(e){log('Ошибка: '+e.message)}
+  $('go').disabled=false;
+};
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('out').value],{type:'text/plain;charset=utf-8'}));a.download=`lesson_${$('num').value}.txt`;a.click()};
+try{$('key').value=localStorage.getItem('gkey')||''}catch(e){}
+</script></html>
