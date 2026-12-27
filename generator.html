@@ -28,9 +28,20 @@ s1:['## СТУПЕНЬ 1: EN_TO_RU',4,'[сложное english предложе�
 s2:['## СТУПЕНЬ 2: RU_TO_EN',4,'[сложное предложение по-русски, english, [транскрипция]]',1,2],
 t1:['## EN_TEXT',1,'[связный english текст 8-12 предложений, его русский перевод]',0,-1],
 t2:['## RU_TEXT',1,'[другой связный русский текст 5-8 предложений, его english перевод]',1,-1]};
-let V,dict,got,seen;
+let V,dict,got,seen,old,A={};
+const key=s=>words(s).join(' ');
+function parse(t){ // строки вида: English? (Перевод)  или  English - перевод
+  const m=new Map();
+  for(const l of t.split('\n')){
+    const x=l.trim().match(/^([A-Z][^()]*?[.?!])\s*(?:\(|[-—|]\s*)([^()]*[а-яё][^()]*)\)?$/i);
+    if(!x)continue;
+    const en=x[1].includes(' / ')?x[1].split(' / ')[0]+x[1].slice(-1):x[1];
+    m.set(key(en),en);
+  }
+  return [...m.values()];
+}
 async function load(n){
-  V=new Set();const count={};
+  V=new Set();old=[];const count={};
   for(let i=1;i<n;i++){
     const r=await fetch(RAW+i+'.txt',{cache:'no-store'});
     if(!r.ok)throw Error('Не удалось загрузить lesson_'+i+'.txt');
@@ -40,6 +51,8 @@ async function load(n){
       let p=line.split('|').map(x=>x.trim());
       if(block.includes('ОШИБКИ'))p=p.slice(1);
       p.filter(x=>!x.startsWith('[')).forEach(x=>words(x).forEach(w=>V.add(w)));
+      if(p.length==3&&p[2].startsWith('[')&&/RU_TO_EN|EN_TO_RU/.test(block)&&line.includes('|')){
+        const ru=/^[а-яё]/i.test(p[0]);old.push({en:p[ru?1:0],ru:p[ru?0:1],tr:p[2]})}
       const t=p.find(x=>x.startsWith('[')), e=p.find(x=>/^[a-z]/i.test(x));
       if(t&&e){const a=e.toLowerCase().match(/[a-z'’]+/g),b=t.slice(1,-1).split(/\s+/);
         if(a.length==b.length)a.forEach((w,j)=>{const c=count[w]??={},v=b[j].replace(/[,.?!]/g,'');c[v]=(c[v]||0)+1})}
@@ -57,10 +70,16 @@ function accept(k,row,bad){
   if(got[k].length>=need||!Array.isArray(row))return;
   row=row.map(x=>String(x).replace(/[|\n]+/g,' ').trim());
   const en=row[ei];if(!en)return;
+  const must=A[k]||[], mine=must.some(x=>key(x)==key(en));
+  if(k=='b3'&&must.length&&!mine)return;
+  if((k=='b1'||k=='b2')&&!mine){ // оставляем место для обязательных предложений
+    const left=must.filter(x=>!got[k].some(r=>key(r[ei])==key(x))).length;
+    if(got[k].length>=need-left)return;
+  }
   const extra=words(en).filter(w=>!known(w,V));
   if(extra.length){bad.add(extra.join(', '));return}
-  if((k=='b1'||k=='b2')&&en.split(/\s+/).length>9)return;
-  if(ti>=0){if(!TR.test(row[ti]||''))return;row[ti]=fixTr(en,row[ti])}
+  if(!mine&&(k=='b1'||k=='b2')&&en.split(/\s+/).length>9)return;
+  if(ti>=0){if(!TR.test(row[ti]||''))return;row[ti]=fixTr(en,row[ti].toLowerCase().replace(/\?/g,''))}
   if((ti>=0&&k!='b3'&&row.length!=3)||(k=='b3'&&(row.length!=4||row[0]==row[1]))||(k[0]=='t'&&row.length!=2))return;
   const id=words(en).join(' ');
   if(seen.has(id))return;
@@ -86,6 +105,18 @@ $('go').onclick=async()=>{
     const fresh=[...new Set(words(cons))].filter(w=>!known(w,V));fresh.forEach(w=>V.add(w));
     got={};seen=new Set();for(const k in S)got[k]=[];
     const bad=new Set();
+    const list=parse(cons);A={b1:[],b2:[],b3:[],b4:[],b5:[],t:[]};
+    if(list.length<20)log('ВНИМАНИЕ: распознано только '+list.length+' предложений. Пишите так: Is it bad? (Это плохо?)');
+    list.forEach((x,i)=>{ // 30+30, затем 10, 12, 16, остальное в тексты
+      const k=i<60?(i%2?'b2':'b1'):i<70?'b3':i<82?'b4':i<98?'b5':'t';A[k].push(x)});
+    A.b4.forEach(x=>{got.b4.push([x]);seen.add(key(x))});
+    const taken=new Set(list.map(key));let turn=0; // по 20 старых в блоки 1 и 2, из последних уроков
+    for(const o of old.reverse().filter((_,i)=>i%7==0).concat(old)){
+      const k=turn%2?'b2':'b1',id=key(o.en);
+      if(turn>=40)break;
+      if(taken.has(id)||seen.has(id)||words(o.en).length<3||words(o.en).length>9)continue;
+      seen.add(id);got[k].push(k=='b1'?[o.ru,o.en,o.tr]:[o.en,o.ru,o.tr]);turn++;
+    }
     for(let round=1;round<=20;round++){
       const miss=Object.keys(S).filter(k=>got[k].length<S[k][1]);
       if(!miss.length)break;
@@ -101,6 +132,9 @@ $('go').onclick=async()=>{
       try{data=await ask(`Ты составляешь урок ${n} английского «${$('name').value}» для русскоязычных.
 Новые конструкции (используй все):\n${cons}
 Разрешены ТОЛЬКО эти английские слова (можно краткие формы и окончание -s): ${[...V].join(' ')}
+${part.map(k=>{const src=k=='s1'||k=='s2'?A.b5:k[0]=='t'?A.t:A[k]||[];const left=src.filter(x=>!got[k].some(r=>key(r[S[k][3]])==key(x)));if(!left.length)return '';
+  return k=='b3'?`b3: правильный вариант должен быть дословно из списка: ${left.join(' ')}`:k=='b1'||k=='b2'?`${k}: обязательно включи дословно: ${left.join(' ')}`:`${k}: построй из этих предложений (в сложных объединяй по два): ${left.join(' ')}`}).join('\n')}
+Русский перевод естественный, как говорят по-русски, без дословных калек (не «это полно красоты», а «в этом много красоты»).
 Правила: смешивай новую тему и прошлые; разные лица, объекты, время и место; от простого к сложному; без повторов; в b1 и b2 не больше 8-9 слов; b3 с типичными ошибками; s1 и s2 из простых конструкций.
 Транскрипция только русскими буквами в [], без IPA, по одному русскому слову на каждое английское, с ударениями (уа́ри, эгри́, хёо, ра́шэ, со́уфэ, эмэ́рикэ). Придерживайся словаря: ${JSON.stringify(dict)}
 ${bad.size?'Эти слова запрещены: '+[...bad].join(', '):''}
@@ -121,6 +155,8 @@ ${bad.size?'Эти слова запрещены: '+[...bad].join(', '):''}
     }
     $('out').value=out;$('save').disabled=false;
     for(const k in S)log(`${S[k][0].replace(/#+ /,'')}: ${got[k].length} из ${S[k][1]}`);
+    const flat=' '+key(out)+' ',lost=list.filter(x=>!key(out).includes(key(x)));
+    if(lost.length)log('Проверьте, этих предложений нет дословно (в блоке 5 они могли объединиться): '+lost.join(' '));
     const used=new Set(words(out)),unused=fresh.filter(w=>!used.has(w));
     if(unused.length)log('Новые слова не попали в урок: '+unused.join(', '));
     log(Object.keys(S).every(k=>got[k].length==S[k][1])?'Готово. Все количества совпадают.':'ВНИМАНИЕ: урок неполный, нажмите «Создать урок» ещё раз.');
