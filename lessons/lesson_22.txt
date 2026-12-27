@@ -1,0 +1,151 @@
+# УРОК: 22
+# НАЗВАНИЕ: 100 глаголов английского языка в разных формах
+
+# БЛОК 1: RU_TO_EN
+Мы часто встречаемся | We often meet | [уи о́фн миит]
+Он обычно выигрывает | He usually wins | [хи ю́жуэли уи́нз]
+Как у тебя дела? | How are you? | [хау аа ю]
+Ты работаешь? | Do you work? | [ду ю уо́ок]
+Я помню это | I remember it | [ай римэ́мбэ ит]
+Я должен сделать это | I must do it | [ай маст ду ит]
+Тебе следует сделать это | You should do it | [ю шуд ду ит]
+Нам это срочно нужно | We need it urgently | [уи ниид ит ё́джэнтли]
+Ты можешь остаться здесь | You can stay here | [ю кэн стэй хиэ]
+Мы можем выиграть сейчас | We can win now | [уи кэн уи́н нау]
+Я хочу продолжить | I want to continue | [ай уонт ту конти́нью]
+Ты можешь спросить меня | You can ask me | [ю кэн ааск ми]
+Мы обычно встречаемся вместе | We usually meet together | [уи ю́жуэли миит тугэ́зэ]
+Я понимаю этого человека | I understand this person | [ай андэстэ́нд зис пё́сн]
+Где ты живёшь? | Where do you live? | [уээ ду ю лив]
+Где ты работаешь? | Where do you work? | [уээ ду ю уо́ок]
+У меня есть идея | I have an idea | [ай хэв эн айди́э]
+Это мой брат | This is my brother | [зис из май бра́зэ]
+Я часто вижу его | I often see him | [ай о́фн сии хим]
+Ты студент? | Are you a student? | [аа ю э сту́днт]
+Он из Англии | He is from England | [хи из фром и́нглэнд]
+Ей нужно это прямо сейчас | She needs it right now | [ши ниидз ит райт нау]
+Я должен заплатить за это | I must pay for it | [ай маст пэй фоо ит]
+Я умею кататься на велосипеде | I can ride a bike | [ай кэн райд э байк]
+Я иногда катаюсь на лошади | I sometimes ride a horse | [ай са́мтаймз райд э хоос]
+Ей нужно понять это | She needs to understand it | [ши ниидз ту андэстэ́нд ит]
+Я должен быть более осторожным | I must be more careful | [ай маст би моо кэ́эфл]
+Он не видит своих ошибок | He doesn't see his mistakes | [хи дазнт сии хиз мистэ́йкс]
+Ты можешь посмотреть этот фильм | You can watch this movie | [ю кэн уо́тч зис му́ви]
+Ты мой лучший друг | You are my best friend | [ю аа май бэст фрэнд]
+Почему это так странно? | Why is it so strange? | [уа́й из ит соу стрэйндж]
+Мы обычно ходим туда вместе | We usually go there together | [уи ю́жуэли гоу зээ тугэ́зэ]
+Она работает из дома? | Does she work from home? | [даз ши уо́ок фром хоум]
+Как регулярно ты тренируешься? | How regularly do you train? | [хау рэ́гьюлэли ду ю трэйн]
+Ты смотришь телевизор или нет? | Do you watch TV or not? | [ду ю уо́тч ти-ви оо нот]
+Я не знаю, как это работает | I don't know how it works | [ай доунт ноу хау ит уо́окс]
+Мне нужно сказать тебе кое-что | I need to tell you something | [ай ниид ту тэл ю са́мсинг]
+Тебе нужно проверить эти ответы | You need to check these answers | [ю ниид ту чэк зиз а́нсэз]
+Ты часто слушаешь музыку? | Do you often listen to music? | [ду ю о́фн ли́сн ту мью́зик]
+Что ты обычно покупаешь здесь? | What do you usually buy here? | [уот ду ю ю́жуэли бай хиэ]
+Как часто ты говоришь по-английски? | How often do you speak English? | [хау о́фн ду ю спик и́нглиш]
+Сколько денег у тебя есть? | How much money do you have? | [хау мач ма́ни ду ю хэв]
+Во сколько ты приходишь домой? | What time do you come home? | [уот тайм ду ю кам хоум]
+Я хотел бы задать тебе один вопрос | I'd like to ask you one question | [айд лайк ту ааск ю уан куэ́счн]
+Я не хочу покупать эту вещь | I don't want to buy this thing | [ай доунт уонт ту бай зис синг]
+Я знаю, что могу продолжить это | I know that I can continue it | [ай ноу зэт ай кэн конти́нью ит]
+Она чувствует, что ей нужно больше практики | She feels that she needs more practice | [ши фиилз зэт ши ниидз моо прэ́ктис]
+Я вижу свои ошибки и исправляю их | I see my mistakes and correct them | [ай сии май мистэ́йкс энд корэ́кт зэм]
+Она часто ездит на работу на автобусе | She often goes to work by bus | [ши о́фн гоуз ту уо́ок бай бас]
+Я прихожу домой в 3 часа дня | I come home at 3 in the afternoon | [ай кам хоум эт срии ин зэ а́афтэнуун]
+
+# БЛОК 2: EN_TO_RU
+Please continue | Продолжайте, пожалуйста | [плиз конти́нью]
+Listen to me | Послушай меня | [ли́сн ту ми]
+Is it good? | Это хорошо? | [из ит гуд]
+They live here | Они живут здесь | [зэй лив хиэ]
+She remembers it | Она помнит это | [ши римэ́мбэз ит]
+They learn English | Они учат английский | [зэй лёон и́нглиш]
+I must work now | Я должен сейчас работать | [ай маст уо́ок нау]
+I need it urgently | Мне это срочно нужно | [ай ниид ит ё́джэнтли]
+She often visits us | Она часто навещает нас | [ши о́фн ви́зитс ас]
+Does she watch TV? | Она смотрит телевизор? | [даз ши уо́тч ти-ви]
+They meet at school | Они встречаются в школе | [зэй миит эт скул]
+I see this problem | Я вижу эту проблему | [ай сии зис про́блэм]
+We see our progress | Мы видим наш прогресс | [уи сии а́уэ прогрэ́с]
+He knows this problem | Он знает эту проблему | [хи ноуз зис про́блэм]
+He always speaks English | Он всегда говорит по-английски | [хи о́луэйз спикс и́нглиш]
+I really want it | Я действительно хочу это | [ай ри́эли уонт ит]
+He lives in London | Он живёт в Лондоне | [хи ливз ин ла́ндэн]
+When does it happen? | Когда это происходит? | [уэн даз ит хэ́пэн]
+He is very angry | Он очень сердитый | [хи из вэ́ри э́нгри]
+You should be more careful | Тебе следует быть более осторожным | [ю шуд би моо кэ́эфл]
+You can try it again | Ты можешь попробовать это снова | [ю кэн трай ит эгэ́н]
+I must go there now | Я должен идти туда сейчас | [ай маст гоу зээ нау]
+I often ride a bike | Я часто катаюсь на велосипеде | [ай о́фн райд э байк]
+I can check this information | Я могу проверить эту информацию | [ай кэн чэк зис инфэмэ́йшн]
+He often listens to music | Он часто слушает музыку | [хи о́фн ли́снз ту мью́зик]
+She usually stays at home | Она обычно остаётся дома | [ши ю́жуэли стэйз эт хоум]
+He needs to do it | Ему нужно сделать это | [хи ниидз ту ду ит]
+She speaks English very well | Она очень хорошо говорит по-английски | [ши спикс и́нглиш вэ́ри уэл]
+It is more than enough | Этого больше чем достаточно | [ит из моо зэн ина́ф]
+I live in this city | Я живу в этом городе | [ай лив ин зис си́ти]
+We speak English very well | Мы очень хорошо говорим по-английски | [уи спик и́нглиш вэ́ри уэл]
+How much does it cost? | Сколько это стоит? | [хау мач даз ит кост]
+I check my email every day | Я проверяю свою электронную почту каждый день | [ай чэк май и́имэйл э́ври дэй]
+I want to try it again | Я хочу попробовать это снова | [ай уонт ту трай ит эгэ́н]
+You need to be more careful | Тебе нужно быть более осторожным | [ю ниид ту би моо кэ́эфл]
+I need to say one thing | Мне нужно сказать одну вещь | [ай ниид ту сэй уан синг]
+I need to watch this program | Мне нужно посмотреть эту программу | [ай ниид ту уо́тч зис про́грэм]
+We continue this very important playlist | Мы продолжаем этот очень важный плейлист | [уи конти́нью зис вэ́ри импо́отнт плэ́йлист]
+I think it doesn't interest them | Я думаю, это их не интересует | [ай синк ит дазнт и́нтрист зэм]
+I don't know where she works | Я не знаю, где она работает | [ай доунт ноу уээ ши уо́окс]
+Does he work there every day? | Он работает там каждый день? | [даз хи уо́ок зээ э́ври дэй]
+He really wants a new car | Он действительно хочет новую машину | [хи ри́эли уонтс э нью каа]
+He doesn't want to lose his time | Он не хочет терять своё время | [хи дазнт уонт ту лууз хиз тайм]
+I'd like to visit the United States | Я хотел бы посетить Соединённые Штаты | [айд лайк ту ви́зит зэ юна́йтид стэйтс]
+I want to ask you two questions | Я хочу задать тебе два вопроса | [ай уонт ту ааск ю туу куэ́счнз]
+I want to visit this place again | Я хочу снова посетить это место | [ай уонт ту ви́зит зис плэйс эгэ́н]
+They feel that they need some practice | Они чувствуют, что им нужно немного практики | [зэй фиил зэт зэй ниид сам прэ́ктис]
+Do you often go to the park? | Ты часто ходишь в парк? | [ду ю о́фн гоу ту зэ паак]
+You can lose your time and money there | Ты можешь потерять там своё время и деньги | [ю кэн лууз юэ тайм энд ма́ни зээ]
+What time do you usually come to work? | Во сколько ты обычно приходишь на работу? | [уот тайм ду ю ю́жуэли кам ту уо́ок]
+
+# БЛОК 3: ОШИБКИ
+I can to ride a bike | I can ride a bike | [ай кэн райд э байк] | После can глагол идёт без to.
+He musts do it | He must do it | [хи маст ду ит] | must не меняется: -s не добавляется.
+You should to be more careful | You should be more careful | [ю шуд би моо кэ́эфл] | После should не нужна to.
+She need it right now | She needs it right now | [ши ниидз ит райт нау] | С she у need появляется -s.
+I need check this information | I need to check this information | [ай ниид ту чэк зис инфэмэ́йшн] | Перед действием после need нужна to.
+I want ask you a question | I want to ask you a question | [ай уонт ту ааск ю э куэ́счн] | После want перед глаголом нужна to.
+Listen music | Listen to music | [ли́сн ту мью́зик] | «Слушать что-то» — listen to.
+I don't know how does it work | I don't know how it works | [ай доунт ноу хау ит уо́окс] | Внутри сложного предложения порядок прямой, без does.
+I come to home very late | I come home very late | [ай кам хоум вэ́ри лэйт] | Перед home после come предлог to не нужен.
+He doesn't sees his mistakes | He doesn't see his mistakes | [хи дазнт сии хиз мистэ́йкс] | После doesn't глагол без -s.
+
+# БЛОК 4: АУДИРОВАНИЕ
+Continue, please
+Let's continue
+Stay here
+Stay at home
+Come here
+Come there
+Come back, please
+Watch different movies
+Ask this question
+Watch TV
+What time do you usually come home?
+You must do it
+
+# БЛОК 5: СЛОЖНЫЕ ПРЕДЛОЖЕНИЯ
+## СТУПЕНЬ 1: EN_TO_RU
+I think you should do it, but you must be more careful | Я думаю, тебе следует сделать это, но ты должен быть более осторожным | [ай синк ю шуд ду ит бат ю маст би моо кэ́эфл]
+I need to tell you one thing: I don't understand how it works | Мне нужно сказать тебе одну вещь: я не понимаю, как это работает | [ай ниид ту тэл ю уан синг ай доунт андэстэ́нд хау ит уо́окс]
+I feel that I need more practice, and I want to continue | Я чувствую, что мне нужно больше практики, и я хочу продолжить | [ай фиил зэт ай ниид моо прэ́ктис энд ай уонт ту конти́нью]
+You need to watch this movie, and you can watch different videos | Тебе нужно посмотреть этот фильм, и ты можешь смотреть разные видео | [ю ниид ту уо́тч зис му́ви энд ю кэн уо́тч ди́фрэнт ви́диоуз]
+## СТУПЕНЬ 2: RU_TO_EN
+Я знаю, что мне нужно продолжить это, и мне это нужно сейчас | I know that I need to continue it, and I need it now | [ай ноу зэт ай ниид ту конти́нью ит энд ай ниид ит нау]
+Он хочет задать тебе один вопрос, но ему нужно проверить эту информацию | He wants to ask you one question, but he needs to check this information | [хи уонтс ту ааск ю уан куэ́счн бат хи ниидз ту чэк зис инфэмэ́йшн]
+Я обычно прихожу домой в 8 часов вечера, а он приходит домой очень поздно | I usually come home at 8 o'clock in the evening, but he comes home very late | [ай ю́жуэли кам хоум эт эйт экло́к ин зэ и́внин бат хи камз хоум вэ́ри лэйт]
+Я хочу остаться в этом месте, но я знаю, что должен продолжить это | I want to stay in this place, but I know that I must continue it | [ай уонт ту стэй ин зис плэйс бат ай ноу зэт ай маст конти́нью ит]
+
+# БЛОК 6: СВЯЗНЫЙ ТЕКСТ
+## EN_TEXT
+I usually come to work early. I see my mistakes now, and I often check them. I want to check this information. I want to ask a question: how does it work? Where does she work? We meet at work. I don't want to lose time. I'd like to continue. I want to stay at home today. | Я обычно прихожу на работу рано. Сейчас я вижу свои ошибки и часто проверяю их. Я хочу проверить эту информацию. Я хочу задать вопрос: как это работает? Где она работает? Мы встречаемся на работе. Я не хочу терять время. Я хотел бы продолжить. Сегодня я хочу остаться дома.
+
+## RU_TEXT
+Моя подруга часто приходит в это место. Она говорит: «Ты можешь остаться здесь и слушать это». Я говорю, что мне нужно идти. Я теряю там своё время и деньги. Я часто проверяю это. Я не хочу приходить в школу поздно. | My friend often comes to this place. She says, "You can stay here and listen to it." I say that I need to go. I lose my time and money there. I often check it. I don't want to come to school late.
