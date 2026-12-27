@@ -1,0 +1,151 @@
+# УРОК: 24
+# НАЗВАНИЕ: 100 глаголов английского языка в разных формах
+
+# БЛОК 1: RU_TO_EN
+Подожди меня | Wait for me | [уэ́йт фоо ми]
+Он работает мало | He works little | [хи уёокс ли́тл]
+Они строят дома | They build houses | [зэй билд ха́узиз]
+Не пей это | Don't drink it | [до́унт дринк ит]
+Мы часто встречаемся | We often meet | [уи о́фн миит]
+Он обычно выигрывает | He usually wins | [хи ю́жуэли уи́нз]
+Я верю тебе | I believe you | [ай били́ив ю]
+Он бегает очень быстро | He runs very fast | [хи ранз вэ́ри фааст]
+Мне нравится такая еда | I like such food | [ай лайк сач фуд]
+Она не танцует профессионально | She doesn't dance professionally | [ши да́знт даанс профэшнэ́ли]
+Это может скоро начаться | It can begin soon | [ит кэн биги́н суун]
+Мне не нравится танцевать | I don't like dancing | [ай до́унт лайк да́ансин]
+Я должен сделать это | I must do it | [ай маст ду ит]
+Тебе следует сделать это | You should do it | [ю шуд ду ит]
+Ты можешь спросить меня | You can ask me | [ю кэн ааск ми]
+Я хочу продолжить | I want to continue | [ай уо́нт ту конти́нью]
+Я понимаю этого человека | I understand this person | [ай андэстэ́нд зис пё́сн]
+Я чувствую себя намного лучше | I feel much better | [ай фиил мач бэ́тэ]
+Он ест слишком много | He eats too much | [хи иитс туу мач]
+У меня достаточно мотивации | I have enough motivation | [ай хэв ина́ф моутивэ́йшн]
+Мы можем это подождать | We can wait for it | [уи кэн уэ́йт фоо ит]
+Я хочу встать | I want to stand up | [ай уо́нт ту стэнд ап]
+Я могу позвонить тебе сейчас | I can call you now | [ай кэн коол ю нау]
+Ты можешь посмотреть на это | You can look at it | [ю кэн лук эт ит]
+Ему нужно это запомнить | He needs to remember it | [хи ниидз ту римэ́мбэ ит]
+Я действительно ненавижу эту вещь | I really hate this thing | [ай ри́эли хэйт зис синг]
+Они действительно любят друг друга | They really love each other | [зэй ри́эли лав иич а́зэ]
+Я делаю это очень редко | I do it very rarely | [ай ду ит вэ́ри рээ́ли]
+Он строит очень хорошие дома | He builds very good houses | [хи билдз вэ́ри гуд ха́узиз]
+Он не может найти это сейчас | He can't find it now | [хи каант файнд ит нау]
+Я часто пользуюсь этой услугой | I often use this service | [ай о́фн юз зис сё́вис]
+Когда ты просыпаешься? | When do you wake up? | [уэн ду ю уэ́йк ап]
+Я умею кататься на велосипеде | I can ride a bike | [ай кэн райд э байк]
+Ей нужно понять это | She needs to understand it | [ши ниидз ту андэстэ́нд ит]
+Ты умеешь водить машину? | Can you drive a car? | [кэн ю драйв э каа]
+Он не видит своих ошибок | He doesn't see his mistakes | [хи да́знт сии хиз мистэ́йкс]
+Она хочет продать свою квартиру | She wants to sell her apartment | [ши уо́нтс ту сэл хёо эпа́атмэнт]
+Ей нравится её новое платье? | Does she like her new dress? | [даз ши лайк хёо нью дрэс]
+Я хочу улучшить свою грамматику | I want to improve my grammar | [ай уо́нт ту импру́ув май грэ́мэ]
+Мне нужно запомнить эти правила | I need to remember these rules | [ай ниид ту римэ́мбэ зиз руулз]
+Они продают эти товары очень дёшево | They sell these goods very cheaply | [зэй сэл зиз гудз вэ́ри чи́ипли]
+Ты часто слушаешь музыку? | Do you often listen to music? | [ду ю о́фн ли́сн ту мью́зик]
+Я не знаю, как это работает | I don't know how it works | [ай до́унт ноу хау ит уёокс]
+Нам нужно поговорить об этом | We need to talk about it | [уи ниид ту ток эба́ут ит]
+Сколько денег ты получаешь? | How much money do you get? | [хау мач ма́ни ду ю гэт]
+Я не хочу ждать этого | I don't want to wait for it | [ай до́унт уо́нт ту уэ́йт фоо ит]
+Во сколько ты обычно встаёшь? | What time do you usually get up? | [уо́т тайм ду ю ю́жуэли гэт ап]
+Как часто ты пользуешься интернетом? | How often do you use the internet? | [хау о́фн ду ю юз зэ и́нтэрнэт]
+Мне нужно заплатить за эту услугу | I need to pay for this service | [ай ниид ту пэй фоо зис сё́вис]
+Я хочу выпить чашку чая | I want to drink a cup of tea | [ай уо́нт ту дринк э кап ов ти]
+
+# БЛОК 2: EN_TO_RU
+Please continue | Продолжайте, пожалуйста | [плиз конти́нью]
+Stand up, please | Встаньте, пожалуйста | [стэнд ап плиз]
+Look at me | Посмотри на меня | [лук эт ми]
+She likes dancing | Ей нравится танцевать | [ши лайкс да́ансин]
+Listen to me | Послушай меня | [ли́сн ту ми]
+It can happen | Это может произойти | [ит кэн хэ́пэн]
+Don't worry about it | Не беспокойся об этом | [до́унт уа́ри эба́ут ит]
+You can stand here | Ты можешь стоять здесь | [ю кэн стэнд хи́э]
+Does she watch TV? | Она смотрит телевизор? | [даз ши уо́тч ти-ви]
+They meet at school | Они встречаются в школе | [зэй миит эт скул]
+I need it urgently | Мне это срочно нужно | [ай ниид ит ё́джэнтли]
+She often visits us | Она часто навещает нас | [ши о́фн ви́зитс ас]
+It costs ten euros | Это стоит 10 евро | [ит костс тэн ю́эроуз]
+She sleeps too little | Она спит слишком мало | [ши слиипс туу ли́тл]
+I can run very fast | Я могу бежать очень быстро | [ай кэн ран вэ́ри фааст]
+What do you like more? | Что тебе нравится больше? | [уо́т ду ю лайк моо]
+Does he really hate it? | Он действительно это ненавидит? | [даз хи ри́эли хэйт ит]
+When does she wake up? | Когда она просыпается? | [уэн даз ши уэ́йк ап]
+He sells it very expensively | Он продаёт это очень дорого | [хи сэлз ит вэ́ри экспэ́нсивли]
+I'm not worried about it | Я не беспокоюсь об этом | [айм нот уа́рид эба́ут ит]
+I watch such interesting videos | Я смотрю такие интересные видео | [ай уо́тч сач и́нтристин ви́диоуз]
+He tries to remember rules | Он пытается запоминать правила | [хи трайз ту римэ́мбэ руулз]
+You should be more careful | Тебе следует быть более осторожным | [ю шуд би моо кэ́эфл]
+You can try it again | Ты можешь попробовать это снова | [ю кэн трай ит эгэ́н]
+He often listens to music | Он часто слушает музыку | [хи о́фн ли́снз ту мью́зик]
+I can't believe my eyes | Я не могу поверить своим глазам | [ай каант били́ив май айз]
+Do you agree or not? | Ты согласен или нет? | [ду ю эгри́ оо нот]
+You can download it now | Ты можешь скачать это сейчас | [ю кэн даунло́уд ит нау]
+We usually go there together | Мы обычно ходим туда вместе | [уи ю́жуэли гоу зээ тугэ́зэ]
+I often forget these things | Я часто забываю эти вещи | [ай о́фн фэгэ́т зиз сингз]
+I often walk in the park | Я часто гуляю в парке | [ай о́фн уо́ок ин зэ паак]
+I need to call him now | Мне нужно позвонить ему сейчас | [ай ниид ту коол хим нау]
+I write in English very rarely | Я пишу по-английски очень редко | [ай райт ин и́нглиш вэ́ри рээ́ли]
+We can discuss it right now | Мы можем обсудить это прямо сейчас | [уи кэн диска́с ит райт нау]
+How do you find this idea? | Как тебе эта идея? | [хау ду ю файнд зис айди́э]
+I find this idea very interesting | Я нахожу эту идею очень интересной | [ай файнд зис айди́э вэ́ри и́нтристин]
+I love this kind of music | Я люблю такую музыку | [ай лав зис кайнд ов мью́зик]
+I try to remember this rule | Я пытаюсь запомнить это правило | [ай трай ту римэ́мбэ зис рул]
+I'd like to improve my speaking | Я хотел бы улучшить свою разговорную речь | [айд лайк ту импру́ув май спи́икин]
+He'd like to drink some tea | Он хотел бы выпить немного чая | [хид лайк ту дринк сам ти]
+I check my email every day | Я проверяю свою электронную почту каждый день | [ай чэк май и́имэйл э́ври дэй]
+He makes mistakes again and again | Он делает ошибки снова и снова | [хи мэйкс мистэ́йкс эгэ́н энд эгэ́н]
+I want to start this course | Я хочу начать этот курс | [ай уо́нт ту стаат зис коос]
+I think we can wait for it | Я думаю, мы можем это подождать | [ай синк уи кэн уэ́йт фоо ит]
+I want to discuss it with you | Я хочу обсудить это с тобой | [ай уо́нт ту диска́с ит уиз ю]
+I prefer to watch these video lessons | Я предпочитаю смотреть эти видеоуроки | [ай прифё́ ту уо́тч зиз ви́диоу лэ́снз]
+What do you think about his offer? | Что ты думаешь о его предложении? | [уо́т ду ю синк эба́ут хиз о́фэ]
+I use the internet almost every day | Я пользуюсь интернетом почти каждый день | [ай юз зэ и́нтэрнэт о́лмоуст э́ври дэй]
+I'd like to drink a glass of juice | Я хотел бы выпить стакан сока | [айд лайк ту дринк э глаас ов джуус]
+I don't know where I can find it | Я не знаю, где я могу это найти | [ай до́унт ноу уээ ай кэн файнд ит]
+
+# БЛОК 3: ОШИБКИ
+I can to call you now | I can call you now | [ай кэн коол ю нау] | После can глагол идёт без to.
+He don't can find it | He can't find it | [хи каант файнд ит] | С can отрицание строится без do: can't.
+She want to sell her apartment | She wants to sell her apartment | [ши уо́нтс ту сэл хёо эпа́атмэнт] | С she у want появляется -s.
+I'd like drink some water | I'd like to drink some water | [айд лайк ту дринк сам уо́тэ] | После would like перед глаголом нужна to.
+He try to remember rules | He tries to remember rules | [хи трайз ту римэ́мбэ руулз] | С he: try превращается в tries.
+She doesn't dances professionally | She doesn't dance professionally | [ши да́знт даанс профэшнэ́ли] | После doesn't глагол без -s.
+Look on me | Look at me | [лук эт ми] | «Смотреть на» — look at.
+I don't know where can I find it | I don't know where I can find it | [ай до́унт ноу уээ ай кэн файнд ит] | Внутри сложного предложения сначала I, потом can.
+I don't like dance | I don't like dancing | [ай до́унт лайк да́ансин] | После don't like здесь нужна форма с -ing.
+It's so interesting idea | It's such an interesting idea | [итс сач эн и́нтристин айди́э] | Перед прилагательным с существительным ставим such, а не so.
+
+# БЛОК 4: АУДИРОВАНИЕ
+Wait for it
+Look at this slide
+Look at him
+Please, stand up
+Don't worry
+It can start soon
+They sell it very expensively
+He runs faster
+Do you like this kind of music?
+When do you walk in the park?
+I'd like some milk
+It's so interesting
+
+# БЛОК 5: СЛОЖНЫЕ ПРЕДЛОЖЕНИЯ
+## СТУПЕНЬ 1: EN_TO_RU
+I want to improve my listening, and I prefer to learn English online | Я хочу улучшить своё аудирование и предпочитаю учить английский онлайн | [ай уо́нт ту импру́ув май ли́снин энд ай прифё́ ту лёон и́нглиш онла́йн]
+He prefers to learn English here, but she prefers to learn Spanish there | Он предпочитает изучать английский здесь, а она — испанский там | [хи прифёёз ту лёон и́нглиш хи́э бат ши прифёёз ту лёон спэ́ниш зээ]
+I don't worry about these things, but I need to remember these rules | Я не беспокоюсь об этих вещах, но мне нужно запомнить эти правила | [ай до́унт уа́ри эба́ут зиз сингз бат ай ниид ту римэ́мбэ зиз руулз]
+He doesn't know where he can find it, but we can discuss it | Он не знает, где он может это найти, но мы можем это обсудить | [хи да́знт ноу уээ хи кэн файнд ит бат уи кэн диска́с ит]
+## СТУПЕНЬ 2: RU_TO_EN
+Я предпочитаю учить русский здесь, а он предпочитает учить испанский онлайн | I prefer to learn Russian here, but he prefers to learn Spanish online | [ай прифё́ ту лёон ра́шн хи́э бат хи прифёёз ту лёон спэ́ниш онла́йн]
+Мы можем легко найти эту информацию в наше время | We can find this information very easily nowadays | [уи кэн файнд зис инфэмэ́йшн вэ́ри и́изили на́уэдэйз]
+Я хотел бы выпить чашку кофе, а он хотел бы выпить чашку чая | I'd like to drink a cup of coffee, and he'd like to drink a cup of tea | [айд лайк ту дринк э кап ов ко́фи энд хид лайк ту дринк э кап ов ти]
+Они продают эти продукты очень дорого, и я не хочу их покупать | They sell these products very expensively, and I don't want to buy them | [зэй сэл зиз про́дэктс вэ́ри экспэ́нсивли энд ай до́унт уо́нт ту бай зэм]
+
+# БЛОК 6: СВЯЗНЫЙ ТЕКСТ
+## EN_TEXT
+I usually wake up at 7 o'clock in the morning. When do you get up? I often walk in the park. How often does she walk in the park? She walks there almost every day. I love this kind of movies and this kind of food. I often use the internet. I'd like to improve my listening. You can find it very easily. | Я обычно просыпаюсь в 7 часов утра. Когда ты встаёшь? Я часто гуляю в парке. Как часто она гуляет в парке? Она гуляет там почти каждый день. Я люблю такие фильмы и такую еду. Я часто пользуюсь интернетом. Я хотел бы улучшить своё аудирование. Ты можешь найти это очень легко.
+
+## RU_TEXT
+Я хотел бы выпить немного воды или стакан молока. Я хочу читать и думать по-английски. Я хочу улучшить свой английский. Я читаю об этой идее. Что ты думаешь об этой идее? Тебе нравится эта музыка? Я не знаю, где я могу найти эту информацию. | I'd like to drink some water or a glass of milk. I want to read and think in English. I want to improve my English. I read about this idea. What do you think about this idea? Do you like this music? I don't know where I can find this information.
